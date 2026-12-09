@@ -92,7 +92,7 @@ button.project-member-edit.edit-text-action,button.creator-report-edit.edit-text
 .execution-materials .brief-file button{background:none;padding:0;text-align:left;white-space:normal;overflow-wrap:anywhere}
 @media(max-width:850px){.execution-materials{grid-template-columns:1fr}}
 .execution-progress-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.wrap-up-statistics{margin-top:16px}
+.wrap-up-statistics{margin-bottom:16px}
 .execution-progress-group{background:#f2f6fc;border-radius:8px;padding:16px;min-width:0}
 .execution-progress-group h3{margin:0 0 12px}
 .execution-progress-metrics{display:grid;gap:12px;margin:0}
@@ -1198,7 +1198,7 @@ function approveProjectEnd(){
 }
 function executionProgress(){
  const expected=Number(forecast.预计金额),cost=Number(forecast.预计成本);
- return card('项目进度','<div class="execution-progress-grid">'+executionProgressGroup('收入',[expected,120000,40000])+executionProgressGroup('利润',[expected-cost,15000,5000])+'</div>'+(projectWrapUp?wrapUpStatistics():''));
+ return card('项目进度',(projectWrapUp?wrapUpStatistics():'')+'<div class="execution-progress-grid">'+executionProgressGroup('收入',[expected,120000,40000])+executionProgressGroup('利润',[expected-cost,15000,5000])+'</div>');
 }
 function preparationData(){const revenue=Number(forecast.预计金额),cost=Number(forecast.预计成本);return card('项目数据'+(prep<8&&!prepCancelled?btn('编辑','prepEdit()','forecast-edit'):''),'<div class="prep-forecast-cards">'+dataCards([['预计达人数',forecast.预计达人数===''?'—':esc(forecast.预计达人数)+' 人'],['预计利润率',esc(forecast.预计利润率)+'%'],['预计利润',yuan(revenue-cost)],['预计收入',yuan(revenue)],['预计成本',yuan(cost)]] )+'</div>')}
 function confirmedReportData(){const confirmed=creators.filter(r=>['已确认','执行中'].includes(r[3])),confirmedRevenue=confirmed.reduce((n,r)=>n+Number(r[5]||0),0),confirmedCost=confirmed.reduce((n,r)=>n+Number(r[6]||0)-Number(r[7]||0),0);return '<div id="confirmed-report-data">'+card('提报确认执行数据',dataCards([['达人利润率',confirmedRevenue?((confirmedRevenue-confirmedCost)/confirmedRevenue*100).toFixed(2)+'%':'—'],['达人利润',yuan(confirmedRevenue-confirmedCost)],['达人收入',yuan(confirmedRevenue)],['达人成本',yuan(confirmedCost)]]))+'</div>'}
