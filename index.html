@@ -92,6 +92,7 @@ button.project-member-edit.edit-text-action,button.creator-report-edit.edit-text
 .execution-materials .brief-file button{background:none;padding:0;text-align:left;white-space:normal;overflow-wrap:anywhere}
 @media(max-width:850px){.execution-materials{grid-template-columns:1fr}}
 .execution-progress-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.wrap-up-statistics{margin-top:16px}
 .execution-progress-group{background:#f2f6fc;border-radius:8px;padding:16px;min-width:0}
 .execution-progress-group h3{margin:0 0 12px}
 .execution-progress-metrics{display:grid;gap:12px;margin:0}
@@ -656,7 +657,7 @@ function executionPreview(){executionSample=true;purchaseRows.splice(0,purchaseR
 function linkedDocs(){return card('关联单据','<details '+(docsOpen?'open':'')+' ontoggle="docsOpen=this.open"><summary>查看关联单据 · '+executionDocs.reduce((n,r)=>n+r.length,0)+' 条</summary><div class="row doc-tabs">'+documentTabs.map((x,i)=>btn(x+' '+executionDocs[i].length,'docTab='+i+';docsOpen=true;render()',i===docTab?'primary':'')).join('')+'</div>'+table(['单号','名称','金额','状态','操作'],executionDocs[docTab].map(([id,title,amount,status],i)=>[id,title,amount,pill(status),btn('查看',docTab===0?"go('销售单')":docTab===1&&i===0?"go('采购单')":"showLinkedDoc("+docTab+","+i+")")]))+'</details>')}
 
 const docGroups=[
-[['销售单/充值单',0],['采购单/执行单',1],['退款单',6],['转账记录',7]],
+[['销售单/充值单',0],['采购单/执行单',1],['退款单',6],['转账记录',7],['营销费',13]],
 [['认款单',8],['开票申请',3],['发票回收',10],['付款申请',4],['冲抵单',5],['结算单',2],['项目合同',11],['项目报销',12]]
 ];
 const activeDocs=[0,0];
@@ -749,7 +750,42 @@ function saveProjectReimbursement(form){
  modal.close();render();
 }
 function removeProjectReimbursement(id){projectReimbursements.delete(id);render()}
-function documentLists(){return docGroups.map((group,index)=>{const i=group[activeDocs[index]][1];return card(index===0?'业务单据':'商务单据','<div class="execution-talent-tabs doc-list-tabs" role="group" aria-label="'+(index===0?'业务单据':'商务单据')+'">'+group.map(([label],j)=>'<button aria-pressed="'+(activeDocs[index]===j)+'" onclick="activeDocs['+index+']='+j+';render()">'+label+'</button>').join('')+'</div>'+(i===11?contractModule(false,true):i===12?reimbursementTable():documentTable(i)))}).join('')}
+const marketingFees=[];
+const marketingFeeColumns=['单据编号','申请类型','返现/营销费金额','已抵扣金额','客户收款主体','营销费申请单状态'];
+function marketingFeeValues(row){return [row.id,row.type,yuan(row.amount),yuan(row.deducted),esc(row.payee),row.status]}
+function marketingFeeTable(){
+ const rows=marketingFees.map((row,i)=>[...marketingFeeValues(row),'<div class="batch-actions">'+btn('查看','viewMarketingFee('+i+')')+(row.paymentId?'':btn('付款','payMarketingFee('+i+')'))+'</div>']);
+ return '<div class="batch-toolbar">'+btn('申请营销费','applyMarketingFee()','primary')+'</div><div class="policy-account-table">'+table([...marketingFeeColumns,'操作'],rows)+'</div>';
+}
+function applyMarketingFee(){
+ prepForm('申请营销费','<label>申请类型 <select name="type"><option>营销费</option><option>返现</option></select></label><label>返现/营销费金额（元） <input required type="number" name="amount" min="0.01" step="0.01"></label><label>已抵扣金额（元） <input required type="number" name="deducted" min="0" step="0.01" value="0"></label><label>客户收款主体 <input required name="payee" value="'+esc(prepData['客户主体'])+'"></label>','saveMarketingFee(this)','提交申请');
+}
+function saveMarketingFee(form){
+ const f=form.elements,amount=Number(f.amount.value),deducted=Number(f.deducted.value),payee=f.payee.value.trim();
+ if(deducted>amount){f.deducted.setCustomValidity('已抵扣金额不可超过申请金额');f.deducted.reportValidity();f.deducted.setCustomValidity('');return}
+ if(!payee)return;
+ marketingFees.push({id:'MF-NEW-'+String(executionEntrySequence++).padStart(3,'0'),type:f.type.value,amount,deducted,payee,status:'待审批'});
+ modal.close();render();
+}
+function viewMarketingFee(i){
+ const row=marketingFees[i],values=marketingFeeValues(row);
+ detail('营销费申请单',fields(marketingFeeColumns.map((label,j)=>[label,values[j]]).concat(row.paymentId?[['付款申请编号',row.paymentId]]:[])));
+}
+function payMarketingFee(i){
+ const row=marketingFees[i],balance=Math.round((row.amount-row.deducted)*100)/100;
+ if(row.paymentId)return;
+ if(balance<=0){detail('营销费付款','该申请金额已全额抵扣。');return}
+ prepForm('营销费付款',fields([['单据编号',row.id],['客户收款主体',esc(row.payee)],['待付金额',yuan(balance)]]),'submitMarketingPayment('+i+')','提交付款申请');
+}
+function submitMarketingPayment(i){
+ const row=marketingFees[i],balance=Math.round((row.amount-row.deducted)*100)/100;
+ if(row.paymentId||balance<=0)return;
+ row.paymentId='PAY-NEW-'+String(executionEntrySequence++).padStart(3,'0');
+ row.status='付款申请待审批';
+ executionDocs[4].push([row.paymentId,'营销费付款 · '+row.id,yuan(balance),'待审批',{marketingFeeId:row.id,owner:projectMembers.AE,created:documentDate()}]);
+ modal.close();openWrapUpDocuments(4);
+}
+function documentLists(){return docGroups.map((group,index)=>{const i=group[activeDocs[index]][1];return card(index===0?'业务单据':'商务单据','<div class="execution-talent-tabs doc-list-tabs" role="group" aria-label="'+(index===0?'业务单据':'商务单据')+'">'+group.map(([label],j)=>'<button aria-pressed="'+(activeDocs[index]===j)+'" onclick="activeDocs['+index+']='+j+';render()">'+label+'</button>').join('')+'</div>'+(i===11?contractModule(false,true):i===12?reimbursementTable():i===13?marketingFeeTable():documentTable(i)))}).join('')}
 
 function showLinkedDoc(group,index){
  const columns=documentColumns[group];
@@ -984,7 +1020,7 @@ function rejectLaunch(){prepForm('驳回立项','<label>驳回原因<textarea na
 function saveLaunchReject(form){approval='已驳回';approvalNote=form.elements.reason.value;prepChange(7)}
 function launchChecklist(){const gaps=launchGaps();const route=launchRoute().join(' → ');return card('立项校验与审批',(approvalNote?'<p class="muted">驳回原因 '+esc(approvalNote)+'</p>':'')+table(['关键资料','处理角色','校验结果','操作'],gaps.map(([ok,name,role,action,label])=>[name,role,pill(ok?'已齐全':'待补充',ok?'green':'red'),btn(label,action)]))+fields([['审批路径',route],['审批状态',approval==='待审批'?'待'+launchRoute()[approvalIndex]+'审批':approval||'待提交']])+(approval==='待审批'?btn('审批通过','approveLaunch()','primary')+' '+btn('驳回','rejectLaunch()'):gaps.every(([ok])=>ok)?btn('提交立项审批','reviewLaunch()','primary'):'') )}
 
-function projectHeader(executing=false){return '<section class="prep-header '+(prep===8?'prep-approved':'')+'"><div class="prep-header-top"><button aria-label="返回项目列表" onclick="go(&quot;项目列表&quot;)">←</button><span>详情</span></div><span class="prep-ribbon">'+(executing?(projectWrapUp?'收尾中':'执行中'):prepCancelled?'已取消':prep===8?'已立项':prep===9?'立项准备':'筹备中')+'</span><div class="prep-headline"><div><h1>星河品牌 · 年末内容推广</h1><div class="prep-tags">'+pill('达人广告')+pill('小红书 · 蒲公英')+pill('抖音 · 星图')+'</div></div><div class="prep-estimate"><small>当前利润率</small><strong>'+(executing?'12.5%':esc(forecast.预计利润率)+'%')+'</strong>'+'</div></div>'+''+'<div class="project-meta-row"><p class="muted prep-meta"><span>项目编号 PR-202611-018</span>'+Object.entries(projectMembers).map(([key,value])=>'<span>'+key+' '+esc(value)+'</span>').join('')+'</p><div class="execution-entry">'+(executing?btn('充值','openRecharge()')+btn('采购','openProjectPurchase()'):'')+btn('编辑','prepEdit()','project-member-edit')+'</div>'+'</div></section>'}
+function projectHeader(executing=false){return '<section class="prep-header '+(prep===8?'prep-approved':'')+'"><div class="prep-header-top"><button aria-label="返回项目列表" onclick="go(&quot;项目列表&quot;)">←</button><span>详情</span></div><span class="prep-ribbon">'+(executing?(projectEndStatus==='已结束'?'已结束':projectWrapUp?'收尾中':'执行中'):prepCancelled?'已取消':prep===8?'已立项':prep===9?'立项准备':'筹备中')+'</span><div class="prep-headline"><div><h1>星河品牌 · 年末内容推广</h1><div class="prep-tags">'+pill('达人广告')+pill('小红书 · 蒲公英')+pill('抖音 · 星图')+'</div></div><div class="prep-estimate"><small>当前利润率</small><strong>'+(executing?'12.5%':esc(forecast.预计利润率)+'%')+'</strong>'+'</div></div>'+''+'<div class="project-meta-row"><p class="muted prep-meta"><span>项目编号 PR-202611-018</span>'+Object.entries(projectMembers).map(([key,value])=>'<span>'+key+' '+esc(value)+'</span>').join('')+'</p><div class="execution-entry">'+(executing?btn('充值','openRecharge()')+btn('采购','openProjectPurchase()'):'')+btn('编辑','prepEdit()','project-member-edit')+'</div>'+'</div></section>'}
 function creatorReportAmount(row,i,j,editable){
  const value=row[j];
  if(!editable||j===6)return value==null||value===''?'—':yuan(value);
@@ -1072,7 +1108,7 @@ const stages=[
 ['正式立项','已完成',"detail('项目基本信息',business())"],
 ['采购与执行',projectWrapUp?'已完成':'进行中',"document.getElementById('section-3')?.scrollIntoView()"],
 ['结算与回款','进行中',"jump(4,'AR-20261125-001')"],
-['项目结束','待完成',"detail('项目结束','<p>请核对合同、发票、商单绑定、结算、退款、付款及回款进度。</p>')"]
+['项目结束',projectEndStatus==='已结束'?'已完成':projectEndStatus==='待审批'?'进行中':'待完成',"showProjectEndApproval()"]
 ];
 return card('项目流程','<div class="flow-track execution-track">'+stages.map(([name,state,action])=>btn('<span class="execution-node" aria-hidden="true">'+(state==='已完成'?'✓':state==='进行中'?'●':'○')+'</span><span><b>'+name+'</b><small>'+state+'</small></span>',action,state==='进行中'?'flow-current':state==='已完成'?'flow-done':'flow-next')).join('')+'</div><div id="section-5" class="flow-alerts project-section">'+inlineWarnings()+'</div>'+executionTasks())}
 function inlineWarnings(){
@@ -1111,9 +1147,58 @@ function executionProgressGroup(label,values){
  }).join('');
  return '<section class="execution-progress-group"><h3>'+label+'</h3><dl class="execution-progress-metrics">'+metrics+'</dl></section>';
 }
+function wrapUpAmounts(){
+ const amount=value=>Number(String(value).replace(/[¥,]/g,''));
+ const pendingAmount=(group,statuses)=>{
+  return executionDocs[group].filter(row=>statuses.includes(row[3])).reduce((total,row)=>total+amount(row[2]),0);
+ };
+ const receivable=amount(executionDocs[0][0][2]);
+ const received=executionDocs[8].filter(row=>row[3]==='已认款').reduce((total,row)=>total+amount(row[2]),0);
+ const invoices=executionDocs[10].filter(row=>row[3]==='待回收').length;
+ return [Math.max(0,receivable-received),
+  pendingAmount(4,['待审批','待合同审批','待付款','审批通过']),
+  pendingAmount(3,['待申请','待审批','待开票','审批通过']),
+  pendingAmount(2,['待结算','待确认','待审批']),invoices];
+}
+function wrapUpStatistics(){
+ const [receivable,payable,invoicing,settlement,invoices]=wrapUpAmounts();
+ const money=value=>Number.isFinite(value)?yuan(value):'—';
+ const balance=projectPolicyAccounts().reduce((total,row)=>total+row.balance,0);
+ return '<div class="wrap-up-statistics">'+dataCards([
+  ['待回款金额',money(receivable)],['待付款金额',money(payable)],
+  ['待开票金额',money(invoicing)],['待结算金额',money(settlement)],
+  ['待回收发票',invoices+' 张'],
+  ['媒体币总余额',balance.toLocaleString('zh-CN')]
+ ])+'</div>';
+}
+let projectEndStatus='',projectEndReason='';
+function autoEndProject(){
+ if(projectWrapUp&&projectEndStatus!=='已结束'&&wrapUpAmounts().every(value=>value===0)){
+  projectEndStatus='已结束';projectEndReason='五项收尾待办均为 0，系统自动结束。';
+ }
+}
+function requestProjectEnd(){
+ autoEndProject();
+ if(projectEndStatus){render();showProjectEndApproval();return}
+ prepForm('结束项目','<p>当前项目存在未完成的事项，是否确认结束项目？</p><label>结束原因 <textarea name="reason" required></textarea></label>','submitProjectEnd(this)','提交结束审批');
+}
+function submitProjectEnd(form){
+ if(!projectWrapUp||projectEndStatus)return;
+ const input=form.elements.reason,reason=input.value.trim();
+ if(!reason){input.setCustomValidity('请填写结束原因');input.reportValidity();input.setCustomValidity('');return}
+ projectEndReason=reason;projectEndStatus='待审批';modal.close();render();
+}
+function showProjectEndApproval(){
+ detail('项目结束',fields([['状态',projectEndStatus||'待完成'],['结束原因',esc(projectEndReason||'—')]])+
+  (projectEndStatus==='待审批'?btn('审批通过','approveProjectEnd()','primary'):''));
+}
+function approveProjectEnd(){
+ if(projectEndStatus!=='待审批')return;
+ projectEndStatus='已结束';modal.close();render();
+}
 function executionProgress(){
  const expected=Number(forecast.预计金额),cost=Number(forecast.预计成本);
- return card('项目进度','<div class="execution-progress-grid">'+executionProgressGroup('收入',[expected,120000,40000])+executionProgressGroup('利润',[expected-cost,15000,5000])+'</div>');
+ return card('项目进度','<div class="execution-progress-grid">'+executionProgressGroup('收入',[expected,120000,40000])+executionProgressGroup('利润',[expected-cost,15000,5000])+'</div>'+(projectWrapUp?wrapUpStatistics():''));
 }
 function preparationData(){const revenue=Number(forecast.预计金额),cost=Number(forecast.预计成本);return card('项目数据'+(prep<8&&!prepCancelled?btn('编辑','prepEdit()','forecast-edit'):''),'<div class="prep-forecast-cards">'+dataCards([['预计达人数',forecast.预计达人数===''?'—':esc(forecast.预计达人数)+' 人'],['预计利润率',esc(forecast.预计利润率)+'%'],['预计利润',yuan(revenue-cost)],['预计收入',yuan(revenue)],['预计成本',yuan(cost)]] )+'</div>')}
 function confirmedReportData(){const confirmed=creators.filter(r=>['已确认','执行中'].includes(r[3])),confirmedRevenue=confirmed.reduce((n,r)=>n+Number(r[5]||0),0),confirmedCost=confirmed.reduce((n,r)=>n+Number(r[6]||0)-Number(r[7]||0),0);return '<div id="confirmed-report-data">'+card('提报确认执行数据',dataCards([['达人利润率',confirmedRevenue?((confirmedRevenue-confirmedCost)/confirmedRevenue*100).toFixed(2)+'%':'—'],['达人利润',yuan(confirmedRevenue-confirmedCost)],['达人收入',yuan(confirmedRevenue)],['达人成本',yuan(confirmedCost)]]))+'</div>'}
@@ -1165,6 +1250,7 @@ function cashflowStatistics(){
  ]))+'</div>';
 }
 function project(){
+autoEndProject();
 const active=warnings.filter(w=>w.state==='待处理'||w.state==='处理中');
 const bodies=[
 ()=>metrics()+stats() + card('回款概览',table(['当前应收','已认款','待回款','下一笔到期'],[['¥300,000','¥40,000','¥260,000','2026-12-25']])+btn('查看回款',"activeDocs[1]=0;go('执行详情',7)"))+card('项目预警 · '+active.length,active.slice(0,3).map(w=>'<p>'+w.msg+'</p>').join('')+btn('查看项目预警',"go('执行详情',5)")),
@@ -1175,7 +1261,7 @@ const bodies=[
 ()=>inlineWarnings()
 ];
 bodies.push(inquiry,documents);
-const stageActions=projectWrapUp?btn('上阶段','switchProjectWrapUp(false)'):btn('上阶段',"go('项目详情')")+btn('进入收尾阶段','switchProjectWrapUp(true)');
+const stageActions=projectWrapUp?btn('上阶段','switchProjectWrapUp(false)')+(projectEndStatus==='已结束'?'':projectEndStatus==='待审批'?btn('查看结束审批','showProjectEndApproval()'):btn('结束项目','requestProjectEnd()','primary')):btn('上阶段',"go('项目详情')")+btn('进入收尾阶段','switchProjectWrapUp(true)');
 return projectHeader(true)+projectFlow()+executionProgress()+projectMaterials(false)+executionTalentTabs()+executionStatistics()+accountList()+cashflowStatistics()+cashflowDetails()+'<div class="project-section" id="section-7">'+documentLists()+'</div><div class="prep-footer"><div class="header-actions prep-next-stage">'+stageActions+'</div></div>'}
 function fin(){const data={
 合同:[['合同编号','类型','主体','状态'],[['<span id="CT-20261126-001">CT-20261126-001</span>','外采合同','星河文化','待法务审核']]],
