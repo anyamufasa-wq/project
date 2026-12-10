@@ -91,6 +91,18 @@ button.project-member-edit.edit-text-action,button.creator-report-edit.edit-text
 .execution-materials .brief-file{position:static;max-width:100%}
 .execution-materials .brief-file button{background:none;padding:0;text-align:left;white-space:normal;overflow-wrap:anywhere}
 @media(max-width:850px){.execution-materials{grid-template-columns:1fr}}
+.project-title-row{display:flex;align-items:center;gap:8px}
+.project-switch-trigger{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;padding:0;border:1px solid #dce6f5;border-radius:8px;background:#f4f8ff;color:#3864b2}
+.project-switch-trigger:hover,.project-switch-trigger:has(+ :popover-open){border-color:#bdd1f5;background:#e8f1ff;color:#235fc7}
+.project-switch-trigger::before,.project-switch-trigger::after{content:"";grid-area:1/1;width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0}
+.project-switch-trigger::before{transform:translateY(-2px) rotate(225deg)}
+.project-switch-trigger::after{transform:translateY(2px) rotate(45deg)}
+#project-switcher{position:fixed;inset:auto;margin:0;width:min(320px,calc(100vw - 16px));padding:10px;border:1px solid #dbe3ef;border-radius:8px;background:white;color:inherit;box-shadow:0 8px 24px #17294026;max-height:calc(100dvh - 16px)}
+#project-switcher input{width:100%;margin-bottom:6px}
+.project-switch-options{max-height:220px;overflow:auto}
+.project-switch-options button{width:100%;text-align:left;background:transparent;color:inherit}
+.project-switch-options button:hover,.project-switch-options button:focus-visible{background:#e8f3ff;color:#006cff}
+.project-switch-options p{padding:8px}
 .execution-progress-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .wrap-up-statistics{margin-bottom:16px}
 .execution-progress-group{background:#f2f6fc;border-radius:8px;padding:16px;min-width:0}
@@ -1020,7 +1032,33 @@ function rejectLaunch(){prepForm('驳回立项','<label>驳回原因<textarea na
 function saveLaunchReject(form){approval='已驳回';approvalNote=form.elements.reason.value;prepChange(7)}
 function launchChecklist(){const gaps=launchGaps();const route=launchRoute().join(' → ');return card('立项校验与审批',(approvalNote?'<p class="muted">驳回原因 '+esc(approvalNote)+'</p>':'')+table(['关键资料','处理角色','校验结果','操作'],gaps.map(([ok,name,role,action,label])=>[name,role,pill(ok?'已齐全':'待补充',ok?'green':'red'),btn(label,action)]))+fields([['审批路径',route],['审批状态',approval==='待审批'?'待'+launchRoute()[approvalIndex]+'审批':approval||'待提交']])+(approval==='待审批'?btn('审批通过','approveLaunch()','primary')+' '+btn('驳回','rejectLaunch()'):gaps.every(([ok])=>ok)?btn('提交立项审批','reviewLaunch()','primary'):'') )}
 
-function projectHeader(executing=false){return '<section class="prep-header '+(prep===8?'prep-approved':'')+'"><div class="prep-header-top"><button aria-label="返回项目列表" onclick="go(&quot;项目列表&quot;)">←</button><span>详情</span></div><span class="prep-ribbon">'+(executing?(projectEndStatus==='已结束'?'已结束':projectWrapUp?'收尾中':'执行中'):prepCancelled?'已取消':prep===8?'已立项':prep===9?'立项准备':'筹备中')+'</span><div class="prep-headline"><div><h1>星河品牌 · 年末内容推广</h1><div class="prep-tags">'+pill('达人广告')+pill('小红书 · 蒲公英')+pill('抖音 · 星图')+'</div></div><div class="prep-estimate"><small>当前利润率</small><strong>'+(executing?'12.5%':esc(forecast.预计利润率)+'%')+'</strong>'+'</div></div>'+''+'<div class="project-meta-row"><p class="muted prep-meta"><span>项目编号 PR-202611-018</span>'+Object.entries(projectMembers).map(([key,value])=>'<span>'+key+' '+esc(value)+'</span>').join('')+'</p><div class="execution-entry">'+(executing?btn('充值','openRecharge()')+btn('采购','openProjectPurchase()'):'')+btn('编辑','prepEdit()','project-member-edit')+'</div>'+'</div></section>'}
+const visibleProjects=[{id:'PR-202611-018',name:'星河品牌 · 年末内容推广',open:()=>go(prep===8?'执行详情':'项目详情')}];
+function projectSwitcher(){
+  return '<button type="button" id="project-switch-trigger" class="project-switch-trigger" popovertarget="project-switcher" aria-label="切换项目" title="切换项目"></button>'+
+    '<div id="project-switcher" popover ontoggle="positionProjectSwitcher(this,event)">'+
+    '<input type="search" aria-label="搜索项目名称" placeholder="搜索项目名称" oninput="filterVisibleProjects(this)" autofocus>'+
+    '<div class="project-switch-options">'+visibleProjects.map(({name},index)=>btn(esc(name),'selectVisibleProject('+index+')')).join('')+
+    '<p class="muted" role="status" hidden>没有匹配的项目</p></div></div>';
+}
+function selectVisibleProject(index){
+  if(index===0){document.getElementById('project-switcher').hidePopover();return}
+  visibleProjects[index].open();
+}
+function positionProjectSwitcher(menu,event){
+  if(event.newState!=='open')return;
+  const bounds=document.getElementById('project-switch-trigger').getBoundingClientRect();
+  menu.style.left=Math.max(8,Math.min(bounds.left,innerWidth-menu.offsetWidth-8))+'px';
+  menu.style.top=(bounds.bottom+menu.offsetHeight+8<=innerHeight?bounds.bottom+6:Math.max(8,bounds.top-menu.offsetHeight-6))+'px';
+}
+function filterVisibleProjects(input){
+  const options=input.nextElementSibling;
+  const keyword=input.value.trim().toLowerCase();
+  for(const button of options.querySelectorAll('button')){
+    button.hidden=!button.textContent.toLowerCase().includes(keyword);
+  }
+  options.querySelector('[role="status"]').hidden=Boolean(options.querySelector('button:not([hidden])'));
+}
+function projectHeader(executing=false){return '<section class="prep-header '+(prep===8?'prep-approved':'')+'"><div class="prep-header-top"><button aria-label="返回项目列表" onclick="go(&quot;项目列表&quot;)">←</button><span>详情</span></div><span class="prep-ribbon">'+(executing?(projectEndStatus==='已结束'?'已结束':projectWrapUp?'收尾中':'执行中'):prepCancelled?'已取消':prep===8?'已立项':prep===9?'立项准备':'筹备中')+'</span><div class="prep-headline"><div><div class="project-title-row"><h1>'+esc(visibleProjects[0].name)+'</h1>'+projectSwitcher()+'</div><div class="prep-tags">'+pill('达人广告')+pill('小红书 · 蒲公英')+pill('抖音 · 星图')+'</div></div><div class="prep-estimate"><small>当前利润率</small><strong>'+(executing?'12.5%':esc(forecast.预计利润率)+'%')+'</strong>'+'</div></div>'+''+'<div class="project-meta-row"><p class="muted prep-meta"><span>项目编号 PR-202611-018</span>'+Object.entries(projectMembers).map(([key,value])=>'<span>'+key+' '+esc(value)+'</span>').join('')+'</p><div class="execution-entry">'+(executing?btn('充值','openRecharge()')+btn('采购','openProjectPurchase()'):'')+btn('编辑','prepEdit()','project-member-edit')+'</div>'+'</div></section>'}
 function creatorReportAmount(row,i,j,editable){
  const value=row[j];
  if(!editable||j===6)return value==null||value===''?'—':yuan(value);
@@ -1245,7 +1283,7 @@ function cashflowStatistics(){
  return '<div class="cashflow-statistics">'+card('收支统计',dataCards([
   ['客户应收',executionDocs[0][0][2]],['客户回款',executionDocs[8][0][2]],
   ['返点应收','—'],['返点回款','—'],
-  ['应付款金额',executionDocs[4][0][2]],['已付款金额','—',btn('付款','openWrapUpDocuments(1)','data-text-action')],
+  ['应付款金额',executionDocs[4][0][2],btn('付款','openWrapUpDocuments(1)','data-text-action')],['已付款金额','—'],
   ['达人成本','—'],['其他成本','¥12,000']
  ]))+'</div>';
 }
@@ -1261,8 +1299,9 @@ const bodies=[
 ()=>inlineWarnings()
 ];
 bodies.push(inquiry,documents);
-const stageActions=projectWrapUp?btn('上阶段','switchProjectWrapUp(false)')+(projectEndStatus==='已结束'?'':projectEndStatus==='待审批'?btn('查看结束审批','showProjectEndApproval()'):btn('结束项目','requestProjectEnd()','primary')):btn('上阶段',"go('项目详情')")+btn('进入收尾阶段','switchProjectWrapUp(true)');
-return projectHeader(true)+projectFlow()+executionProgress()+projectMaterials(false)+executionTalentTabs()+executionStatistics()+accountList()+cashflowStatistics()+cashflowDetails()+'<div class="project-section" id="section-7">'+documentLists()+'</div><div class="prep-footer"><div class="header-actions prep-next-stage">'+stageActions+'</div></div>'}
+const stageActions=projectWrapUp?btn('上阶段','switchProjectWrapUp(false)'):btn('上阶段',"go('项目详情')")+btn('进入收尾阶段','switchProjectWrapUp(true)');
+const endAction=projectEndStatus==='待审批'?btn('查看结束审批','showProjectEndApproval()'):btn('结束项目','requestProjectEnd()','primary');
+return projectHeader(true)+projectFlow()+executionProgress()+projectMaterials(false)+executionTalentTabs()+executionStatistics()+accountList()+cashflowStatistics()+cashflowDetails()+'<div class="project-section" id="section-7">'+documentLists()+'</div><div class="prep-footer"><div class="header-actions prep-next-stage">'+stageActions+'</div>'+(projectWrapUp&&projectEndStatus!=='已结束'?endAction:'')+'</div>'}
 function fin(){const data={
 合同:[['合同编号','类型','主体','状态'],[['<span id="CT-20261126-001">CT-20261126-001</span>','外采合同','星河文化','待法务审核']]],
 发票:[['发票编号','方向','金额','状态'],[['INV-202611-018','销项','¥120,000','已开票']]],
@@ -1282,6 +1321,6 @@ pill('需求已结束'),btn('进入项目',"go('项目详情')",'primary')];
 return '<div class="title"><div><p class="muted">需求列表 / REQ-202611-018</p><h1>星河品牌年末内容推广</h1></div></div><div class="steps">'+steps.map((x,i)=>'<span class="'+(i===stage?'active':i<stage&&stage!==6?'green':'')+'">'+(i<stage&&stage!==6?'✓ ':'')+x+'</span>').join('')+'</div>'+card(steps[stage]||'处理结果',actions[stage])}
 function render(){topNav.innerHTML=['首页','合作方中心','业务中心','结算中心','商务中心','统计中心','工具中心','系统管理','审批中心'].map(x=>{const dest={'首页':'我的待办','业务中心':'项目列表','审批中心':'我的待办'}[x];return dest?btn(x,"go('"+dest+"')",(page==='我的待办'?x==='审批中心':x==='业务中心')?'on':''):'<button disabled>'+x+'</button>'}).join('');
 document.querySelector('#systemSidebar').innerHTML='<strong>业务中心</strong><span>商机报备</span><span>客户报备</span><span>客户政策</span><span>项目</span>'+btn('进入项目',"go('项目列表')",'child '+(page.startsWith('项目')?'on':''))+ '<span>达人广告</span><span>效果账户</span><span>达人库</span><span>野生达人</span><span>物业社群/零售</span><span>销售下单</span><span>采购</span><span>自营账号</span><span>自营素材</span><span>其他</span>';
-app.innerHTML=['销售单','采购单'].includes(page)?'<div class="title"><h1>'+page+'详情</h1>'+btn('返回项目单据',"go('执行详情',7)")+'</div>'+order(page):page==='项目详情'?'<div class="prep-page">'+prepDetail()+'</div>':page==='执行详情'?project():page==='需求详情'?request():page==='我的待办'?'<div class="title"><h1>我的待办</h1></div>'+card('待处理事项',taskTable()):page==='需求列表'?'<div class="title"><h1>需求列表</h1></div>'+card('需求记录',table(['需求编号','需求名称','当前节点','操作'],[['REQ-202611-018','星河品牌年末内容推广',steps[stage]|| (stage===6?'已结束':'已立项'),btn('打开需求',"go('需求详情')")]])):'<div class="title"><h1>项目列表</h1></div>'+card('项目记录',btn('查看执行中示例','executionPreview()','primary')+' '+original('项目列表')+' '+original('新建项目')+table(['项目编号','项目名称','阶段','待办摘要','回款风险','操作'],[['PR-202611-018','星河品牌 · 年末内容推广',pill(prep===8?'已立项':'筹备中'),(prep===9?'立项准备':prepTasks[prep]),'—',btn('进入项目',prep===8?"go('执行详情')":"go('项目详情')",'primary')]]))}
+app.innerHTML=['销售单','采购单'].includes(page)?'<div class="title"><h1>'+page+'详情</h1>'+btn('返回项目单据',"go('执行详情',7)")+'</div>'+order(page):page==='项目详情'?'<div class="prep-page">'+prepDetail()+'</div>':page==='执行详情'?project():page==='需求详情'?request():page==='我的待办'?'<div class="title"><h1>我的待办</h1></div>'+card('待处理事项',taskTable()):page==='需求列表'?'<div class="title"><h1>需求列表</h1></div>'+card('需求记录',table(['需求编号','需求名称','当前节点','操作'],[['REQ-202611-018','星河品牌年末内容推广',steps[stage]|| (stage===6?'已结束':'已立项'),btn('打开需求',"go('需求详情')")]])):'<div class="title"><h1>项目列表</h1></div>'+card('项目记录',btn('查看执行中示例','executionPreview()','primary')+' '+original('项目列表')+' '+original('新建项目')+table(['项目编号','项目名称','阶段','待办摘要','回款风险','操作'],visibleProjects.map(({id,name},index)=>[id,esc(name),pill(prep===8?'已立项':'筹备中'),(prep===9?'立项准备':prepTasks[prep]),'—',btn('进入项目','visibleProjects['+index+'].open()','primary')])))}
 render();
 </script></html>
