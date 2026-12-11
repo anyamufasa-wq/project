@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>繁星 · 项目工作台</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f3f5f9;color:#182438;font:15px/1.55 "Microsoft YaHei",sans-serif}header{background:#142541;color:white;padding:16px 5%;display:flex;align-items:center;gap:26px}header strong{font-size:21px;margin-right:24px}button{font:inherit;cursor:pointer;border:0;border-radius:7px;padding:8px 13px;background:#eaf0ff;color:#2355bd}header button{background:transparent;color:#dce8ff}header button.on{background:#2a4166}main{max-width:1500px;margin:auto;padding:26px 4%}h1,h2,p{margin:0}h1{font-size:29px}h2{font-size:18px;margin-bottom:15px}small,.muted{color:#596b81}small{font-size:13px}.title{margin-bottom:22px;display:flex;justify-content:space-between;align-items:center}.layout{display:grid;grid-template-columns:175px minmax(0,1fr);gap:20px}aside,.card{background:white;border:1px solid #e0e6ef;border-radius:11px;padding:18px}aside{align-self:start}aside button{display:block;width:100%;text-align:left;background:white;color:#40516b;margin:3px 0}aside button.on{background:#eaf0ff;color:#2355bd;font-weight:bold}.card{margin-bottom:16px;overflow:auto}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.metric{background:#fff;border:1px solid #e0e6ef;border-radius:10px;padding:15px}.metric button{padding:0;background:none;text-align:left;color:inherit;width:100%}.metric b{display:block;font-size:23px;margin-top:6px}.pill{display:inline-block;border-radius:20px;background:#eaf0ff;color:#2355bd;padding:3px 10px;font-size:14px}.red{color:#ad3029;background:#fff1ef}.green{color:#166548;background:#e7f6ed}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:11px;border-bottom:1px solid #ebeff5}th{background:#f4f6fa;color:#53647b;font-weight:600}td button{white-space:nowrap}.row,.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}.steps span{padding:8px 12px;background:#f0f3f8;border-radius:7px}.steps .active{background:#2355bd;color:#fff}.primary{background:#2355bd;color:white}label{display:block;margin:10px 0}input,select,textarea{font:inherit;padding:8px;border:1px solid #c9d4e3;border-radius:6px}textarea{width:100%}dialog{border:1px solid #dbe3ef;border-radius:12px;max-width:min(620px,94vw);padding:22px}dialog::backdrop{background:#14254177}@media(max-width:760px){.layout{grid-template-columns:1fr}aside{display:flex;flex-wrap:wrap}aside button{width:auto}.grid{grid-template-columns:repeat(2,1fr)}header{gap:5px;flex-wrap:wrap}header strong{margin-right:0}.title{align-items:flex-start}}
 
-body{background:#f5f7fa;color:#1d2129;font-size:14px}header{position:sticky;top:0;z-index:5;height:64px;padding:0 20px;gap:24px;background:linear-gradient(208deg,#e4ecff,#fafbfc 90%,#fff);box-shadow:0 2px 8px #000a3f1a;color:#1d2129;overflow:auto;flex-wrap:nowrap}.brand{width:134px;max-height:42px;object-fit:contain;flex-shrink:0}#top{display:flex;white-space:nowrap;height:100%}header button{height:100%;padding:0 12px;border-radius:0;color:#4e5969}header button.on{color:#006cff;background:transparent;border-bottom:2px solid #006cff}#systemSidebar{width:180px;position:fixed;inset:64px auto 0 0;background:white;border-right:1px solid #e5e6eb;padding:12px 8px;overflow:auto}#systemSidebar strong{display:block;padding:7px 12px 12px}#systemSidebar button,#systemSidebar span{display:block;width:100%;text-align:left;background:white;color:#4e5969;padding:8px 13px;border-radius:4px}#systemSidebar .child{padding-left:29px}#systemSidebar button.on{color:#006cff;background:#e8f3ff;font-weight:600}main{margin-left:180px;padding:20px;max-width:none}.card,aside,.metric{border-color:#e5e6eb;border-radius:6px}.primary,.steps .active{background:#006cff;color:white}button,.pill,aside button.on{background:#e8f3ff;color:#006cff}th{background:#f2f3f5}.red{background:#fff1ef;color:#c0362c}.green{background:#e7f6ed;color:#166548}@media(max-width:760px){#systemSidebar{position:static;width:auto;display:flex;flex-wrap:wrap}#systemSidebar strong,#systemSidebar span,#systemSidebar button{width:auto}main{margin:0;padding:12px}}
+body{background:#f5f7fa;color:#1d2129;font-size:14px}header{position:sticky;top:0;z-index:5;height:64px;padding:0 20px;gap:24px;background:linear-gradient(208deg,#e4ecff,#fafbfc 90%,#fff);box-shadow:0 2px 8px #000a3f1a;color:#1d2129;overflow:auto;flex-wrap:nowrap}.brand{width:134px;max-height:42px;object-fit:contain;flex-shrink:0}#top{display:flex;white-space:nowrap;height:100%}header button{height:100%;padding:0 12px;border-radius:0;color:#4e5969}header button.on{color:#006cff;background:transparent;border-bottom:2px solid #006cff}main{margin-left:180px;padding:20px;max-width:none}.card,aside,.metric{border-color:#e5e6eb;border-radius:6px}.primary,.steps .active{background:#006cff;color:white}button,.pill,aside button.on{background:#e8f3ff;color:#006cff}th{background:#f2f3f5}.red{background:#fff1ef;color:#c0362c}.green{background:#e7f6ed;color:#166548}@media(max-width:760px){main{margin:0;padding:12px}}
 .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0 20px;margin:0 0 12px}.fields>div{border-bottom:1px solid #ebeff5;padding:9px 0}.fields dt{color:#596b81}.fields dd{margin:4px 0 0;overflow-wrap:anywhere}.source-link{display:inline-block;padding:7px 8px;color:#006cff;text-decoration:none}.card table{min-width:560px}.overview-columns{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:16px}.overview-columns table{min-width:0}.overview-columns button{white-space:normal}.project-section{scroll-margin-top:78px}dialog{position:fixed;inset:0 0 0 auto;margin:0;width:min(760px,96vw);max-width:none;height:100dvh;max-height:none;border-radius:0;border:0;box-shadow:-6px 0 30px #1729402b;overflow:auto}dialog>.card{margin-top:12px}@media(max-width:1050px){.overview-columns{grid-template-columns:1fr}}.flow-track{display:grid;grid-template-columns:repeat(5,minmax(110px,1fr));gap:8px;margin-bottom:16px;overflow:auto}.flow-track button{text-align:left;border:1px solid #e5e6eb}.flow-track small{display:block;margin-top:2px;color:inherit}.flow-track .flow-current{border-color:#006cff;background:#e8f3ff;color:#006cff}.flow-track .flow-done{background:#edf8f2;color:#166548}.flow-track .flow-next{background:#f2f3f5;color:#596b81}.preparation{grid-template-columns:repeat(3,minmax(125px,1fr))}.preparation>div{padding:12px 14px;border:1px solid #e5e6eb;border-radius:5px}.prep-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}.prep-bar .row{margin-bottom:0}.card td{white-space:nowrap}.preparation{gap:0;margin:4px 0 20px}.preparation>div{display:flex;align-items:center;gap:10px;padding:6px 0;border:0;border-radius:0;background:transparent!important;white-space:nowrap}.preparation>div:not(:last-child)::after{content:"";height:1px;background:#dce4ef;flex:1;min-width:12px;margin:0 12px 0 4px}.preparation .prep-icon{width:30px;height:30px;display:inline-grid;place-items:center;border-radius:8px;background:#f2f3f5;color:#68778a;font-size:16px;flex:none}.preparation .flow-done{color:#1d2129}.preparation .flow-done .prep-icon{background:#e8f3ff;color:#006cff}.preparation .flow-current .prep-icon{background:#006cff;color:#fff}.prep-data{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.prep-data section{background:#f7f8fa;padding:12px 14px;border-radius:6px}.prep-data h3{margin:0 0 8px;font-size:14px}.prep-data .fields{display:block;margin:0}.prep-data .fields>div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;padding:4px 0;border:0}.prep-data dd{margin:0}.prep-data-actions{margin-top:12px}@media(max-width:850px){.prep-data{grid-template-columns:1fr}}.prep-policies{margin-top:14px}.prep-policies h3{font-size:14px;margin:0}.prep-policies .prep-bar{margin-bottom:8px}.prep-policies table{min-width:330px}dialog fieldset{margin:0 0 12px;border:1px solid #e5e6eb}.prep-data{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}.prep-data .prep-policies table{min-width:0}.prep-data .prep-policies :is(td,th){white-space:normal;padding:8px}@media(max-width:850px){.prep-data{grid-template-columns:1fr}}.prep-meta{display:flex;gap:4px 14px;flex-wrap:wrap}.prep-meta span+span::before{content:"·";margin-right:14px}.prep-header{background:#fff;border:1px solid #e5e6eb;border-top:2px solid #006cff;border-radius:8px;padding:14px 18px;margin-bottom:16px}.prep-header-top{display:flex;align-items:center;gap:10px;margin-bottom:8px}.prep-header-top h1{font-size:19px}.prep-header-top .pill{margin-left:auto}.prep-header-top button{background:transparent;color:inherit;padding:3px 8px;font-size:18px}.prep-header .fields{display:flex;flex-wrap:wrap;column-gap:25px;margin:0 0 6px}.prep-header .fields>div{display:flex;gap:8px;align-items:baseline;border:0;padding:3px 0}.prep-header dd{margin:0;font-weight:600}.prep-header{position:relative;padding:15px 20px 16px;overflow:hidden;border-top-color:#79aafb}.prep-header.prep-approved{border-top-color:#64b66a}.prep-header-top{color:#596b81;gap:6px}.prep-ribbon{position:absolute;right:0;top:0;background:#e8f3ff;color:#006cff;padding:5px 18px;border-radius:0 0 0 10px;font-weight:600}.prep-approved .prep-ribbon{color:white;background:#58aa62}.prep-headline{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:6px 0 14px}.prep-headline h1{font-size:24px}.prep-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.prep-tags .pill{border-radius:4px}.prep-estimate{text-align:right}.prep-estimate strong{display:block;font-size:20px}.prep-header .prep-meta{border-top:1px solid #ebeff5;padding-top:12px}.prep-page{max-width:1500px;margin:auto}.prep-page .card,.prep-header{border-radius:14px;box-shadow:0 3px 14px #193b6b08}.prep-header{background:linear-gradient(112deg,#fff 48%,#edf4ff);padding:17px 24px 16px}.prep-page .card{padding:19px 22px}.prep-page .card h2{font-size:17px;letter-spacing:.02em}.prep-page .preparation{background:#f6f9ff;border-radius:10px;padding:8px 12px}.prep-page .prep-data>section{background:white;border:1px solid #e9eef5;padding:14px 16px}.prep-page .prep-data>section h3{margin-bottom:10px}.prep-page th{background:#f5f8fc;font-size:13px}.prep-page td,.prep-page th{padding:10px}.prep-page table{margin-top:10px}.prep-page .prep-pill,.prep-page .pill{white-space:nowrap}.prep-launch{margin-top:8px}.prep-launch:disabled{background:#e5ecf6;color:#64758b;cursor:default}.prep-page .row button:not(.primary){background:#f2f5fa;color:#465c78}.prep-page .prep-policies .prep-bar h3{margin-bottom:0}.creator-toolbar,.batch-toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:-3px 0 13px}.batch-toolbar{justify-content:flex-end}.creator-toolbar label{margin:0;color:#53647b}.creator-toolbar select{background:#fff;min-width:112px;margin-left:5px}.batch-actions{display:flex;gap:5px}.batch-actions button{padding:5px 9px}.prep-page .card:has(.batch-toolbar),.prep-page #creator-list .card{border-top:2px solid #c8dcff}.prep-page #creator-list{scroll-margin-top:80px}.prep-page tbody tr:hover{background:#f7faff}.prep-detail-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.prep-page .prep-data .prep-detail-heading h3{margin:0}.batch-actions button,.batch-actions button.primary{background:transparent;color:#006cff;padding:4px 5px}.batch-actions button:hover{text-decoration:underline}.batch-actions button.primary{font-weight:600}.brief-example{padding:10px 12px;background:#f5f8fc;border-radius:6px}.brief-example p+p{margin-top:5px}.brief-example b{color:#40516b;margin-right:4px}.current-tasks{display:flex;align-items:flex-start;gap:12px 18px;flex-wrap:wrap}.current-tasks>b{padding-top:8px}.current-task-list{display:flex;flex-wrap:wrap;gap:8px 12px}.current-task{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#f5f8fc;border-radius:8px;padding:4px 5px 4px 11px}.current-task button{padding:5px 10px}.prep-page .prep-data{gap:20px;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.prep-page .prep-data>section{padding:18px 20px}.prep-page .prep-data .fields>div{padding:6px 0;grid-template-columns:82px minmax(0,1fr);gap:12px}.prep-page .prep-policies,.prep-brief{margin-top:16px;padding-top:12px;border-top:1px solid #e9eef5}.prep-page .prep-brief .fields>div{display:block;padding:0}.prep-brief dt{font-weight:600;margin-bottom:8px}.prep-brief .brief-example{padding:12px 14px;line-height:1.65}.prep-brief .brief-example p+p{margin-top:7px}@media(max-width:1000px){.prep-page .prep-data{grid-template-columns:1fr}}.prep-brief{position:relative}.prep-brief dt{padding-right:min(55%,230px)}.brief-file{position:absolute;top:9px;right:0;max-width:55%}.brief-file button{background:transparent;color:#006cff;padding:3px 0;max-width:100%;overflow-wrap:anywhere;text-align:right}.brief-file button:hover{text-decoration:underline}.prep-note{white-space:pre-wrap;overflow-wrap:anywhere}.current-tasks{display:block}.current-tasks>b{display:block;padding:0;margin:0 0 9px;color:#40516b;font-size:14px}.current-task-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.current-task{justify-content:space-between;flex-wrap:nowrap;gap:10px;background:#fff;border:1px solid #e4eaf4;border-radius:9px;padding:10px 12px}.task-copy{display:flex;align-items:center;flex-wrap:wrap;gap:7px 10px;font-weight:600}.task-role{font-size:13px;font-weight:500;color:#526985;background:#f0f4fa;padding:2px 7px;border-radius:4px}.task-action{flex-shrink:0}.current-task .primary{color:#006cff;background:#e8f3ff}.current-task .primary:hover{background:#d7eaff}@media(max-width:920px){.current-task-list{grid-template-columns:1fr}}.prep-note-section{margin-top:14px;padding-top:10px;border-top:1px solid #e9eef5}.prep-page .prep-note-section .fields>div{display:block}.prep-note-section dt{font-weight:600;margin-bottom:5px}.prep-footer{display:flex;justify-content:flex-end;padding:4px 0 20px}.prep-cta{min-width:140px;padding:11px 24px;font-weight:700;color:white;background:#006cff;box-shadow:0 3px 9px #006cff35}.prep-cta:hover:not(:disabled){background:#0058df}.prep-cta:disabled{cursor:default;background:#e1edff;color:#3d63a0;box-shadow:none}.doc-tabs{margin:12px 0}.card summary{cursor:pointer;color:#40516b;padding:6px 0}.card input[type=checkbox]{accent-color:#006cff}.delivery-id{display:block;margin-top:2px;color:#596b81;font-size:13px}.purchase-meta{display:block}.purchase-cost{margin:0 0 12px;color:#53647b}.purchase-cost strong{color:#1d2129;margin-left:8px}.purchase-profile{display:flex;align-items:center;gap:10px}.purchase-profile img{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none}.execution-track{gap:0}.execution-track button{display:flex;align-items:center;gap:8px;border:0;background:transparent!important;padding:8px 4px}.execution-track button:not(:last-child)::after{content:"";height:1px;min-width:8px;background:#dce4ef;flex:1}.execution-node{display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:#edf2f9;flex:none}.flow-current .execution-node{background:#006cff;color:#fff}.purchase-scroll>table{width:max-content;min-width:100%}.purchase-scroll>table th,.purchase-scroll>table td{white-space:nowrap}.purchase-scroll>table th{padding:12px 11px}.purchase-toolbar{justify-content:flex-end}.creator-toolbar{justify-content:flex-end;flex-wrap:wrap}.creator-toolbar>div{display:flex;align-items:center;gap:6px}.execution-track{grid-template-columns:repeat(4,minmax(110px,1fr))}.data-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.data-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.data-pair .data-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.data-value{padding:12px 14px;background:#f5f8fd;border:1px solid #e8eef6;border-radius:8px}.data-value span{color:#53647b}.data-value strong{display:block;font-size:21px;margin-top:4px;font-variant-numeric:tabular-nums}@media(max-width:900px){.data-pair{grid-template-columns:1fr}.data-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}.purchase-toolbar,.creator-toolbar{justify-content:space-between}.purchase-toolbar>.row,.creator-toolbar>div{margin:0 0 0 auto}.purchase-toolbar>label,.creator-toolbar>label{margin:0}.data-cards.data-cards-four{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:650px){.data-cards.data-cards-four{grid-template-columns:repeat(2,minmax(0,1fr))}}.execution-talent-tabs{display:flex;gap:20px;padding:0 18px;background:white;border:1px solid #e5e6eb;border-radius:8px 8px 0 0}.execution-talent-tabs button{padding:12px 2px;background:transparent;color:#53647b;border-radius:0;border-bottom:2px solid transparent}.execution-talent-tabs button[aria-pressed=true]{color:#006cff;border-bottom-color:#006cff;font-weight:600}.execution-talent-tabs+.card{border-top:0;border-radius:0 0 8px 8px}.doc-list-tabs{border:0;border-bottom:1px solid #e5e6eb;border-radius:0;padding:0;margin-bottom:12px;flex-wrap:wrap}.flow-alerts{margin-bottom:14px}.flow-alerts>.card{padding:10px 0;border:0;margin:0}.flow-alerts h2{font-size:14px;margin-bottom:6px}.warning-strips{list-style:none;padding:0;margin:0;display:grid;gap:6px}.warning-strips li{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;padding:6px 10px;border:1px solid #f3dfa4;border-radius:6px;background:#fff8df;color:#59400a}.warning-kind{font-weight:600;color:#805700;white-space:nowrap}.warning-copy{display:flex;align-items:baseline;gap:4px 12px;flex:1 1 300px;flex-wrap:wrap}.warning-copy small{color:#725d30}.warning-actions{display:flex;gap:4px;margin-left:auto}.warning-actions button{padding:2px 6px;background:transparent;color:#805700}.warning-actions button:hover{text-decoration:underline}
 .card table td:last-child button,
 .card table td:last-child button.primary,
@@ -121,6 +121,36 @@ button.project-member-edit.edit-text-action,button.creator-report-edit.edit-text
 @media(max-width:520px){.cashflow-statistics .data-cards{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-flow:row}}
 @media(max-width:720px){.execution-progress-grid{grid-template-columns:1fr}}
 .purchase-order-picker{display:flex;align-items:center;gap:8px}.purchase-order-picker select{flex:1;min-width:0}.purchase-order-picker button{flex:none}
+.create-project-form .prep-data{grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:12px 20px}.create-project-form .prep-data label{display:grid;align-content:start;gap:6px;margin:0}.create-project-form .prep-data label:has([type=checkbox]){display:flex;align-items:center;flex-wrap:wrap}.create-project-form .prep-data :is(input,textarea){min-width:0}.create-project-form [role=alert]{margin-right:auto;color:#ad3029}.create-project-nav{display:flex;gap:8px;align-items:center;margin-bottom:20px}.create-project-nav span{padding:7px 14px;border-radius:8px;background:#2867df;color:white;font-weight:600}
+.create-fields{width:min(100%,820px);margin:12px auto 0}.create-fields h3{margin:24px 0 12px}
+.create-fields .create-row{display:grid;grid-template-columns:minmax(100px,130px) minmax(0,1fr);align-items:center;gap:12px;margin:0 0 16px}.create-row>span:first-child{text-align:right;color:#52647d}.create-row b{color:#d85a54;font-size:10px}
+.create-row :is(input:not([type=checkbox]),select,textarea){width:100%;min-width:0;background:#f3f5f9;border:1px solid transparent}.create-row :is(input,select,textarea):focus{outline:2px solid #85abf2}.create-project-name{display:flex;align-items:center;gap:8px}.create-project-name small{flex:none;color:#62718a}
+.create-attachment{display:grid;align-content:center;gap:6px;min-height:112px;padding:16px;background:#f3f5f9;border:1px dashed #d9e1ee;border-radius:6px}.create-policy-options{display:grid;gap:6px}.create-policy-options label{margin:0}
+.create-project-footer{position:sticky;bottom:0;display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;padding:12px;background:white;border-top:1px solid #dce3ef}.create-project-footer [role=alert]{flex-basis:100%;text-align:center}.create-project-footer [role=alert]:empty{display:none}
+@media(max-width:600px){.create-fields .create-row{grid-template-columns:1fr;gap:5px}.create-row>span:first-child{text-align:left}.create-project-name{flex-wrap:wrap}}
+#systemSidebar{width:180px;position:fixed;inset:64px auto 0 0;background:#fff;box-shadow:1px 2px 3px #00000014;overflow:auto;padding-bottom:12px}
+#systemSidebar strong{display:flex;align-items:center;height:50px;padding-inline:20px;margin-bottom:10px;font-size:16px;font-weight:600;color:#202124;background:linear-gradient(100deg,#f0f5ff,#fff)}
+#systemSidebar .sidebar-row,#systemSidebar .child{display:flex;align-items:center;gap:8px;min-height:40px;margin:4px 12px;padding:0 8px;border-radius:8px;white-space:nowrap;text-align:left;color:#202124}
+#systemSidebar summary.sidebar-row{cursor:pointer;list-style:none}
+#systemSidebar summary::-webkit-details-marker{display:none}
+#systemSidebar summary::after{content:"";width:6px;height:6px;margin-left:auto;margin-right:4px;border:solid #86909c;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+#systemSidebar details[open]>summary::after{transform:rotate(225deg)}
+#systemSidebar .sidebar-icon{flex:0 0 14px;height:14px;background:#86909c;mask:var(--sidebar-icon) center/contain no-repeat}
+#systemSidebar .sidebar-row:hover{color:#256bf6;background:rgb(221 223 231 / 30%)}
+#systemSidebar .sidebar-row:hover .sidebar-icon,#systemSidebar .project-menu.active .sidebar-icon{background-color:#256bf6}
+#systemSidebar .project-menu.active summary{color:#256bf6}
+#systemSidebar .child{width:calc(100% - 24px);padding-left:28px;background:transparent;color:#4e5969}
+#systemSidebar .child:hover{background:rgb(221 223 231 / 30%)}
+#systemSidebar .child.on{color:#256bf6;background:rgb(37 107 246 / 12%)}
+#systemSidebar .sidebar-new{width:30px;height:12px}
+#systemSidebar:has(.prototype-switch){display:flex;flex-direction:column}
+#systemSidebar:has(.prototype-switch)>*{flex-shrink:0}
+#systemSidebar .prototype-switch{align-self:flex-start;margin:auto 12px 0;padding:7px 10px;border:1px solid #d5e2f9;border-radius:7px;background:#f2f7ff;color:#244e96;text-decoration:none;white-space:nowrap}
+#systemSidebar .prototype-switch:hover{background:#e5efff}
+@media(max-width:760px){#systemSidebar{position:static;width:auto;display:flex;flex-wrap:wrap;align-items:flex-start;padding-bottom:0}#systemSidebar strong{margin-bottom:0}#systemSidebar .sidebar-row{margin-inline:4px}}
+.project-list-tab{padding:5px;margin-bottom:14px;background:#eef2fc;border-radius:10px}
+.project-list-tab span{display:inline-block;min-width:120px;padding:7px 12px;background:#2f6df6;color:white;border-radius:7px}
+.project-list-frame{display:block;width:100%;height:calc(100dvh - 150px);min-height:440px;border:0}
 </style><header><img class="brand" src="data:image/png;base64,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" alt="新美繁星"><nav id="top"></nav></header><nav id="systemSidebar" aria-label="业务中心"></nav><main id="app"></main><dialog id="modal"></dialog><script>
 const app=document.querySelector('#app'), topNav=document.querySelector('#top'), modal=document.querySelector('#modal');
 let pressedBackdrop=false;
@@ -136,7 +166,7 @@ modal.addEventListener('click',event=>{
   pressedBackdrop=false;
 });
 const tabs=['项目总览','基本信息','采购与达人','商单','合同与财务','项目预警','询号记录','业务单据'];
-let page='项目详情',tab=0,finance='回款',stage=0,quote=false,rebate=false,alertFilter='全部', overdueOnly=false;
+let page=window===window.parent&&location.pathname.startsWith('/prototype-workbench/')?'项目列表':'项目详情',tab=0,finance='回款',stage=0,quote=false,rebate=false,alertFilter='全部', overdueOnly=false;
 const steps=['需求发起','媒介提报','组长审核','客户确认','报价与返点确认','确认立项'];
 const warnings=[
 ['政策预警','CG202612071603','预估下单金额与商单金额不一致',3,'媒介'],
@@ -1033,6 +1063,70 @@ function saveLaunchReject(form){approval='已驳回';approvalNote=form.elements.
 function launchChecklist(){const gaps=launchGaps();const route=launchRoute().join(' → ');return card('立项校验与审批',(approvalNote?'<p class="muted">驳回原因 '+esc(approvalNote)+'</p>':'')+table(['关键资料','处理角色','校验结果','操作'],gaps.map(([ok,name,role,action,label])=>[name,role,pill(ok?'已齐全':'待补充',ok?'green':'red'),btn(label,action)]))+fields([['审批路径',route],['审批状态',approval==='待审批'?'待'+launchRoute()[approvalIndex]+'审批':approval||'待提交']])+(approval==='待审批'?btn('审批通过','approveLaunch()','primary')+' '+btn('驳回','rejectLaunch()'):gaps.every(([ok])=>ok)?btn('提交立项审批','reviewLaunch()','primary'):'') )}
 
 const visibleProjects=[{id:'PR-202611-018',name:'星河品牌 · 年末内容推广',open:()=>go(prep===8?'执行详情':'项目详情')}];
+let currentCreatedProject;
+const creationFields=['项目名称','客户名称','客户主体','客户报备','销售','AE','媒介组'];
+function projectCreationForm(){
+ const values=currentCreatedProject?.values;
+ const value=key=>esc(values?.get(key)||'');
+ const editing=Boolean(values);
+ const title=editing?'完善项目资料':'新建项目';
+ const row=(label,control,required=false)=>'<label class="create-row"><span>'+(required?'<b aria-hidden="true">●</b> ':'')+label+'</span>'+control+'</label>';
+ const select=(label,options)=>row(label,'<select name="'+label+'" required><option value="">请选择'+label+'</option>'+options.map(option=>'<option '+(value(label)===esc(option)?'selected':'')+'>'+esc(option)+'</option>').join('')+'</select>',true);
+ const field=(label,attributes='',required=false)=>row(label,'<input name="'+label+'" '+attributes+(required?' required':'')+' placeholder="请输入'+label+'" value="'+value(label)+'">',required);
+ const money='type="number" min="0" step="0.01"';
+ const selected=currentCreatedProject?.policies.map(policy=>policy.id)||[];
+ const policies=historicalPolicies.map(({id,row})=>'<label><input type="checkbox" name="policy" value="'+esc(id)+'" '+(selected.includes(id)?'checked':'')+'> '+esc(policyValues(row)[1])+' <small>'+esc(policyValues(row)[0])+'</small></label>').join('');
+ return '<div class="create-project-page"><div class="create-project-nav">'+btn('项目',"go('项目列表')")+'<span>'+ (editing?title:'新增项目单')+'</span></div>'+
+ '<form class="create-project-form" onsubmit="event.preventDefault();saveCreatedProject(this,event.submitter?.value)"><section class="card"><h2>单据信息</h2><div class="create-fields">'+
+ select('业务类型',['达人广告'])+select('客户名称',[prepData.客户名称])+select('客户主体',[prepData.客户主体])+select('我司主体',['繁星传媒'])+
+ row('项目名称','<span class="create-project-name"><small>业务类型 · 客户名称</small><input name="项目名称" required maxlength="30" placeholder="请输入项目名称" value="'+value('项目名称')+'"></span>')+
+ field('预计还款日期','type="date"',true)+row('预计项目金额','<input name="预计收入" '+money+' placeholder="请输入预计项目金额" value="'+value('预计收入')+'">')+
+ field('预计利润率','type="number" step="0.01"',true)+field('预计利润','type="number" step="0.01"',true)+
+ row('附件 / 客户 Brief','<span class="create-attachment"><input type="file" name="briefFile">'+(currentCreatedProject?.brief?'<small>已上传 '+esc(currentCreatedProject.brief.name)+'</small>':'')+'</span>')+
+ row('备注','<textarea name="项目备注" maxlength="500" placeholder="请输入备注">'+value('项目备注')+'</textarea>')+
+ '<h3>筹备资料</h3>'+field('客户报备')+field('销售')+field('AE')+field('媒介组')+field('执行开始月份','type="month"')+field('执行结束月份','type="month"')+field('预计成本',money)+field('预计达人数','type="number" min="0" step="1"')+
+ '<div class="create-row"><span>媒体政策</span><div class="create-policy-options">'+policies+'</div></div></div></section>'+
+ '<div class="create-project-footer"><span id="create-project-error" role="alert"></span>'+btn('返回',editing&&!currentCreatedProject.draft?"go('新项目详情')":"go('项目列表')")+'<button class="primary" value="save" formnovalidate>保存</button><button class="primary" value="submit">提交</button></div></form></div>';
+}
+function saveCreatedProject(form,action){
+ const values=new FormData(form);
+ const read=key=>String(values.get(key)||'').trim();
+ const name=read('项目名称'),start=read('执行开始月份'),end=read('执行结束月份');
+ const policies=historicalPolicies.filter(({id})=>values.getAll('policy').includes(id));
+ const error=!name?'请填写项目名称':action==='submit'&&!policies.length?'请至少选择一条媒体政策':start&&end&&end<start?'执行结束月份不能早于开始月份':'';
+ if(error){document.getElementById('create-project-error').textContent=error;return}
+ const project=currentCreatedProject||{id:'PR-NEW-'+String(visibleProjects.length).padStart(3,'0'),createDate:new Date().toLocaleDateString('sv-SE'),open(){currentCreatedProject=this;go(this.draft?'完善新项目':'新项目详情')}};
+ const isNew=!currentCreatedProject;
+ const draft=action!=='submit'&&(isNew||project.draft);
+ Object.assign(project,{name,values,policies,draft,brief:form.elements.briefFile.files[0]||project.brief});
+ if(isNew)visibleProjects.push(project);
+ if(draft){go('项目列表');return}
+ project.open();
+}
+function createdProjectDetail(){
+ const project=currentCreatedProject;
+ const val=key=>String(project.values.get(key)||'').trim();
+ const field=key=>[key,esc(val(key)||'未填写')];
+ const missing=[
+  [!val('客户报备')||!val('客户名称')||!val('客户主体'),'完善客户信息'],
+  [!project.brief,'上传客户 Brief'],
+  [['预计收入','预计成本','执行开始月份','执行结束月份'].some(key=>!val(key)),'补充项目预计数据'],
+ ];
+ const brief=project.brief?btn(esc(project.brief.name),'downloadCreatedProjectBrief()'):'未上传';
+ return '<div class="prep-page"><section class="prep-header"><div class="prep-header-top">'+btn('← 返回项目列表',"go('项目列表')")+'</div><span class="prep-ribbon">筹备中</span><div class="prep-headline"><div class="project-title-row"><h1>'+esc(project.name)+'</h1>'+projectSwitcher()+'</div>'+btn('编辑项目',"go('完善新项目')")+'</div><p class="muted">'+esc(project.id)+'</p></section>'+
+ card('筹备流程','<div class="flow-track preparation">'+prepSteps.map((step,i)=>'<div class="'+(i===0?'flow-current':'flow-next')+'">'+step+'</div>').join('')+'</div>'+
+ table(['当前待办','操作'],missing.filter(([pending])=>pending).map(([,label])=>[label,btn('完善资料',"go('完善新项目')")])))+
+ card('项目数据',fields(['预计收入','预计成本','预计达人数'].map(field)))+
+ card('项目资料',fields([...creationFields.slice(1).map(field),['执行周期',esc([val('执行开始月份'),val('执行结束月份')].filter(Boolean).join(' 至 ')||'未填写')],['客户 Brief',brief],field('项目备注')]))+
+ card('媒体政策',table(['政策账户名称','媒体','付款方式','结算方式'],project.policies.map(({row})=>{const p=policyValues(row);return [p[1],p[0],p[3],p[4]].map(esc)})))+'</div>';
+}
+function downloadCreatedProjectBrief(){
+ const file=currentCreatedProject.brief;
+ if(!file)return;
+ const url=URL.createObjectURL(file),link=document.createElement('a');
+ link.href=url;link.download=file.name;link.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
 function projectSwitcher(){
   return '<button type="button" id="project-switch-trigger" class="project-switch-trigger" popovertarget="project-switcher" aria-label="切换项目" title="切换项目"></button>'+
     '<div id="project-switcher" popover ontoggle="positionProjectSwitcher(this,event)">'+
@@ -1041,7 +1135,7 @@ function projectSwitcher(){
     '<p class="muted" role="status" hidden>没有匹配的项目</p></div></div>';
 }
 function selectVisibleProject(index){
-  if(index===0){document.getElementById('project-switcher').hidePopover();return}
+  if(visibleProjects[index]===(page==='新项目详情'?currentCreatedProject:visibleProjects[0])){document.getElementById('project-switcher').hidePopover();return}
   visibleProjects[index].open();
 }
 function positionProjectSwitcher(menu,event){
@@ -1319,8 +1413,491 @@ function request(){const actions=[
 '<label>客户报价 <input type="number" value="300000"></label><label>预计成本 <input type="number" value="252000"></label><label>达人返点 <input type="number" value="0"></label>'+btn('完成立项',"advance(7);go('项目详情')",'primary'),
 pill('需求已结束'),btn('进入项目',"go('项目详情')",'primary')];
 return '<div class="title"><div><p class="muted">需求列表 / REQ-202611-018</p><h1>星河品牌年末内容推广</h1></div></div><div class="steps">'+steps.map((x,i)=>'<span class="'+(i===stage?'active':i<stage&&stage!==6?'green':'')+'">'+(i<stage&&stage!==6?'✓ ':'')+x+'</span>').join('')+'</div>'+card(steps[stage]||'处理结果',actions[stage])}
+const projectListOrigin=location.pathname.startsWith('/prototype-workbench/')?location.origin:'http://127.0.0.1:4179';
+let projectListPanel;
+let projectListFrameReady=false;
+let pendingCreationNote;
+let displayedNoteLabels={};
+const creationNoteVisibility={interaction:true,description:true,enum:true};
+function syncCreationNoteMarkers(){
+ projectListPanel?.querySelector('iframe').contentWindow.postMessage({
+  type:'prototype-review-markers',labels:displayedNoteLabels,visibility:creationNoteVisibility,
+ },projectListOrigin);
+}
+function showProjectList(){
+ if(!projectListPanel){
+  projectListPanel=document.createElement('main');
+  projectListPanel.innerHTML='<div class="project-list-tab"><span>项目</span></div><p role="status">正在加载项目列表…</p><iframe class="project-list-frame" title="项目列表" src="'+projectListOrigin+'/prototype-list-view"></iframe>';
+  app.after(projectListPanel);
+ }
+ projectListPanel.hidden=false;
+ if(projectListFrameReady){
+  const frame=projectListPanel.querySelector('iframe');
+  syncProjectList(frame);
+  frame.contentWindow.postMessage({type:'prototype-show-project-list'},projectListOrigin);
+ }
+}
+function syncProjectList(frame){
+  const rows=visibleProjects.map((project,index)=>{
+   const get=key=>String(project.values?.get(key)||'');
+   const custPrincipalName=index?get('客户主体'):prepData.客户主体;
+   const custName=index?get('客户名称'):prepData.客户名称;
+   const creatorName=index?'':projectMembers.AE;
+   return {id:project.id,projectCode:project.id,projectName:project.name,custPrincipalName,custPrincipalId:custPrincipalName,
+    custName,custNameId:custName,businessType:'20',creator:creatorName,creatorName,saleId:index?get('销售'):projectMembers.销售,
+    projectAmount:index?get('预计收入'):forecast.预计金额,inquiryStatus:index?'':prep===8?'1':prep>=2?'0':'',
+    createDate:index?project.createDate||'':'2026-11-18'};
+  });
+  frame.contentWindow.postMessage({type:'prototype-project-data',rows},projectListOrigin);
+}
+window.addEventListener('message',event=>{
+ const frame=projectListPanel?.querySelector('iframe');
+ if(event.origin!==projectListOrigin||event.source!==frame?.contentWindow)return;
+ if(event.data?.type==='prototype-project-ready'){
+  projectListFrameReady=true;
+  syncProjectList(frame);
+ }
+ if(event.data?.type==='prototype-project-mounted'){
+  projectListPanel.querySelector('[role="status"]')?.remove();
+  if(new URLSearchParams(location.search).get('annotations')==='prep')syncCreationNoteMarkers();
+  if(page==='项目列表'&&pendingCreationNote!==undefined)showCreationNote(pendingCreationNote);
+ }
+ if(event.data?.type==='fanxing-open-annotation'&&Number.isInteger(event.data.index)){
+  if(event.data.index===65||event.data.index===66)showCreationNote(event.data.index);
+  parent.postMessage(event.data,'*');
+ }
+ if(event.data?.type==='prototype-project-action'){
+  if(page!=='项目列表')return;
+  if(event.data.action==='add'){currentCreatedProject=null;go('新建项目')}
+  if(event.data.action==='new-detail'){prep=0;go('项目详情')}
+  if(event.data.action==='details')visibleProjects.find(project=>project.id===event.data.id)?.open();
+ }
+});
+function showCreationNote(index){
+ if(page!=='项目列表')go('项目列表');
+ pendingCreationNote=index;
+ if(projectListPanel.querySelector('[role="status"]'))return;
+ projectListPanel.querySelector('iframe').contentWindow.postMessage({type:'prototype-review-create',index},projectListOrigin);
+ pendingCreationNote=undefined;
+}
+const sidebarIcons={"商机报备":"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZpZXdCb3g9IjAgMCAxNCAxNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCjxwYXRoIGQ9Ik05LjEwNzE5IDExLjIxMzRINC44OTI4MUM0LjgxNjY1IDExLjIxODggNC43NDUzNiAxMS4yNTI5IDQuNjkzMzIgMTEuMzA4N0M0LjY0MTI3IDExLjM2NDYgNC42MTIzMyAxMS40MzgxIDQuNjEyMzMgMTEuNTE0NUM0LjYxMjMzIDExLjU5MDggNC42NDEyNyAxMS42NjQzIDQuNjkzMzIgMTEuNzIwMkM0Ljc0NTM2IDExLjc3NjEgNC44MTY2NSAxMS44MTAxIDQuODkyODEgMTEuODE1NUg5LjEwNzE5QzkuMTgzMzUgMTEuODEwMSA5LjI1NDY0IDExLjc3NjEgOS4zMDY2OCAxMS43MjAyQzkuMzU4NzMgMTEuNjY0MyA5LjM4NzY3IDExLjU5MDggOS4zODc2NyAxMS41MTQ1QzkuMzg3NjcgMTEuNDM4MSA5LjM1ODczIDExLjM2NDYgOS4zMDY2OCAxMS4zMDg3QzkuMjU0NjQgMTEuMjUyOSA5LjE4MzM1IDExLjIxODggOS4xMDcxOSAxMS4yMTM0Wk0xLjg4MjU0IDUuMTkyOUgxLjI4MDQ4QzEuMjA0MzIgNS4xOTgyOSAxLjEzMzAzIDUuMjMyMzQgMS4wODA5OSA1LjI4ODJDMS4wMjg5NCA1LjM0NDA2IDEgNS40MTc1OCAxIDUuNDkzOTNDMSA1LjU3MDI4IDEuMDI4OTQgNS42NDM3OSAxLjA4MDk5IDUuNjk5NjVDMS4xMzMwMyA1Ljc1NTUxIDEuMjA0MzIgNS43ODk1NiAxLjI4MDQ4IDUuNzk0OTVIMS44ODI1NEMxLjk1ODcgNS43ODk1NiAyLjAyOTk4IDUuNzU1NTEgMi4wODIwMyA1LjY5OTY1QzIuMTM0MDggNS42NDM3OSAyLjE2MzAyIDUuNTcwMjggMi4xNjMwMiA1LjQ5MzkzQzIuMTYzMDIgNS40MTc1OCAyLjEzNDA4IDUuMzQ0MDYgMi4wODIwMyA1LjI4ODJDMi4wMjk5OCA1LjIzMjM0IDEuOTU4NyA1LjE5ODI5IDEuODgyNTQgNS4xOTI5Wk0xLjU4MTUxIDQuMTEzNzJDMS42Mzc5OSA0LjE3MDIgMS43MTQ2IDQuMjAxOTMgMS43OTQ0OCA0LjIwMTkzQzEuODM0MDQgNC4yMDE5MyAxLjg3MzIgNC4xOTQxNCAxLjkwOTc1IDQuMTc5MDFDMS45NDYyOSA0LjE2Mzg3IDEuOTc5NDkgNC4xNDE2OCAyLjAwNzQ2IDQuMTEzNzJDMi4wMzU0MyA0LjA4NTc1IDIuMDU3NjIgNC4wNTI1NCAyLjA3Mjc1IDQuMDE2QzIuMDg3ODkgMy45Nzk0NiAyLjA5NTY4IDMuOTQwMjkgMi4wOTU2OCAzLjkwMDc0QzIuMDk1NjggMy44NjExOCAyLjA4Nzg5IDMuODIyMDIgMi4wNzI3NSAzLjc4NTQ4QzIuMDU3NjIgMy43NDg5MyAyLjAzNTQzIDMuNzE1NzMgMi4wMDc0NiAzLjY4Nzc2TDEuNTgxNTEgMy4yNjE4MUMxLjU1MzU0IDMuMjMzODQgMS41MjAzNCAzLjIxMTY1IDEuNDgzNzkgMy4xOTY1MkMxLjQ0NzI1IDMuMTgxMzggMS40MDgwOCAzLjE3MzU5IDEuMzY4NTMgMy4xNzM1OUMxLjMyODk4IDMuMTczNTkgMS4yODk4MSAzLjE4MTM4IDEuMjUzMjcgMy4xOTY1MkMxLjIxNjczIDMuMjExNjUgMS4xODM1MiAzLjIzMzg0IDEuMTU1NTUgMy4yNjE4MUMxLjA5OTA3IDMuMzE4MjkgMS4wNjczNCAzLjM5NDkgMS4wNjczNCAzLjQ3NDc4QzEuMDY3MzQgMy41NTQ2NyAxLjA5OTA3IDMuNjMxMjggMS4xNTU1NSAzLjY4Nzc2TDEuNTgxNTEgNC4xMTM3MlpNMi4wMDc0NiA2Ljg3NDE0QzEuOTc5NSA2Ljg0NjE1IDEuOTQ2MyA2LjgyMzk0IDEuOTA5NzYgNi44MDg3OUMxLjg3MzIyIDYuNzkzNjUgMS44MzQwNCA2Ljc4NTg1IDEuNzk0NDggNi43ODU4NUMxLjc1NDkzIDYuNzg1ODUgMS43MTU3NSA2Ljc5MzY1IDEuNjc5MjEgNi44MDg3OUMxLjY0MjY3IDYuODIzOTQgMS42MDk0NyA2Ljg0NjE1IDEuNTgxNTEgNi44NzQxNEwxLjE1NTU1IDcuMzAwMDlDMS4wOTkwNyA3LjM1NjU3IDEuMDY3MzQgNy40MzMxOCAxLjA2NzM0IDcuNTEzMDdDMS4wNjczNCA3LjU5Mjk1IDEuMDk5MDcgNy42Njk1NiAxLjE1NTU1IDcuNzI2MDRDMS4yMTIwNCA3Ljc4MjUzIDEuMjg4NjUgNy44MTQyNiAxLjM2ODUzIDcuODE0MjZDMS40NDg0MSA3LjgxNDI2IDEuNTI1MDIgNy43ODI1MyAxLjU4MTUxIDcuNzI2MDRMMi4wMDc0NiA3LjMwMDA5QzIuMDM1NDUgNy4yNzIxMyAyLjA1NzY1IDcuMjM4OTMgMi4wNzI4IDcuMjAyMzlDMi4wODc5NSA3LjE2NTg0IDIuMDk1NzUgNy4xMjY2NyAyLjA5NTc1IDcuMDg3MTFDMi4wOTU3NSA3LjA0NzU1IDIuMDg3OTUgNy4wMDgzOCAyLjA3MjggNi45NzE4NEMyLjA1NzY1IDYuOTM1MjkgMi4wMzU0NSA2LjkwMjA5IDIuMDA3NDYgNi44NzQxNFpNMTIuNzE5NSA1LjE5MjlIMTIuMTE3NUMxMi4wNDEzIDUuMTk4MjkgMTEuOTcgNS4yMzIzNCAxMS45MTggNS4yODgyQzExLjg2NTkgNS4zNDQwNiAxMS44MzcgNS40MTc1OCAxMS44MzcgNS40OTM5M0MxMS44MzcgNS41NzAyOCAxMS44NjU5IDUuNjQzNzkgMTEuOTE4IDUuNjk5NjVDMTEuOTcgNS43NTU1MSAxMi4wNDEzIDUuNzg5NTYgMTIuMTE3NSA1Ljc5NDk1SDEyLjcxOTVDMTIuNzk1NyA1Ljc4OTU2IDEyLjg2NyA1Ljc1NTUxIDEyLjkxOSA1LjY5OTY1QzEyLjk3MTEgNS42NDM3OSAxMyA1LjU3MDI4IDEzIDUuNDkzOTNDMTMgNS40MTc1OCAxMi45NzExIDUuMzQ0MDYgMTIuOTE5IDUuMjg4MkMxMi44NjcgNS4yMzIzNCAxMi43OTU3IDUuMTk4MjkgMTIuNzE5NSA1LjE5MjlaTTEyLjQxODUgNC4xMTM3MkwxMi44NDQ0IDMuNjg3NzZDMTIuOTAwOSAzLjYzMTI4IDEyLjkzMjcgMy41NTQ2NyAxMi45MzI3IDMuNDc0NzhDMTIuOTMyNyAzLjM5NDkgMTIuOTAwOSAzLjMxODI5IDEyLjg0NDQgMy4yNjE4MUMxMi43ODggMy4yMDUzMiAxMi43MTE0IDMuMTczNTkgMTIuNjMxNSAzLjE3MzU5QzEyLjU1MTYgMy4xNzM1OSAxMi40NzUgMy4yMDUzMiAxMi40MTg1IDMuMjYxODFMMTEuOTkyNSAzLjY4Nzc2QzExLjkzNjEgMy43NDQyNSAxMS45MDQzIDMuODIwODYgMTEuOTA0MyAzLjkwMDc0QzExLjkwNDMgMy45ODA2MiAxMS45MzYxIDQuMDU3MjMgMTEuOTkyNSA0LjExMzcyQzEyLjA0OSA0LjE3MDIgMTIuMTI1NiA0LjIwMTkzIDEyLjIwNTUgNC4yMDE5M0MxMi4yODU0IDQuMjAxOTMgMTIuMzYyIDQuMTcwMiAxMi40MTg1IDQuMTEzNzJaTTEyLjQxODUgNi44NzQxNEMxMi4zNjIgNi44MTc2NSAxMi4yODU0IDYuNzg1OTIgMTIuMjA1NSA2Ljc4NTkyQzEyLjEyNTYgNi43ODU5MiAxMi4wNDkgNi44MTc2NSAxMS45OTI1IDYuODc0MTRDMTEuOTM2MSA2LjkzMDYyIDExLjkwNDMgNy4wMDcyMyAxMS45MDQzIDcuMDg3MTFDMTEuOTA0MyA3LjE2Njk5IDExLjkzNjEgNy4yNDM2IDExLjk5MjUgNy4zMDAwOUwxMi40MTg1IDcuNzI2MDRDMTIuNDQ2NSA3Ljc1NDAxIDEyLjQ3OTcgNy43NzYyIDEyLjUxNjIgNy43OTEzM0MxMi41NTI3IDcuODA2NDcgMTIuNTkxOSA3LjgxNDI2IDEyLjYzMTUgNy44MTQyNkMxMi42NzEgNy44MTQyNiAxMi43MTAyIDcuODA2NDcgMTIuNzQ2NyA3Ljc5MTMzQzEyLjc4MzMgNy43NzYyIDEyLjgxNjUgNy43NTQwMSAxMi44NDQ0IDcuNzI2MDRDMTIuODcyNCA3LjY5ODA3IDEyLjg5NDYgNy42NjQ4NyAxMi45MDk3IDcuNjI4MzNDMTIuOTI0OSA3LjU5MTc5IDEyLjkzMjcgNy41NTI2MiAxMi45MzI3IDcuNTEzMDdDMTIuOTMyNyA3LjQ3MzUxIDEyLjkyNDkgNy40MzQzNSAxMi45MDk3IDcuMzk3OEMxMi44OTQ2IDcuMzYxMjYgMTIuODcyNCA3LjMyODA2IDEyLjg0NDQgNy4zMDAwOUwxMi40MTg1IDYuODc0MTRaTTguNTA1MTQgMTIuNDE3Nkg1LjQ5NDg2QzUuNDE4NyAxMi40MjI5IDUuMzQ3NDIgMTIuNDU3IDUuMjk1MzcgMTIuNTEyOUM1LjI0MzMyIDEyLjU2ODcgNS4yMTQzOCAxMi42NDIyIDUuMjE0MzggMTIuNzE4NkM1LjIxNDM4IDEyLjc5NDkgNS4yNDMzMiAxMi44Njg0IDUuMjk1MzcgMTIuOTI0M0M1LjM0NzQyIDEyLjk4MDIgNS40MTg3IDEzLjAxNDIgNS40OTQ4NiAxMy4wMTk2SDguNTA1MTRDOC41ODEzIDEzLjAxNDIgOC42NTI1OCAxMi45ODAyIDguNzA0NjMgMTIuOTI0M0M4Ljc1NjY4IDEyLjg2ODQgOC43ODU2MiAxMi43OTQ5IDguNzg1NjIgMTIuNzE4NkM4Ljc4NTYyIDEyLjY0MjIgOC43NTY2OCAxMi41Njg3IDguNzA0NjMgMTIuNTEyOUM4LjY1MjU4IDEyLjQ1NyA4LjU4MTMgMTIuNDIyOSA4LjUwNTE0IDEyLjQxNzZaTTcgMC45Nzg1MTZDNS44MDI0NCAwLjk3ODUxNiA0LjY1MzkzIDEuNDU0MjQgMy44MDcxMiAyLjMwMTA1QzIuOTYwMzIgMy4xNDc4NSAyLjQ4NDU5IDQuMjk2MzYgMi40ODQ1OSA1LjQ5MzkzQzIuNDg0NTcgNi4yNTYxIDIuNjc3ODUgNy4wMDU4MiAzLjA0NjM3IDcuNjcyOThDMy40MTQ5IDguMzQwMTMgMy45NDY2MSA4LjkwMjkyIDQuNTkxNzggOS4zMDg2OVYxMC4wMDg2QzQuNTkxNzggMTAuMzQwNSA0Ljg2MjcxIDEwLjYxMTQgNS4xOTUzNCAxMC42MTE0SDguODA0NjZDOS4xMzcyOSAxMC42MTE0IDkuNDA4MjIgMTAuMzQwNSA5LjQwODIyIDEwLjAwNzhWOS4zMDc5NEMxMC4wNTMzIDguOTAyMjMgMTAuNTg0OSA4LjMzOTU2IDEwLjk1MzQgNy42NzI1NUMxMS4zMjIgNy4wMDU1NCAxMS41MTUzIDYuMjU1OTcgMTEuNTE1NCA1LjQ5MzkzQzExLjUxNTQgNC4yOTYzNiAxMS4wMzk3IDMuMTQ3ODUgMTAuMTkyOSAyLjMwMTA1QzkuMzQ2MDcgMS40NTQyNCA4LjE5NzU2IDAuOTc4NTE2IDcgMC45Nzg1MTZaTTcuMzk1ODUgOC4wMzk4NlY4LjgwNTIzSDYuNzE4NTRWOC4xMDMwOEM2LjI2NyA4LjA3ODI1IDUuODI3NSA3LjkzOTc3IDUuNTc2ODkgNy43ODkyNkw1Ljc3NzgzIDYuOTIzODFDNi4wNjY4MiA3LjA5OTkxIDYuNDU1ODkgNy4yNTA0MiA2Ljg5NTM5IDcuMjUwNDJDNy4yODI5NyA3LjI1MDQyIDcuNTQ3ODcgNy4wNzUwNyA3LjU0Nzg3IDYuNzk4ODhDNy41NDc4NyA2LjUyMzQ0IDcuMzM0MTQgNi4zNDczNCA2LjgyMDE0IDYuMTU5MkM2LjA5MzE2IDUuODk1OCA1LjYwMzk5IDUuNTE5NTEgNS42MDM5OSA0LjgwNDU3QzUuNjAzOTkgNC4xNTIxIDYuMDE3OSAzLjYzODA5IDYuNzQ0ODggMy40ODc1OFYyLjc4NjE4SDcuNDEwMTVWMy40Mzg2NkM3Ljg2MTY5IDMuNDUxNDYgOC4xNjI3MiAzLjU2MzU5IDguNDAwNTMgMy42NzY0N0w4LjE5ODg0IDQuNTAzNTVDOC4wMzU1MyA0LjQxNjI1IDcuNzA5NjcgNC4yNDAxNSA3LjIzMjU0IDQuMjQwMTVDNi43OTM4IDQuMjQwMTUgNi42NTYwOCA0LjQ1Mzg4IDYuNjU2MDggNC42NjY4NUM2LjY1NjA4IDQuOTA0NjYgNi44OTM4OSA1LjA2Nzk3IDcuNDcxODYgNS4yOTM3NEM4LjI3NDg1IDUuNjA3NTYgOC41ODg2NyA2LjAwODY4IDguNTg4NjcgNi42ODU5OUM4LjU4NzE3IDcuMzM3NzIgOC4xNzI1IDcuOTAyMTQgNy4zOTU4NSA4LjA0MDYyVjguMDM5ODZaIiBmaWxsPSIjODY5MDlDIi8+DQo8L3N2Zz4NCg==",
+"客户报备":"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZpZXdCb3g9IjAgMCAxNCAxNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCjxwYXRoIGQ9Ik00LjM2MTA3IDMuMDQ1MjVDNC4zNjEwNyA0LjUwMTI1IDUuNTQ0MDcgNS42ODQyNSA3LjAwMDA3IDUuNjg0MjVDOC40NTYwNyA1LjY4NDI1IDkuNjM5MDcgNC41MDEyNSA5LjYzOTA3IDMuMDQ1MjVDOS42MzkwNyAxLjU4OTI1IDguNDU2MDcgMC40MDYyNSA3LjAwMDA3IDAuNDA2MjVDNS41NDQwNyAwLjQwNjI1IDQuMzYxMDcgMS41ODkyNSA0LjM2MTA3IDMuMDQ1MjVaTTEyLjg4NzEgMTIuNzE5M0wxMC43ODAxIDYuNzQ4MjVDMTAuNjgyMSA2LjUwMzI1IDEwLjQzNzEgNi4zNDIyNSAxMC4xNzExIDYuMzQyMjVIMy44MjkwN0MzLjU2MzA3IDYuMzQyMjUgMy4zMTgwNyA2LjUwMzI1IDMuMjIwMDcgNi43NDgyNUwxLjExMzA3IDEyLjcxOTNDMC45MzgwNzIgMTMuMTM5MyAxLjI2MDA3IDEzLjYwMTIgMS43MjIwNyAxMy42MDEySDEyLjI3MTFDMTIuNzQwMSAxMy41OTQyIDEzLjA2MjEgMTMuMTM5MyAxMi44ODcxIDEyLjcxOTNaTTcuODEyMDcgMTIuMDQ3MkM3Ljg2MTA3IDEyLjQ5NTIgNy41MzkwNyAxMi45MDEzIDcuMDkxMDcgMTIuOTUwM0M2LjY0MzA3IDEyLjk5OTMgNi4yMzcwNyAxMi42NzcyIDYuMTg4MDcgMTIuMjI5MkM2LjE4MTA3IDEyLjE2NjMgNi4xODEwNyAxMi4xMDMyIDYuMTg4MDcgMTIuMDQ3Mkw2LjY0MzA3IDguMDI5MjVINi41MDMwN0M2LjIzNzA3IDguMDI5MjUgNi4wODMwNyA3LjczNTI1IDYuMjMwMDcgNy41MTEyNUw2LjcyNzA3IDYuNzk3MjVDNi44NjAwNyA2LjYwODI1IDcuMTQwMDcgNi42MDgyNSA3LjI2NjA3IDYuNzk3MjVMNy43NjMwNyA3LjUxMTI1QzcuOTEwMDcgNy43MjgyNSA3Ljc1NjA3IDguMDI5MjUgNy40OTAwNyA4LjAyOTI1SDcuMzUwMDdMNy44MTIwNyAxMi4wNDcyWiIgZmlsbD0iIzg2OTA5QyIvPg0KPC9zdmc+DQo=",
+"客户政策":"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZpZXdCb3g9IjAgMCAxNCAxNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCjxwYXRoIGQ9Ik0xMS43MjI1IDcuNzczOTZDMTEuNTQwMiA3LjI0ODcyIDExLjAyOSA2LjkxNjc1IDEwLjQ4MTkgNi45MTY3NUMxMC4zNDMyIDYuOTE2NzUgMTAuMjAyOSA2LjkzODU3IDEwLjA2NTggNi45ODM3N0M5LjM3OTk5IDcuMjA1MDggOS4wMTA2MSA3LjkxODkxIDkuMjM5NzIgOC41NzgxOEM5LjM2OTA4IDguOTUwNjggOS42NzQ1NiA5LjI0NTI1IDEwLjA2NTggOS4zNzMwNUw4Ljg0MDcyIDEwLjgwNTRIOC4zODU2MkM3Ljk2MTY5IDEwLjgwNTQgNy42MjAzNiAxMS4xMzU4IDcuNjIwMzYgMTEuNTQxVjExLjk4NjhDNy42MjAzNiAxMi4zOTUxIDcuOTYzMjUgMTIuNzIyNCA4LjM4NTYyIDEyLjcyMjRIMTIuNTc4MkMxMy4wMDA1IDEyLjcyMjQgMTMuMzQzNCAxMi4zOTIgMTMuMzQzNCAxMS45ODY4VjExLjUzNzlDMTMuMzQzNCAxMS4xMjk2IDEzLjAwMDUgMTAuODAyMyAxMi41NzgyIDEwLjgwMDdIMTIuMTI0NkwxMC44OTY1IDkuMzY4MzhDMTEuNTgyMiA5LjE0NzA2IDExLjk1MzIgOC40MzMyNCAxMS43MjI1IDcuNzczOTZaIiBmaWxsPSIjODY5MDlDIi8+DQo8cGF0aCBkPSJNOS43NTcyOSAxLjc1SDEuNzY2NUMxLjI3Mzk5IDEuNzUgMC44NzUgMi4xMzM0MSAwLjg3NSAyLjYwNzIxVjExLjg2NTFDMC44NzUgMTIuMzM4OSAxLjI3Mzk5IDEyLjcyMjMgMS43NjY1IDEyLjcyMjNINy4xMzI2NkM3LjE0NjY4IDEyLjcyMjMgNy4xNTc1OSAxMi43MTkyIDcuMTY4NSAxMi43MTYxQzcuMDI5NzkgMTIuNTAyNiA2Ljk1MDMgMTIuMjUzMiA2Ljk1MDMgMTEuOTgzNlYxMS41MzQ3QzYuOTUwMyAxMC43NzU3IDcuNTkzOTkgMTAuMTU1NCA4LjM4NDE5IDEwLjE1NTRIOC41MjI5TDkuMDczMDcgOS41MTE2OEM4Ljg2MTExIDkuMzA1OTQgOC43MDA1OCA5LjA1MTkgOC42MDM5NSA4Ljc3OTE1QzguMjU3OTQgNy43ODQ3OCA4LjgxNTkxIDYuNzA0NjkgOS44NTA4IDYuMzcxMTZDMTAuMDUzNCA2LjMwNDE0IDEwLjI2NjkgNi4yNzE0MSAxMC40ODA1IDYuMjcxNDFDMTAuNTM2NiA2LjI3MTQxIDEwLjU5MjcgNi4yNzQ1MyAxMC42NDg4IDYuMjc3NjRWMi42MDg3N0MxMC42NTAzIDIuMTMzNDEgMTAuMjQ5OCAxLjc1IDkuNzU3MjkgMS43NVpNMy4wNDE0MSAzLjk4MTg3SDUuMzE2OTJDNS41NjE2MiAzLjk4MTg3IDUuNzYyNjcgNC4xNzUxMyA1Ljc2MjY3IDQuNDEwNDhDNS43NjI2NyA0LjY0NzM4IDUuNTYzMTggNC44MzkwOCA1LjMxNjkyIDQuODM5MDhIMy4wNDE0MUMyLjc5NjcyIDQuODM5MDggMi41OTU2NiA0LjY0NTgyIDIuNTk1NjYgNC40MTA0OEMyLjU5NTY2IDQuMTczNTggMi43OTUxNiAzLjk4MTg3IDMuMDQxNDEgMy45ODE4N1pNNi42OTkzNyA5LjkwMTMySDMuMDQxNDFDMi43OTY3MiA5LjkwMTMyIDIuNTk1NjYgOS43MDgwNiAyLjU5NTY2IDkuNDcxMTVDMi41OTU2NiA5LjIzNTgxIDIuNzk1MTYgOS4wNDI1NSAzLjA0MTQxIDkuMDQyNTVINi42OTkzN0M2Ljk0NDA3IDkuMDQyNTUgNy4xNDUxMiA5LjIzNTgxIDcuMTQ1MTIgOS40NzExNUM3LjE0NjY4IDkuNzA4MDYgNi45NDcxOSA5LjkwMTMyIDYuNjk5MzcgOS45MDEzMlpNNy4zNjggNy4zNzAySDMuMDQxNDFDMi43OTY3MiA3LjM3MDIgMi41OTU2NiA3LjE3Njk0IDIuNTk1NjYgNi45NDAwNEMyLjU5NTY2IDYuNzA0NjkgMi43OTUxNiA2LjUxMTQzIDMuMDQxNDEgNi41MTE0M0g3LjM2OEM3LjYxMjY5IDYuNTExNDMgNy44MTM3NSA2LjcwNDY5IDcuODEzNzUgNi45NDAwNEM3LjgxMzc1IDcuMTc1MzggNy42MTU4MSA3LjM3MDIgNy4zNjggNy4zNzAyWiIgZmlsbD0iIzg2OTA5QyIvPg0KPC9zdmc+DQo=",
+"项目":"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZpZXdCb3g9IjAgMCAxNCAxNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCjxwYXRoIGQ9Ik0xMS41MjgyIDIuMDg5OThDMTEuNDI5OSAxLjk5MTY0IDExLjMzMTYgMS43OTQ5NiAxMS4xMzQ5IDEuNjk2NjNDMTEuMDM2NSAxLjU5ODI5IDEwLjkzODIgMS40MDE2MSAxMC44Mzk5IDEuMzAzMjdDMTAuNzkzOCAxLjIxMjk1IDEwLjcyMzMgMS4xMzc0IDEwLjYzNjMgMS4wODUyNEMxMC41NDk0IDEuMDMzMDcgMTAuNDQ5NSAxLjAwNjQgMTAuMzQ4MiAxLjAwODI1SDMuODU3NzhDMy42ODc0MyAwLjk4MjU0NCAzLjUxMzQ1IDEuMDE3MzQgMy4zNjYwOSAxLjEwNjU5QzMuMjY3NzUgMS4yMDQ5MyAzLjE2OTQxIDEuMjA0OTMgMy4wNzEwNyAxLjMwMzI3TDIuNzc2MDUgMS41OTgyOUwyLjI4NDM2IDIuMDg5OThDMi4xODYwMiAyLjI4NjY2IDEuOTg5MzQgMi40ODMzNCAxLjg5MSAyLjY4MDAySDEyLjAxOTlDMTEuODIzMyAyLjQ4MzM0IDExLjcyNDkgMi4yODY2NiAxMS41MjgyIDIuMDg5OThaTTExLjYyNjYgOC42Nzg3MUgyLjE4NjAyQzIuMDI2MjggOC42NjY0MiAxLjg2NTY5IDguNjg2MTkgMS43MTM3IDguNzM2ODVDMS41NjE3MSA4Ljc4NzUyIDEuNDIxMzggOC44NjgwNSAxLjMwMDk2IDguOTczNzNDMS4xMTg3OCA5LjE5NjM4IDEuMDE1MDggOS40NzI5IDEuMDA1OTUgOS43NjA0NFYxMS42Mjg5QzAuOTg3MDE2IDExLjc5ODEgMS4wMTM0OCAxMS45NjkyIDEuMDgyNjEgMTIuMTI0OEMxLjE1MTc0IDEyLjI4MDMgMS4yNjEwNSAxMi40MTQ2IDEuMzk5MyAxMi41MTM5QzEuNjEzMTIgMTIuNzExIDEuODk1MzcgMTIuODE2OCAyLjE4NjAyIDEyLjgwOUgxMS41MjgyQzExLjY4OCAxMi44MjEyIDExLjg0ODYgMTIuODAxNSAxMi4wMDA2IDEyLjc1MDhDMTIuMTUyNSAxMi43MDAyIDEyLjI5MjkgMTIuNjE5NiAxMi40MTMzIDEyLjUxMzlDMTIuNjEwMyAxMi4zMDAxIDEyLjcxNjIgMTIuMDE3OSAxMi43MDgzIDExLjcyNzJWOS43NjA0NEMxMi43MTYyIDkuNDY5NzkgMTIuNjEwMyA5LjE4NzU1IDEyLjQxMzMgOC45NzM3M0MxMi4zMTUgOC43NzcwNSAxMi4wMTk5IDguNjc4NzEgMTEuNjI2NiA4LjY3ODcxWk03Ljg4OTY5IDExLjAzODlDNy43OTEzNSAxMS4xMzcyIDcuNzkxMzUgMTEuMTM3MiA3LjY5MzAxIDExLjEzNzJINi4yMTc5MkM2LjE2NDUzIDExLjE0MzkgNi4xMTAzMiAxMS4xMzg1IDYuMDU5MjcgMTEuMTIxNUM2LjAwODIyIDExLjEwNDQgNS45NjE2MyAxMS4wNzYyIDUuOTIyOTEgMTEuMDM4OUM1LjkyMjkxIDEwLjk0MDUgNS44MjQ1NyAxMC44NDIyIDUuODI0NTcgMTAuNzQzOEM1LjgyNDU3IDEwLjY0NTUgNS44MjQ1NyAxMC41NDcyIDUuOTIyOTEgMTAuNTQ3MkM2LjAyMTI1IDEwLjQ0ODggNi4wMjEyNSAxMC40NDg4IDYuMjE3OTIgMTAuNDQ4OEg3LjU5NDY3QzcuNjkzMDEgMTAuNDQ4OCA3Ljc5MTM1IDEwLjQ0ODggNy43OTEzNSAxMC41NDcyQzcuODg5NjkgMTAuNjQ1NSA3Ljg4OTY5IDEwLjY0NTUgNy44ODk2OSAxMC43NDM4QzcuOTg4MDMgMTAuODQyMiA3Ljg4OTY5IDEwLjk0MDUgNy44ODk2OSAxMS4wMzg5Wk0xMi41MTE2IDQuMDU2NzdDMTIuMzkxMiAzLjk1MTA5IDEyLjI1MDkgMy44NzA1NiAxMi4wOTg5IDMuODE5ODlDMTEuOTQ2OSAzLjc2OTIzIDExLjc4NjMgMy43NDk0NiAxMS42MjY2IDMuNzYxNzVIMi4xODYwMkMyLjAyNjI4IDMuNzQ5NDYgMS44NjU2OSAzLjc2OTIzIDEuNzEzNyAzLjgxOTg5QzEuNTYxNzEgMy44NzA1NiAxLjQyMTM4IDMuOTUxMDkgMS4zMDA5NiA0LjA1Njc3QzEuMjA0ODYgNC4xNDMyOSAxLjEyODcgNC4yNDk2NiAxLjA3Nzc3IDQuMzY4NTJDMS4wMjY4MyA0LjQ4NzM3IDEuMDAyMzIgNC42MTU4OCAxLjAwNTk1IDQuNzQ1MTRWNi43MTE5M0MwLjk5ODEzIDcuMDAyNTcgMS4xMDM5NyA3LjI4NDggMS4zMDA5NiA3LjQ5ODY0QzEuNDIxMzggNy42MDQzMiAxLjU2MTcxIDcuNjg0ODUgMS43MTM3IDcuNzM1NTFDMS44NjU2OSA3Ljc4NjE4IDIuMDI2MjggNy44MDU5NSAyLjE4NjAyIDcuNzkzNjZIMTEuNjI2NkMxMS43ODYzIDcuODA1OTUgMTEuOTQ2OSA3Ljc4NjE4IDEyLjA5ODkgNy43MzU1MUMxMi4yNTA5IDcuNjg0ODUgMTIuMzkxMiA3LjYwNDMyIDEyLjUxMTYgNy40OTg2NEMxMi43MDg2IDcuMjg0OCAxMi44MTQ1IDcuMDAyNTcgMTIuODA2NyA2LjcxMTkzVjQuNzQ1MTRDMTIuODEwMyA0LjYxNTg4IDEyLjc4NTggNC40ODczNyAxMi43MzQ4IDQuMzY4NTJDMTIuNjgzOSA0LjI0OTY2IDEyLjYwNzcgNC4xNDMyOSAxMi41MTE2IDQuMDU2NzdaTTcuNTk0NjcgNi4xMjE4OUg2LjIxNzkyQzYuMTE5NTkgNi4xMjE4OSA2LjAyMTI1IDYuMTIxODkgNi4wMjEyNSA2LjAyMzU1QzUuOTMzMjMgNS45NDIxOSA1Ljg2NTgyIDUuODQxMDcgNS44MjQ1NyA1LjcyODUzQzUuODI0NTcgNS42MzAyIDUuODI0NTcgNS41MzE4NiA1LjkyMjkxIDUuNTMxODZDNi4wMjEyNSA1LjQzMzUyIDYuMDIxMjUgNS40MzM1MiA2LjIxNzkyIDUuNDMzNTJINy41OTQ2N0M3LjY5MzAxIDUuNDMzNTIgNy43OTEzNSA1LjQzMzUyIDcuNzkxMzUgNS41MzE4NkM3Ljg0MjM4IDUuNTM1MzEgNy44OTA0MiA1LjU1NzE0IDcuOTI2NTkgNS41OTMzQzcuOTYyNzUgNS42Mjk0NiA3Ljk4NDU4IDUuNjc3NTEgNy45ODgwMyA1LjcyODUzQzcuODg5NjkgNi4wMjM1NSA3Ljc5MTM1IDYuMTIxODkgNy41OTQ2NyA2LjEyMTg5WiIgZmlsbD0iIzg2OTA5QyIvPg0KPC9zdmc+DQo=",
+"达人广告":"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZpZXdCb3g9IjAgMCAxNCAxNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCjxwYXRoIGQ9Ik03IDYuNDE2NzVDOC40NDk3NSA2LjQxNjc1IDkuNjI1IDUuMjQxNSA5LjYyNSAzLjc5MTc1QzkuNjI1IDIuMzQyIDguNDQ5NzUgMS4xNjY3NSA3IDEuMTY2NzVDNS41NTAyNSAxLjE2Njc1IDQuMzc1IDIuMzQyIDQuMzc1IDMuNzkxNzVDNC4zNzUgNS4yNDE1IDUuNTUwMjUgNi40MTY3NSA3IDYuNDE2NzVaIiBmaWxsPSIjODY5MDlDIiBzdHJva2U9IiM4NjkwOUMiIHN0cm9rZS13aWR0aD0iMS4zMzMzMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPg0KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik05LjI5MzQ2IDcuMDA0NDZDOS43NjM2NCA3LjA2NjU1IDEwLjIyOTYgNy4zNDA5NCAxMC42MzUgNy42Nzc4QzExLjA1MzMgOC4wMjU0MiAxMS40NjUzIDguNDg4MjYgMTEuODI3OSA5LjAxNjc5QzEyLjQ0NjEgOS45MTc4NSAxMi45NTg0IDExLjA2NzEgMTMuMDkwOCAxMi4yNDkzSDEzLjQxNzJDMTMuNzM5IDEyLjI0OTcgMTMuOTk5OSAxMi41MTExIDE0IDEyLjgzMjlDMTQgMTMuMTU0OSAxMy43MzkxIDEzLjQxNjIgMTMuNDE3MiAxMy40MTY2SDAuNTgzNjE4QzAuMjYxNDUyIDEzLjQxNjYgMCAxMy4xNTUxIDAgMTIuODMyOUMwLjAwMDE0MjcyIDEyLjUxMDkgMC4yNjE1NCAxMi4yNDkzIDAuNTgzNjE4IDEyLjI0OTNIMC45MDU3NjJDMS4wMjI5NSAxMS4wOTY3IDEuNDczMzYgMTAuMDE1NiAyLjA2NzAyIDkuMTQxNTRDMi43NTIwNiA4LjEzMzIgMy42Nzc3MiA3LjMyNjc2IDQuNjA0IDcuMDI3NTNMNC42ODYwNCA3LjAwNzg3QzQuODc2ODMgNi45NzU2MiA1LjA3NDA2IDcuMDQwMSA1LjIwODk4IDcuMTgzOUw1LjIxMzI2IDcuMTg4MTdDNS4yMTU5NyA3LjE5MTA2IDUuMjIwMDQgNy4xOTU0NSA1LjIyNTIyIDcuMjAwOTlDNS4yMzU3MiA3LjIxMjIxIDUuMjUxNDkgNy4yMjkyNyA1LjI3MTM2IDcuMjUwNTVDNS4zMTExNiA3LjI5MzE2IDUuMzY5MDIgNy4zNTQ3IDUuNDQwNTUgNy40MzE3QzUuNTg0MTUgNy41ODYyOSA1Ljc4NDI1IDcuODAzMDQgNi4wMTA1IDguMDUwMzZDNi4zMTg0OCA4LjM4NzAxIDYuNjc3MDIgOC43ODQ2IDcuMDA4NTQgOS4xNjIwNUw4Ljc4MzMzIDcuMTkyNDVMOC44MzQ1OSA3LjE0Mjg4QzguOTU5NzYgNy4wMzQzIDkuMTI2OTMgNi45ODI1NSA5LjI5MzQ2IDcuMDA0NDZaIiBmaWxsPSIjODY5MDlDIi8+DQo8L3N2Zz4NCg==",
+"物业社群零售":"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZpZXdCb3g9IjAgMCAxNCAxNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCjxwYXRoIGQ9Ik0xMS4zNDA4IDUuNjI3MzRIMTEuNDA5Mkg5LjYyNVYzLjQ4MjkxQzkuNjI1IDMuMDA5MSAxMC4wMDkxIDIuNjI1IDEwLjQ4MjkgMi42MjVDMTAuOTU2NyAyLjYyNSAxMS4zNDA4IDMuMDA5MSAxMS4zNDA4IDMuNDgyOTFWNS42MjczNFoiIGZpbGw9IiM4NjkwOUMiLz4NCjxwYXRoIGQ9Ik0xMy4zMDY4IDcuMzMzNjlMNy43NTA1NSAxLjY2MTIzQzcuNTQ0MSAxLjQ2MTYyIDcuMjcwNjcgMS4zMjc2NCA2Ljk5NTg2IDEuMzI3NjRDNi43MjEwNiAxLjMyNzY0IDYuNDQ3NjIgMS40NjE2MiA2LjI0MTE3IDEuNjYxMjNMMC42ODQ5MjQgNy4zMzM2OUMwLjUxNDAyNSA3LjUzMzMgMC40NDQyOTkgNy45MDEwNyAwLjU0ODIwNSA4LjE2NzY4QzAuNjUwNzQ0IDguNDM1NjQgMC44OTEzNjkgOC42NjgwNyAxLjEzMDYzIDguNjY4MDdIMi4zNjUyQzIuNDMzNTYgOC42NjgwNyAyLjUzNjEgOC41MzQwOCAyLjUzNjEgOC42MzUyNVYxMS41NzJDMi41MzYxIDEyLjE3MjIgMi45MTM0NCAxMi42NzI2IDMuNDk1ODYgMTIuNjcyNkg1LjE1NTA0QzUuNzA3MzMgMTIuNjcyNiA2LjE1NTA0IDEyLjIyNDggNi4xNTUwNCAxMS42NzI2VjkuNDM2NDNDNi4xNTUwNCA5LjA3MDAyIDYuNjY5MSA5LjAwMzAzIDcuMDQ2NDUgOS4wMDMwM0g3LjI4NzA3QzcuNjY0NDIgOS4wMDMwMyA4LjE3ODQ4IDkuMDcwMDIgOC4xNzg0OCA5LjQzNjQzVjExLjY3MzlDOC4xNzg0OCAxMi4yMjYyIDguNjI2MTkgMTIuNjczOSA5LjE3ODQ4IDEyLjY3MzlIMTAuNDk0NUMxMS4wNzY5IDEyLjY3MzkgMTEuNDU0MyAxMi4xNzM1IDExLjQ1NDMgMTEuNTczM1Y4LjYwMjQ0QzExLjQ1NDMgOC41MzU0NSAxMS41NTY4IDguNjY5NDMgMTEuNjI1MiA4LjY2OTQzSDEyLjg1OTdDMTMuMTM0NSA4LjY2OTQzIDEzLjMzOTYgOC40MDI4MyAxMy40NDIxIDguMTY5MDRDMTMuNTQ3NCA3LjkwMTA3IDEzLjUxMzIgNy41MDA0OSAxMy4zMDY4IDcuMzMzNjlaIiBmaWxsPSIjODY5MDlDIi8+DQo8L3N2Zz4NCg==",
+"自营账号":"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZpZXdCb3g9IjAgMCAxNCAxNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCjxwYXRoIGQ9Ik02LjUgNi4zODIzMUM3LjMxNzk5IDYuMzgyMzEgOC4xMDI0OSA2LjA0NjEgOC42ODA4OSA1LjQ0NzY0QzkuMjU5MyA0Ljg0OTE4IDkuNTg0MjUgNC4wMzc1IDkuNTg0MjUgMy4xOTExNUM5LjU4NDI1IDIuMzQ0ODEgOS4yNTkzIDEuNTMzMTIgOC42ODA4OSAwLjkzNDY2N0M4LjEwMjQ5IDAuMzM2MjEgNy4zMTc5OSAwIDYuNSAwQzUuNjgyMDEgMCA0Ljg5NzUxIDAuMzM2MjEgNC4zMTkxMSAwLjkzNDY2N0MzLjc0MDcgMS41MzMxMiAzLjQxNTc1IDIuMzQ0ODEgMy40MTU3NSAzLjE5MTE1QzMuNDE1NzUgNC4wMzc1IDMuNzQwNyA0Ljg0OTE4IDQuMzE5MTEgNS40NDc2NEM0Ljg5NzUxIDYuMDQ2MSA1LjY4MjAxIDYuMzgyMzEgNi41IDYuMzgyMzFaTTguMTI1IDcuMTE1MzZINC44NzVDMy41ODIwNyA3LjExNTM2IDIuMzQyMDkgNy42NDY3OCAxLjQyNzg1IDguNTkyNzFDMC41MTM2MTUgOS41Mzg2NCAwIDEwLjgyMTYgMCAxMi4xNTkzQzAgMTIuMzgyMyAwLjA4NTYwMjYgMTIuNTk2MSAwLjIzNzk3NiAxMi43NTM4QzAuMzkwMzQ5IDEyLjkxMTQgMC41OTcwMTIgMTMgMC44MTI1IDEzSDEyLjE4NzVDMTIuNDAzIDEzIDEyLjYwOTcgMTIuOTExNCAxMi43NjIgMTIuNzUzOEMxMi45MTQ0IDEyLjU5NjEgMTMgMTIuMzgyMyAxMyAxMi4xNTkzQzEzIDEwLjgyMTYgMTIuNDg2NCA5LjUzODY0IDExLjU3MjEgOC41OTI3MUMxMC42NTc5IDcuNjQ2NzggOS40MTc5MyA3LjExNTM2IDguMTI1IDcuMTE1MzZaIiBmaWxsPSIjODY5MDlDIi8+DQo8L3N2Zz4NCg==",
+"自营素材":"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZpZXdCb3g9IjAgMCAxNCAxNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF83NDQxXzE0MTE3KSI+DQo8cGF0aCBkPSJNMy40ODYgNi4xMzE5MUMzLjczOCA2LjEzMTkxIDMuOTUyNjcgNi4yMjA1OCA0LjEzIDYuMzk3OTFDNC4zMDczMyA2LjU3NTI1IDQuMzk2IDYuNzg5OTEgNC4zOTYgNy4wNDE5MUM0LjM5NiA3LjI4NDU4IDQuMzA3MzMgNy40OTY5MSA0LjEzIDcuNjc4OTFDMy45NTI2NyA3Ljg2MDkxIDMuNzM4IDcuOTUxOTEgMy40ODYgNy45NTE5MUMzLjIzNCA3Ljk1MTkxIDMuMDE5MzMgNy44NjA5MSAyLjg0MiA3LjY3ODkxQzIuNjY0NjcgNy40OTY5MSAyLjU3NiA3LjI4NDU4IDIuNTc2IDcuMDQxOTFDMi41NzYgNi43ODk5MSAyLjY2NDY3IDYuNTc1MjUgMi44NDIgNi4zOTc5MUMzLjAxOTMzIDYuMjIwNTggMy4yMzQgNi4xMzE5MSAzLjQ4NiA2LjEzMTkxWk0xMC41NDIgMC45MDk5MTJDMTAuOTUyNyAwLjkwOTkxMiAxMS4zMTY3IDAuOTgyMjQ1IDExLjYzNCAxLjEyNjkxQzExLjk1MTMgMS4yNzE1OCAxMi4yMTk3IDEuNDU4MjUgMTIuNDM5IDEuNjg2OTFDMTIuNjU4MyAxLjkxNTU4IDEyLjgyNjMgMi4xNzQ1OCAxMi45NDMgMi40NjM5MUMxMy4wNTk3IDIuNzUzMjUgMTMuMTE4IDMuMDM3OTEgMTMuMTE4IDMuMzE3OTFWMTAuNDcxOUMxMy4xMTggMTAuNjg2NiAxMy4wNjkgMTAuODk2NiAxMi45NzEgMTEuMTAxOUMxMi44NzMgMTEuMzA3MiAxMi43NDIzIDExLjQ5MzkgMTIuNTc5IDExLjY2MTlDMTIuNDE1NyAxMS44Mjk5IDEyLjIyOSAxMS45NjUyIDEyLjAxOSAxMi4wNjc5QzExLjgwOSAxMi4xNzA2IDExLjU5MiAxMi4yMjE5IDExLjM2OCAxMi4yMjE5VjQuMzk1OTFDMTEuMzY4IDQuMTUzMjUgMTEuMzIxMyAzLjkyNjkxIDExLjIyOCAzLjcxNjkxQzExLjEzNDcgMy41MDY5MSAxMS4wMDg3IDMuMzIyNTggMTAuODUgMy4xNjM5MUMxMC42OTEzIDMuMDA1MjUgMTAuNTA3IDIuODc5MjUgMTAuMjk3IDIuNzg1OTFDMTAuMDg3IDIuNjkyNTggOS44NjA2NyAyLjY0NTkxIDkuNjE4IDIuNjQ1OTFIMS43NUMxLjc1IDIuNDQwNTggMS43OTY2NyAyLjIzNTI1IDEuODkgMi4wMjk5MUMxLjk4MzMzIDEuODI0NTggMi4xMDkzMyAxLjYzNzkxIDIuMjY4IDEuNDY5OTFDMi40MjY2NyAxLjMwMTkxIDIuNjEzMzMgMS4xNjY1OCAyLjgyOCAxLjA2MzkxQzMuMDQyNjcgMC45NjEyNDUgMy4yNzEzMyAwLjkwOTkxMiAzLjUxNCAwLjkwOTkxMkgxMC41NDJaTTkuMzI0IDMuNTI3OTFDOS43NDQgMy41Mjc5MSAxMC4wNDI3IDMuNjQyMjUgMTAuMjIgMy44NzA5MUMxMC4zOTczIDQuMDk5NTggMTAuNDg2IDQuNDA1MjUgMTAuNDg2IDQuNzg3OTFWMTMuMDMzOUMxMC40ODYgMTMuMjY3MiAxMC4zODggMTMuNDg2NiAxMC4xOTIgMTMuNjkxOUM5Ljk5NiAxMy44OTcyIDkuNzQ4NjcgMTMuOTk5OSA5LjQ1IDEzLjk5OTlIMC45NjZDMC43MTQgMTMuOTk5OSAwLjQ5IDEzLjg5NzIgMC4yOTQgMTMuNjkxOUMwLjA5OCAxMy40ODY2IDAgMTMuMjM5MiAwIDEyLjk0OTlWNC41NDk5MUMwIDQuMjUxMjUgMC4wODE2NjY3IDQuMDA2MjUgMC4yNDUgMy44MTQ5MUMwLjQwODMzMyAzLjYyMzU4IDAuNjI1MzMzIDMuNTI3OTEgMC44OTYgMy41Mjc5MUg5LjMyNFpNOC43NSA1LjY1NTkxQzguNzUgNS41NTMyNSA4LjcxNzMzIDUuNDY5MjUgOC42NTIgNS40MDM5MUM4LjU4NjY3IDUuMzM4NTggOC41MDI2NyA1LjMwNTkxIDguNCA1LjMwNTkxSDIuMDg2QzEuOTgzMzMgNS4zMDU5MSAxLjg5OTMzIDUuMzM4NTggMS44MzQgNS40MDM5MUMxLjc2ODY3IDUuNDY5MjUgMS43MzYgNS41NTMyNSAxLjczNiA1LjY1NTkxVjguNzc3OTFDMS44MiA4Ljg4MDU4IDEuODk3IDguOTk0OTEgMS45NjcgOS4xMjA5MUMyLjAzNyA5LjI0NjkxIDIuMTIzMzMgOS4zNjU5MSAyLjIyNiA5LjQ3NzkxQzIuMzI4NjcgOS41ODk5MSAyLjQ2NCA5LjY4NTU4IDIuNjMyIDkuNzY0OTFDMi44IDkuODQ0MjUgMy4wMzMzMyA5Ljg4MzkxIDMuMzMyIDkuODgzOTFDMy43NzA2NyA5Ljg4MzkxIDQuMTI3NjcgOS44MTM5MSA0LjQwMyA5LjY3MzkxQzQuNjc4MzMgOS41MzM5MSA0LjkyMSA5LjM1NjU4IDUuMTMxIDkuMTQxOTFDNS4zNDEgOC45MjcyNSA1LjUzNyA4LjY5NjI1IDUuNzE5IDguNDQ4OTFDNS45MDEgOC4yMDE1OCA2LjExOCA3Ljk2ODI1IDYuMzcgNy43NDg5MUM2LjYyMiA3LjUyOTU4IDYuOTM0NjcgNy4zNDI5MSA3LjMwOCA3LjE4ODkxQzcuNjgxMzMgNy4wMzQ5MSA4LjE2MiA2Ljk0ODU4IDguNzUgNi45Mjk5MVY1LjY1NTkxWiIgZmlsbD0iIzg2OTA5QyIvPg0KPC9nPg0KPGRlZnM+DQo8Y2xpcFBhdGggaWQ9ImNsaXAwXzc0NDFfMTQxMTciPg0KPHJlY3Qgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiBmaWxsPSJ3aGl0ZSIvPg0KPC9jbGlwUGF0aD4NCjwvZGVmcz4NCjwvc3ZnPg0K",
+"其他":"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZpZXdCb3g9IjAgMCAxNCAxNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCjxwYXRoIGQ9Ik0xMi44MjExIDIuNjUzMTlWNS41MTY3MkMxMi44MjExIDUuODYyODMgMTIuNjg3NyA2LjE4ODQyIDEyLjQ0NDcgNi40MzMwNEMxMi4yMDE3IDYuNjc4NDUgMTEuODc3NiA2LjgxMzQ2IDExLjUzMzIgNi44MTM0Nkg4LjY5NDI3QzcuOTg0MTUgNi44MTM0NiA3LjQwNjU5IDYuMjMxNzkgNy40MDY1OSA1LjUxNTlWMi42NTIzN0M3LjQwNjU5IDEuOTM3MyA3Ljk4NDE1IDEuMzU1NTkgOC42OTQyNyAxLjM1NTU5SDExLjUzMjVDMTIuMjQzNCAxLjM1NjQyIDEyLjgyMTEgMS45MzgxMiAxMi44MjExIDIuNjUzMTlaTTUuMzQ3MjMgNy40OTkxMkgyLjUwODI1QzEuNzk4MDcgNy40OTkxMiAxLjIyMDQ3IDguMDgwODUgMS4yMjA0NyA4Ljc5NTg5VjExLjY1OTRDMS4yMjA0NyAxMi4zNzQ1IDEuNzk4MDcgMTIuOTU3MSAyLjUwODI1IDEyLjk1NzFINS4zNDcyNUM1LjY5MTY3IDEyLjk1NzEgNi4wMTQ4IDEyLjgyMiA2LjI1ODY0IDEyLjU3NjZDNi41MDE2MiAxMi4zMzIgNi42MzQ5OSAxMi4wMDYzIDYuNjM0OTkgMTEuNjYwMlY4Ljc5NjcxQzYuNjM0OTkgOC4wODA4NCA2LjA1NzM5IDcuNDk5MTIgNS4zNDcyMyA3LjQ5OTEyWk0xMS41MjQzIDcuNTQyNTJIOC42NjA3MUM3Ljk0NTY3IDcuNTQyNTIgNy4zNjMxOCA4LjEyMDAyIDcuMzYzMTggOC44MzAyOFYxMS42NjkyQzcuMzYzMTggMTIuMDEzNiA3LjQ5ODE5IDEyLjMzNjkgNy43NDM2NyAxMi41ODA3QzcuOTg4MTkgMTIuODIzNiA4LjMxMzg1IDEyLjk1NzEgOC42NTk5NSAxMi45NTcxSDExLjUyMzRDMTIuMjM4NiAxMi45NTcxIDEyLjgyMDIgMTIuMzc5NCAxMi44MjAyIDExLjY2OTJWOC44MzEwOEMxMi44MjExIDguMTIwMDEgMTIuMjM5NCA3LjU0MjUyIDExLjUyNDMgNy41NDI1MlpNNS4zODE1NSAxLjM1NjQySDIuNTE4MDZDMS44MDI5NSAxLjM1NjQyIDEuMjIwNDYgMS45MzQwMiAxLjIyMDQ2IDIuNjQ0MjVWNS40ODMyQzEuMjIwNDYgNS44Mjc2NiAxLjM1NTQ3IDYuMTUwNzYgMS42MDA5MSA2LjM5NDU5QzEuODQ1NTIgNi42Mzc1NyAyLjE3MTE2IDYuNzcxMDEgMi41MTcyMiA2Ljc3MTAxSDUuMzgwNzhDNi4wOTU4MiA2Ljc3MTAxIDYuNjc3NTIgNi4xOTMzNyA2LjY3NzUyIDUuNDgzMThWMi42NDMzOUM2LjY3ODMzIDEuOTM0MDIgNi4wOTY2NiAxLjM1NjQyIDUuMzgxNTUgMS4zNTY0MloiIGZpbGw9IiM4NjkwOUMiLz4NCjwvc3ZnPg0K"};
+const sidebarNewBadge="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDYiIGhlaWdodD0iMTkiIHZpZXdCb3g9IjAgMCA0NiAxOSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCjxnIGZpbHRlcj0idXJsKCNmaWx0ZXIwX2lfNjc4M18xMjcwNzcpIj4NCjxwYXRoIGQ9Ik0wLjAzNTMxNzcgNi4yNjU1MkMwLjAxNTgxMjMgMi45NTE4NyAyLjY4NjI1IDAuMjQ5ODEzIDUuOTk5OSAwLjIzMDMwN0wzOC45OTkzIDAuMDM2MDYwMUM0Mi4zMTMgMC4wMTY1NTQ2IDQ1LjAxNSAyLjY4Njk5IDQ1LjAzNDUgNi4wMDA2NEw0NS4wNjk5IDEyLjAwMDVDNDUuMDg5NCAxNS4zMTQyIDQyLjQxODkgMTguMDE2MiAzOS4xMDUzIDE4LjAzNTdMMi4xMDU5MiAxOC4yNTM1QzEuMDAxMzcgMTguMjYgMC4xMDA2ODIgMTcuMzY5OSAwLjA5NDE4MDUgMTYuMjY1M0wwLjAzNTMxNzcgNi4yNjU1MloiIGZpbGw9IiNGRjZBMDAiLz4NCjxwYXRoIGQ9Ik04Ljg2ODQzIDEzLjIxMzlMOC44MTk0MSA0Ljg4NjA2TDEyLjQxOTMgNC44NjQ4N0wxNC4xNzggMTAuMDc0NkwxNC4yNSAxMC4wNzQyTDE0LjIxOTMgNC44NTQyN0wxNi41NDczIDQuODQwNTdMMTYuNTk2MyAxMy4xNjg0TDEzLjI3MjQgMTMuMTg4TDExLjI1OTYgNy42MzE3NEwxMS4xODc2IDcuNjMyMTdMMTEuMjIwNCAxMy4yMDAxTDguODY4NDMgMTMuMjEzOVpNMjQuNzAzIDkuNDYwNjRDMjQuNzA2MSA5Ljk4ODYzIDI0LjY3MjUgMTAuMzg0OCAyNC42MzcgMTAuNDgxTDIwLjY1NDUgMTAuNzQ0NUMyMC43ODk4IDExLjMwNzcgMjEuMzA3MiAxMS41MzI3IDIyLjEzNTEgMTEuNTI3OEMyMy4wMTExIDExLjUyMjYgMjQuMDA1NyAxMS4yNzY4IDI0LjM4ODMgMTEuMDQ2NUwyNC4zOTgyIDEyLjcyNjVDMjQuMDAzOSAxMy4wMDQ4IDIyLjk3MzMgMTMuMjUwOSAyMS42ODkzIDEzLjI1ODRDMTkuNjQ5NCAxMy4yNzA1IDE4LjM5NzMgMTIuNTgxOCAxOC4zODE2IDkuOTE3ODZDMTguMzY1OSA3LjI1MzkxIDE5LjYwOTggNi41NTA1NyAyMS43NTc4IDYuNTM3OTNDMjQuMDYxNyA2LjUyNDM3IDI0LjY5MTQgNy40ODA2OCAyNC43MDMgOS40NjA2NFpNMjAuNjMzNCA5LjE5NjU5TDIyLjY4NDQgOS4wMjg1MkMyMi42ODE1IDguNTM2NTMgMjIuNDk5NiA4LjIwMTU5IDIxLjc3OTYgOC4yMDU4M0MyMS4wMTE2IDguMjEwMzUgMjAuNjc2NyA4LjM5MjMyIDIwLjYzMzQgOS4xOTY1OVpNMjcuNjAyMSAxMy4xMDM2TDI1LjgxMiA2LjYzNDA3TDI4LjI4MzkgNi42MTk1MkwyOS4wNTIxIDEwLjcxOTFMMjkuMTI0MSAxMC43MTg2TDI5Ljg5MTkgNi42MTAwNUwzMi40MjM4IDYuNTk1MTVMMzMuMjA0IDEwLjY5NDZMMzMuMjc2IDEwLjY5NDJMMzQuMDA3OCA2LjU4NTgyTDM2LjQ0MzggNi41NzE0OEwzNC43MTc5IDEzLjA2MThMMzEuODYyIDEzLjA3ODZMMzEuMTY4IDkuMzM4NTlMMzEuMDk2IDkuMzM5MDFMMzAuNDcgMTMuMDg2OEwyNy42MDIxIDEzLjEwMzZaIiBmaWxsPSJ3aGl0ZSIvPg0KPC9nPg0KPGRlZnM+DQo8ZmlsdGVyIGlkPSJmaWx0ZXIwX2lfNjc4M18xMjcwNzciIHg9Ii0yLjE3ODk4IiB5PSItMy4yNjg0NyIgd2lkdGg9IjQ3LjI4NDIiIGhlaWdodD0iMjEuNTM0MSIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiPg0KPGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz4NCjxmZUJsZW5kIG1vZGU9Im5vcm1hbCIgaW49IlNvdXJjZUdyYXBoaWMiIGluMj0iQmFja2dyb3VuZEltYWdlRml4IiByZXN1bHQ9InNoYXBlIi8+DQo8ZmVDb2xvck1hdHJpeCBpbj0iU291cmNlQWxwaGEiIHR5cGU9Im1hdHJpeCIgdmFsdWVzPSIwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAxMjcgMCIgcmVzdWx0PSJoYXJkQWxwaGEiLz4NCjxmZU9mZnNldCBkeD0iLTIuMTc4OTgiIGR5PSItMy4yNjg0NyIvPg0KPGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iMy4xNTk1MiIvPg0KPGZlQ29tcG9zaXRlIGluMj0iaGFyZEFscGhhIiBvcGVyYXRvcj0iYXJpdGhtZXRpYyIgazI9Ii0xIiBrMz0iMSIvPg0KPGZlQ29sb3JNYXRyaXggdHlwZT0ibWF0cml4IiB2YWx1ZXM9IjAgMCAwIDAgMSAwIDAgMCAwIDEgMCAwIDAgMCAxIDAgMCAwIDAuMTggMCIvPg0KPGZlQmxlbmQgbW9kZT0ibm9ybWFsIiBpbjI9InNoYXBlIiByZXN1bHQ9ImVmZmVjdDFfaW5uZXJTaGFkb3dfNjc4M18xMjcwNzciLz4NCjwvZmlsdGVyPg0KPC9kZWZzPg0KPC9zdmc+DQo=";
+let projectMenuOpen=true;
+function sidebarMenuLabel(label){
+ const icon=sidebarIcons[label==='物业社群/零售'?'物业社群零售':label];
+ const badge=['商机报备','客户报备'].includes(label)?'<img class="sidebar-new" src="'+sidebarNewBadge+'" alt="上新">':'';
+ return (icon?'<span class="sidebar-icon" style="--sidebar-icon:url('+icon+')" aria-hidden="true"></span>':'')+label+badge;
+}
+function renderProjectSidebar(){
+ const row=label=>'<div class="sidebar-row">'+sidebarMenuLabel(label)+'</div>';
+ const active=['项目列表','项目详情','执行详情','新建项目','完善新项目','新项目详情','销售单','采购单'].includes(page);
+ document.getElementById('systemSidebar').innerHTML='<strong>业务中心</strong>'+['商机报备','客户报备','客户政策'].map(row).join('')+
+  '<details class="project-menu'+(active?' active':'')+'" '+(projectMenuOpen?'open':'')+' ontoggle="if(this.isConnected)projectMenuOpen=this.open">'+
+  '<summary class="sidebar-row">'+sidebarMenuLabel('项目')+'</summary>'+btn('进入项目',"go('项目列表')",'child'+(active?' on':''))+'</details>'+
+  ['达人广告','效果账户','达人库','野生达人','物业社群/零售','销售下单','采购','自营账号','自营素材','其他'].map(row).join('')+
+  (window===window.top?'<a class="prototype-switch" href="./prototype-notes.html">查看原型与说明</a>':'');
+}
+
 function render(){topNav.innerHTML=['首页','合作方中心','业务中心','结算中心','商务中心','统计中心','工具中心','系统管理','审批中心'].map(x=>{const dest={'首页':'我的待办','业务中心':'项目列表','审批中心':'我的待办'}[x];return dest?btn(x,"go('"+dest+"')",(page==='我的待办'?x==='审批中心':x==='业务中心')?'on':''):'<button disabled>'+x+'</button>'}).join('');
-document.querySelector('#systemSidebar').innerHTML='<strong>业务中心</strong><span>商机报备</span><span>客户报备</span><span>客户政策</span><span>项目</span>'+btn('进入项目',"go('项目列表')",'child '+(page.startsWith('项目')?'on':''))+ '<span>达人广告</span><span>效果账户</span><span>达人库</span><span>野生达人</span><span>物业社群/零售</span><span>销售下单</span><span>采购</span><span>自营账号</span><span>自营素材</span><span>其他</span>';
-app.innerHTML=['销售单','采购单'].includes(page)?'<div class="title"><h1>'+page+'详情</h1>'+btn('返回项目单据',"go('执行详情',7)")+'</div>'+order(page):page==='项目详情'?'<div class="prep-page">'+prepDetail()+'</div>':page==='执行详情'?project():page==='需求详情'?request():page==='我的待办'?'<div class="title"><h1>我的待办</h1></div>'+card('待处理事项',taskTable()):page==='需求列表'?'<div class="title"><h1>需求列表</h1></div>'+card('需求记录',table(['需求编号','需求名称','当前节点','操作'],[['REQ-202611-018','星河品牌年末内容推广',steps[stage]|| (stage===6?'已结束':'已立项'),btn('打开需求',"go('需求详情')")]])):'<div class="title"><h1>项目列表</h1></div>'+card('项目记录',btn('查看执行中示例','executionPreview()','primary')+' '+original('项目列表')+' '+original('新建项目')+table(['项目编号','项目名称','阶段','待办摘要','回款风险','操作'],visibleProjects.map(({id,name},index)=>[id,esc(name),pill(prep===8?'已立项':'筹备中'),(prep===9?'立项准备':prepTasks[prep]),'—',btn('进入项目','visibleProjects['+index+'].open()','primary')])))}
+renderProjectSidebar();
+app.hidden=page==='项目列表';
+if(app.hidden){showProjectList();return}
+if(projectListPanel)projectListPanel.hidden=true;
+
+if(page==='新建项目'||page==='完善新项目'){app.innerHTML=projectCreationForm();return}
+if(page==='新项目详情'){app.innerHTML=createdProjectDetail();return}
+app.innerHTML=['销售单','采购单'].includes(page)?'<div class="title"><h1>'+page+'详情</h1>'+btn('返回项目单据',"go('执行详情',7)")+'</div>'+order(page):page==='项目详情'?'<div class="prep-page">'+prepDetail()+'</div>':page==='执行详情'?project():page==='需求详情'?request():page==='我的待办'?'<div class="title"><h1>我的待办</h1></div>'+card('待处理事项',taskTable()):page==='需求列表'?'<div class="title"><h1>需求列表</h1></div>'+card('需求记录',table(['需求编号','需求名称','当前节点','操作'],[['REQ-202611-018','星河品牌年末内容推广',steps[stage]|| (stage===6?'已结束':'已立项'),btn('打开需求',"go('需求详情')")]])):''}
+if (parent !== window && new URLSearchParams(location.search).get('annotations') === 'prep') {
+  document.head.insertAdjacentHTML('beforeend','<style>.prep-enum-heading>.prep-annotation[data-annotation="31"]{position:absolute;right:82px;top:0;margin:0}</style>');
+  document.head.insertAdjacentHTML('beforeend','<style>.dialog-note-markers{position:absolute;top:14px;right:16px;display:flex;gap:4px}.dialog-note-markers .prep-annotation{margin:0}.dialog-note-markers .prep-enum{inline-size:34px!important;background:#7049a1!important;border-radius:7px!important}.dialog-note-markers button[data-note-type="interaction"]{border-radius:50%}dialog.hide-prep-enums .prep-enum{display:none}</style>');
+  const notedDialogs=[
+    ['筹备','编辑项目',()=>prepEdit()],
+    ['筹备','上传客户 Brief',()=>prepBriefStep()],
+    ['筹备','关联合同',()=>chooseProjectContract()],
+    ['筹备','提报达人',()=>openReport()],
+    ['执行','项目充值',()=>openRecharge()],
+    ['执行','发起项目采购',()=>openProjectPurchase()],
+    ['执行','申请营销费',()=>applyMarketingFee()],
+    ['执行','上传发票',()=>editRecoveredInvoice()],
+    ['执行','关联报销',()=>chooseProjectReimbursement()],
+    ['收尾','结束项目',()=>requestProjectEnd()],
+    ['筹备','上传无合同下单凭证',()=>uploadContractProof()],
+    ['筹备','创建供应商主体',()=>createCreatorSupplier()],
+    ['筹备','批量入库',()=>registerCreatorsInBulk()],
+    ['执行','新增政策账户',()=>addPolicyAccount()],
+    ['执行','批量付款',()=>openBatchPurchasePayment()],
+  ];
+  const notedDialogSections=[
+    [0,'[name="执行周期"]'],[0,'[name="briefFile"]'],[0,'[name="销售"]'],[0,'[name="预计达人数"]'],
+    [3,'input[type="file"]'],[3,'#reportError'],
+    [5,'[name="title"]'],[5,'[name="supplier"]'],
+    [6,'[name="type"]'],[6,'[name="amount"]'],
+    [9,'[name="reason"]'],[9,'.edit-drawer-footer'],
+  ];
+  document.head.insertAdjacentHTML('beforeend','<style>.dialog-note-anchor{position:relative}.dialog-note-anchor>.dialog-note-markers{top:-5px;right:0}.edit-drawer-footer.dialog-note-anchor>.dialog-note-markers{top:auto;bottom:8px;right:auto;left:0}</style>');
+  function drawDialogNotes(offset=notedDialogs.findIndex(([,title])=>modal.querySelector('h2')?.textContent===title)){
+    for(const strip of modal.querySelectorAll('.dialog-note-markers'))strip.remove();
+    if(!modal.open||offset<0)return;
+    const groups=[[73+offset*3,modal]];
+    for(const [section,[dialog,selector]] of notedDialogSections.entries()){
+      if(dialog!==offset)continue;
+      const field=modal.querySelector(selector);
+      const anchor=field?.closest('label,.edit-drawer-footer')||field?.parentElement||modal;
+      groups.push([118+section*3,anchor]);
+    }
+    for(const [firstIndex,anchor] of groups){
+      const strip=document.createElement('div');
+      strip.className='dialog-note-markers';
+      for(const [typeOffset,category] of ['interaction','description','enum'].entries()){
+      const index=firstIndex+typeOffset;
+      if(!displayedNoteLabels[index])continue;
+      const marker=document.createElement('button');
+      marker.type='button';
+      marker.className='prep-annotation '+({description:'prep-description',enum:'prep-enum'}[category]||'');
+      marker.dataset.annotation=index;
+      marker.dataset.noteType=category;
+      marker.textContent=displayedNoteLabels[index]||'';
+      marker.hidden=!displayedNoteLabels[index];
+      marker.setAttribute('aria-label','打开批注 '+marker.textContent);
+      marker.addEventListener('click',()=>parent.postMessage({type:'fanxing-open-annotation',index},'*'));
+      strip.append(marker);
+      }
+      if(!strip.childElementCount)continue;
+      if(anchor!==modal)anchor.classList.add('dialog-note-anchor');
+      anchor.append(strip);
+    }
+  }
+  new MutationObserver(records=>{
+    if(records.some(record=>[...record.addedNodes].some(node=>node.nodeType===1&&node.matches('h2'))))drawDialogNotes();
+  }).observe(modal,{childList:true});
+  document.head.insertAdjacentHTML('beforeend','<style>.prep-detail-heading,.card h2:has(.forecast-edit){position:relative}.prep-detail-heading>.prep-annotation[data-annotation="18"],.card h2>.prep-annotation[data-annotation="17"],.card h2:has(.forecast-edit)>.prep-annotation[data-annotation="41"]{position:absolute;right:54px;top:50%;transform:translateY(-50%);margin:0}.card h2:has(.forecast-edit)>.prep-annotation[data-annotation="41"]{right:91px}</style>');
+  document.head.insertAdjacentHTML('beforeend','<style>.create-annotation-anchor{position:relative}.create-project-footer.create-annotation-anchor{position:sticky}.create-annotation-anchor>.prep-annotation{position:absolute;left:0;top:50%;transform:translate(-70%,-50%)}.create-project-footer>.prep-annotation,.create-project-nav>.prep-annotation{left:auto;right:12px;transform:translateY(-50%)}.create-annotation-anchor>.prep-enum{width:34px!important;background:#7049a1!important;border-radius:7px!important}</style>');
+  app.classList.add('prep-annotated-app');
+  document.head.insertAdjacentHTML('beforeend','<style>.prep-annotated-app,.execution-entry{position:relative}.prep-header-top button.prep-enum[data-annotation="59"]{left:106px;right:auto!important}.prep-enum-heading>.prep-description[data-annotation="47"]{position:absolute;right:40px;top:0;margin:0}.execution-entry>.prep-annotation[data-annotation="27"]{position:absolute;right:0;top:-30px;margin:0}</style>');
+  document.head.insertAdjacentHTML('beforeend','<style>.prep-annotation[hidden]{display:none!important}</style>');
+  function applyDisplayedNoteLabels() {
+    for(const marker of document.querySelectorAll('.prep-annotation')){
+      const id=marker.dataset.annotation;
+      if(!Object.hasOwn(displayedNoteLabels,id))continue;
+      marker.hidden=displayedNoteLabels[id]===null;
+      if(!marker.hidden)marker.textContent=displayedNoteLabels[id];
+    }
+  }
+  document.head.insertAdjacentHTML('beforeend', '<style>.prep-enum-heading,.prep-annotation-payment{position:relative}.prep-enum-heading button.prep-enum[data-annotation]{position:absolute;top:0;right:0;inline-size:34px!important;background:#7049a1!important;border-radius:7px!important}.prep-enum-heading button.prep-enum[data-slot="1"]{right:40px}.hide-prep-annotations:not(.hide-prep-enums) .prep-enum{display:inline-grid}.hide-prep-enums .prep-enum{display:none}.prep-annotation-payment .prep-annotation{position:absolute;right:4px;bottom:4px}</style>');
+  document.head.insertAdjacentHTML('beforeend', '<style>button.prep-annotation[data-annotation]{box-sizing:border-box!important;inline-size:28px!important;block-size:28px!important;flex:0 0 auto!important;padding:0!important;place-items:center;align-self:center;vertical-align:middle;text-align:center;font:600 13px/1 sans-serif!important;font-variant-numeric:tabular-nums!important;background:#284fa1!important;color:#fff!important;border:2px solid #fff!important;border-radius:50%!important}button.prep-description[data-annotation]{inline-size:34px!important;background:#147b70!important;border-radius:7px!important}</style>');
+  document.head.insertAdjacentHTML('beforeend', '<style>.prep-annotation.prep-description{width:auto;min-width:30px;padding:0 4px;border-radius:7px;background:#147b70;box-shadow:0 0 0 1px #147b70}.hide-prep-descriptions .prep-description{display:none}.hide-prep-annotations:not(.hide-prep-descriptions) .prep-description{display:inline-grid}</style>');
+  document.head.insertAdjacentHTML('beforeend', '<style>.execution-talent-tabs button.prep-annotation{align-self:center;flex:none;margin-left:0;padding:0;border:2px solid white;border-radius:50%;background:#284fa1;color:white}</style>');
+  document.head.insertAdjacentHTML('beforeend', '<style>.hide-prep-annotations .prep-annotation{display:none}</style>');
+  document.head.insertAdjacentHTML('beforeend', '<style>.prep-annotation{display:inline-grid;place-items:center;vertical-align:middle;margin-left:10px;width:28px;height:28px;padding:0;border:2px solid white;border-radius:50%;background:#284fa1;color:white;font:600 14px/1 sans-serif;box-shadow:0 0 0 1px #284fa1}.prep-annotation:focus-visible{outline:2px solid #284fa1;outline-offset:3px}</style>');
+  const annotationLabels = ['返回项目列表', '切换项目', '编辑项目', '处理当前待办', '上传或下载客户 Brief', '完善媒体政策', '处理项目合同', '上传达人提报', '提交及审核提报批次', '确认达人', '编辑达人信息', '创建供应商主体', '达人入库', '核对确认金额', '确认立项', '取消执行', '查看执行页'];
+  annotationLabels.push('项目数据编辑', '项目资料编辑', '客户 Brief 下载', '媒体政策编辑', '查看提报批次', '下载提报批次', '确认或驳回达人', '单条达人入库');
+  annotationLabels.push('充值', '采购', '编辑项目', '处理待办和预警', '切换达人信息与提报', '管理达人商单', '管理政策账户与投放户', '查看收支与付款', '办理业务单据', '办理商务单据', '切换阶段', '下载客户 Brief', '查看收尾统计', '结束项目', '自动结束');
+  annotationLabels.push('项目基本资料','筹备预计数据','媒体政策与合同','提报批次与达人明细','提报确认执行数据','项目进度','达人信息与商单来源','政策账户与投放户关系','媒体币与消耗','收支数据与明细','业务单据关联','商务单据关联','收尾统计与结束判断');
+  annotationLabels.push('筹备待办','达人提报待办与行内操作','执行与收尾待办及预警','账户行内操作','业务单据操作','商务单据操作','项目阶段与状态','达人提报、批次和入库状态','商单状态','结束审批状态');
+  annotationLabels.push('进入新增项目单','填写单据信息','上传 Brief 与填写筹备资料','选择已有媒体政策','保存草稿或提交','单据信息来源','筹备资料与媒体政策来源','创建结果与校验','单据选择项','表单操作与项目状态');
+  const floatingNoteAnchors=new WeakMap();
+  let floatingNoteFrame=0;
+  function layoutFloatingNotes(){
+    if(floatingNoteFrame)return;
+    floatingNoteFrame=requestAnimationFrame(()=>{
+      floatingNoteFrame=0;
+      const bounds=app.getBoundingClientRect();
+      const padding=parseFloat(getComputedStyle(app).paddingLeft);
+      const width=Math.min(18,padding-2);
+      const markers=[...app.querySelectorAll('.prep-floating-note')].flatMap(marker=>{
+        const anchor=floatingNoteAnchors.get(marker);
+        const anchorVisible=!anchor||anchor.getClientRects().length>0;
+        marker.style.visibility=anchorVisible?'':'hidden';
+        if(!anchorVisible||!marker.getClientRects().length)return [];
+        const top=anchor?anchor.getBoundingClientRect().top-bounds.top:Number(marker.dataset.noteTop);
+        return [{marker,top,anchor}];
+      }).sort((a,b)=>a.top-b.top);
+      const occupied=[...app.querySelectorAll('button:not(.prep-annotation),a,input,select,textarea,img,svg,[role="button"]')]
+        .flatMap(element=>[...element.getClientRects()]);
+      const walker=document.createTreeWalker(app,NodeFilter.SHOW_TEXT);
+      const range=document.createRange();
+      while(walker.nextNode()){
+        const node=walker.currentNode;
+        if(!node.textContent.trim()||node.parentElement.closest('.prep-annotation'))continue;
+        range.selectNodeContents(node);
+        occupied.push(...range.getClientRects());
+      }
+      let nextTop=0;
+      for(const {marker,top,anchor} of markers){
+        const rect=anchor?.getBoundingClientRect();
+        const w=marker.textContent.length>3?32:28;
+        let textEnd;
+        if(anchor&&!anchor.matches('button,a')){
+          range.selectNodeContents(anchor);
+          const firstLine=[...range.getClientRects()].find(r=>r.width&&r.height);
+          if(firstLine)textEnd=[firstLine.right+5,firstLine.top+(firstLine.height-w)/2];
+        }
+        const center=rect?rect.top+(rect.height-w)/2:bounds.top+top;
+        const start=rect?rect.left:bounds.left+Number(marker.dataset.noteLeft||0);
+        const end=rect?rect.right:start;
+        const candidates=[textEnd,[end+5,center],[start-w-5,center],[start,rect?rect.top-w-4:center-w-4],
+          [start,rect?rect.bottom+4:center+w+4],[end-w,rect?rect.top-w-4:center-w-4],
+          [end-w,rect?rect.bottom+4:center+w+4]];
+        const nearby=candidates.filter(Boolean);
+        const safe=([x,y])=>x>=bounds.left+padding&&x+w<=bounds.right-2&&y>=bounds.top&&y+w<=bounds.bottom
+          &&!occupied.some(r=>x<r.right+2&&x+w>r.left-2&&y<r.bottom+2&&y+w>r.top-2);
+        const near=nearby.find(safe)||[12,-12,24,-24].flatMap(offset=>nearby.map(([x,y])=>[x,y+offset])).find(safe);
+        const [x,y]=near||[bounds.left,bounds.top+Math.max(nextTop,top)];
+        const size=near?w:width;
+        occupied.push({left:x,right:x+size,top:y,bottom:y+size});
+        marker.style.setProperty('left',(x-bounds.left)+'px','important');
+        marker.style.setProperty('top',(y-bounds.top)+'px','important');
+        marker.style.setProperty('inline-size',size+'px','important');
+        marker.style.setProperty('block-size',size+'px','important');
+        marker.style.setProperty('font-size',(size<15?8:size<22?11:13)+'px','important');
+        marker.style.setProperty('line-height','1','important');
+        if(!near)nextTop=y-bounds.top+size+3;
+      }
+    });
+  }
+  document.head.insertAdjacentHTML('beforeend','<style>#app .prep-floating-note{position:absolute!important;left:0!important;right:auto!important;block-size:18px!important;min-width:0!important;min-height:0!important;margin:0!important;transform:none!important;z-index:4}</style>');
+  document.head.insertAdjacentHTML('beforeend','<style>button.prep-annotation.prep-enum[data-annotation]{background:#7049a1!important;border-radius:6px!important;box-shadow:none!important}</style>');
+  new ResizeObserver(layoutFloatingNotes).observe(app);
+  document.addEventListener('scroll',layoutFloatingNotes,true);
+  function addPrepAnnotations() {
+    const creating = ['新建项目','完善新项目'].includes(page);
+    if (page !== '项目详情' && page !== '执行详情' && !creating) return;
+    const headings = [...app.querySelectorAll('h2')];
+    const heading = label => headings.find(node => node.textContent.startsWith(label));
+    const control = (...labels) => [...app.querySelectorAll('button')].find(node => labels.includes(node.textContent.trim()));
+    const creatorControl = (...labels) => [...app.querySelectorAll('#creator-list button')].find(node => labels.includes(node.textContent.trim()));
+    const creatorTitle = app.querySelector('#creator-list h2');
+    const batchHeading = heading('达人提报批次');
+    const batchControl = label => [...(batchHeading?.closest('.card')?.querySelectorAll('button') || [])].find(node => node.textContent.trim() === label);
+    const targets = page === '项目详情' ? [
+      app.querySelector('.prep-header-top button'),
+      app.querySelector('#project-switch-trigger'),
+      app.querySelector('.project-member-edit') || control('编辑'),
+      heading('筹备流程') || heading('立项审批'),
+      control('上传文件', '上传客户 Brief') || app.querySelector('.prep-brief'),
+      control('新增政策', '完善政策'),
+      heading('项目合同'),
+      control('上传提报达人', '上传并核对 Excel') || heading('达人提报批次'),
+      control('确认提报', '查看提报并审批') || heading('达人提报批次'),
+      creatorControl('上传确认名单', '确认') || creatorTitle,
+      creatorControl('编辑', '保存') || creatorTitle,
+      creatorControl('创建供应商主体') || creatorTitle,
+      creatorControl('批量入库', '入库') || creatorTitle,
+      control('核对金额') || heading('提报确认执行数据'),
+      control('确认立项') || heading('立项审批'),
+      control('取消执行'),
+      control('下阶段', '查看执行详情'),
+      app.querySelector('.forecast-edit') || heading('项目数据'),
+      app.querySelector('.prep-detail-heading button') || heading('项目资料'),
+      app.querySelector('.prep-brief a, .prep-brief button') || app.querySelector('.prep-brief'),
+      app.querySelector('.prep-policy-wide tbody button') || app.querySelector('.prep-policy-wide h3'),
+      batchControl('查看') || batchHeading,
+      batchControl('下载') || batchHeading,
+      creatorControl('确认', '驳回') || creatorTitle,
+      creatorControl('入库') || creatorTitle,
+    ] : Array(25).fill(null).concat([
+      app.querySelector('.execution-entry button'),
+      control('采购'),
+      app.querySelector('.project-member-edit'),
+      heading('项目流程'),
+      app.querySelector('.execution-talent-tabs'),
+      control('批量搭建商单') || app.querySelector('.execution-talent-tabs'),
+      heading('政策账户/投放户') || heading('政策账户'),
+      control('付款') || heading('收支统计'),
+      heading('业务单据'),
+      heading('商务单据'),
+      control('进入收尾阶段', '上阶段'),
+      [...app.querySelectorAll('.execution-materials dt')].find(node => node.textContent === '客户 Brief')?.nextElementSibling?.querySelector('a, button'),
+      projectWrapUp && app.querySelector('.wrap-up-statistics'),
+      projectWrapUp && (control('结束项目', '查看结束审批') || heading('项目流程')),
+      projectWrapUp && heading('项目进度'),
+    ]);
+    const sources = page === '项目详情'
+      ? [heading('项目资料'), heading('项目数据'), heading('项目合同'), heading('达人提报批次'), heading('提报确认执行数据')]
+      : [heading('项目详情'), null, null, null, null, heading('项目进度'), heading('达人信息') || heading('达人提报'), heading('政策账户'), heading('执行统计'), heading('收支统计'), heading('业务单据'), heading('商务单据'), projectWrapUp && app.querySelector('.wrap-up-statistics')];
+    targets.length = 40;
+    sources.length = 13;
+    const enumTargets = page === '项目详情'
+      ? [heading('筹备流程'),creatorTitle,null,null,null,null,app.querySelector('.prep-header-top'),creatorTitle]
+      : [null,null,heading('项目流程'),heading('政策账户'),heading('业务单据'),heading('商务单据'),null,null,heading('达人信息')||heading('达人提报'),projectWrapUp&&heading('项目结束')||projectWrapUp&&heading('项目流程')];
+    enumTargets.length=10;
+    const createRow=name=>app.querySelector('.create-project-form [name="'+name+'"]')?.closest('.create-row');
+    const creationTargets=[
+      app.querySelector('.create-project-nav'),createRow('业务类型'),createRow('briefFile'),
+      app.querySelector('.create-policy-options')?.closest('.create-row'),app.querySelector('.create-project-footer'),
+      createRow('项目名称'),createRow('执行开始月份'),createRow('预计利润'),
+      createRow('客户名称'),createRow('预计还款日期'),
+    ];
+    const markers=creating?Array(63).fill(null).concat(creationTargets):targets.concat(sources,enumTargets);
+    markers.forEach((target, index) => {
+      if (!target || app.querySelector('.prep-annotation[data-annotation="' + index + '"]')) return;
+      const marker = document.createElement('button');
+      marker.type = 'button';
+      const enumeration=index>=71||(index>=53&&index<63);
+      const description=!enumeration&&(index>=68||(index>=40&&index<53));
+      marker.className = 'prep-annotation'+(enumeration ? ' prep-enum' : description ? ' prep-description' : '');
+      marker.dataset.annotation = index;
+      marker.textContent = index >= 71 ? 'E'+(index-60) : index >= 68 ? 'S'+(index-54) : index >= 63 ? index-22 : index >= 53 ? 'E'+(index - 52) : index >= 40 ? 'S'+(index - 39) : index + 1;
+      marker.setAttribute('aria-label', '查看批注：' + annotationLabels[index]);
+      marker.addEventListener('click', () => {
+        parent.postMessage({ type: 'fanxing-open-annotation', index }, '*');
+      });
+      if (creating) {
+        target.classList.add('create-annotation-anchor');
+        target.append(marker);
+      }
+      else {
+        marker.classList.add('prep-floating-note');
+        floatingNoteAnchors.set(marker,target);
+        app.append(marker);
+      }
+    });
+    layoutFloatingNotes();
+  }
+
+  document.head.insertAdjacentHTML('beforeend', '<style>.prep-supplement-layer{position:absolute;inset:0;pointer-events:none;z-index:10}.prep-supplement-layer button{position:absolute;right:5px;pointer-events:auto;box-shadow:0 0 0 1px #7186a7!important}.prep-supplement-layer .prep-enum{background:#7049a1!important;border-radius:7px!important}.prep-placement,.prep-placement *{cursor:crosshair!important}.hide-prep-descriptions .prep-supplement-layer .prep-description,.hide-prep-enums .prep-supplement-layer .prep-enum{display:none}</style>');
+  let pageSupplements=[];
+  let placingSupplement=false;
+  const supplementStage=()=>['新建项目','完善新项目'].includes(page)?'创建':page==='执行详情'?(projectWrapUp?'收尾':'执行'):'筹备';
+  function drawSupplements(){
+    const previous=document.querySelector('.prep-supplement-layer');
+    previous?.remove();
+    if(!['项目详情','执行详情','新项目详情','新建项目','完善新项目'].includes(page))return;
+    const layer=document.createElement('div');
+    layer.className='prep-supplement-layer';
+    for(const item of pageSupplements.filter(item=>item.stage===supplementStage())){
+      const marker=document.createElement('button');
+      marker.type='button';
+      marker.className='prep-annotation '+({description:'prep-description',enum:'prep-enum'}[item.category]||'');
+      marker.dataset.annotation=item.id;
+      marker.dataset.supplement=item.id;
+      marker.style.top=Math.max(0,Number(item.y)-14)+'px';
+      if(['项目详情','执行详情','新项目详情'].includes(page)){
+        marker.classList.add('prep-floating-note');
+        marker.dataset.noteTop=Math.max(0,Number(item.y)-14);
+        marker.dataset.noteLeft=Math.max(0,Number(item.x)-scrollX-app.getBoundingClientRect().left);
+      }
+      marker.textContent=item.id;
+      marker.setAttribute('aria-label','查看批注 '+item.id);
+      marker.addEventListener('click',()=>parent.postMessage({type:'fanxing-open-supplement',id:item.id},'*'));
+      layer.append(marker);
+    }
+    app.append(layer);
+    layoutFloatingNotes();
+  }
+  document.addEventListener('click',event=>{
+    if(!placingSupplement)return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    placingSupplement=false;
+    document.body.classList.remove('prep-placement');
+    parent.postMessage({type:'fanxing-supplement-placed',stage:supplementStage(),x:event.pageX,y:event.clientY-app.getBoundingClientRect().top},'*');
+  },true);
+  new MutationObserver(records=>{
+    addPrepAnnotations();
+    if(records.some(record=>[...record.addedNodes,...record.removedNodes].some(node=>node.nodeType===1&&!node.classList.contains('prep-supplement-layer')&&!node.classList.contains('prep-annotation'))))drawSupplements();
+    applyDisplayedNoteLabels();
+  }).observe(app,{childList:true});
+  addEventListener('message', event => {
+    if (event.source !== parent) return;
+    if(event.data?.type==='fanxing-note-labels'){
+      displayedNoteLabels=event.data.labels||{};
+      applyDisplayedNoteLabels();
+      syncCreationNoteMarkers();
+      layoutFloatingNotes();
+      return;
+    }
+    if(event.data?.type==='fanxing-place-supplement'){
+      placingSupplement=event.data.enabled===true;
+      document.body.classList.toggle('prep-placement',placingSupplement);
+      return;
+    }
+    if(event.data?.type==='fanxing-supplements'){
+      pageSupplements=Array.isArray(event.data.items)?event.data.items:[];
+      drawSupplements();
+      applyDisplayedNoteLabels();
+      return;
+    }
+    if(event.data?.type==='fanxing-locate-supplement'){
+      if(modal.open)modal.close();
+      const item=pageSupplements.find(item=>item.id===event.data.id);
+      if(!item)return;
+      if(item.stage==='创建'){if(supplementStage()!=='创建'){currentCreatedProject=null;go('新建项目')}}
+      else if(item.stage==='筹备'&&page!=='项目详情')go('项目详情');
+      else if(item.stage!=='筹备'&&(page!=='执行详情'||supplementStage()!==item.stage))switchProjectWrapUp(item.stage==='收尾');
+      drawSupplements();
+      const marker=[...app.querySelectorAll('[data-supplement]')].find(node=>node.dataset.supplement===item.id);
+      if(marker?.getClientRects().length)scrollTo({top:scrollY+marker.getBoundingClientRect().top-innerHeight/2,behavior:'smooth'});
+      else scrollBy({top:item.y+app.getBoundingClientRect().top-innerHeight/2,behavior:'smooth'});
+      return;
+    }
+    if (event.data?.type === 'fanxing-show-annotations') {
+      creationNoteVisibility.interaction=event.data.visible!==false;
+      syncCreationNoteMarkers();
+      app.classList.toggle('hide-prep-annotations', event.data.visible === false);
+      layoutFloatingNotes();
+      modal.classList.toggle('hide-prep-annotations', event.data.visible === false);
+      return;
+    }
+    if (event.data?.type === 'fanxing-show-descriptions') {
+      creationNoteVisibility.description=event.data.visible!==false;
+      syncCreationNoteMarkers();
+      app.classList.toggle('hide-prep-descriptions', event.data.visible === false);
+      layoutFloatingNotes();
+      modal.classList.toggle('hide-prep-descriptions', event.data.visible === false);
+      return;
+    }
+    if (event.data?.type === 'fanxing-show-enums') {
+      creationNoteVisibility.enum=event.data.visible!==false;
+      syncCreationNoteMarkers();
+      app.classList.toggle('hide-prep-enums', event.data.visible === false);
+      layoutFloatingNotes();
+      modal.classList.toggle('hide-prep-enums', event.data.visible === false);
+      return;
+    }
+    if (event.data?.type !== 'fanxing-locate-annotation') return;
+    const index = event.data.index;
+    if (!Number.isInteger(index) || index < 0 || index >= 118+notedDialogSections.length*3) return;
+    if(index>=63&&index<=72){showCreationNote(index);return}
+    if(modal.open)modal.close();
+    if(index>=73){
+      const sectionIndex=index>=118?Math.floor((index-118)/3):-1;
+      const offset=sectionIndex>=0?notedDialogSections[sectionIndex][0]:Math.floor((index-73)/3);
+      const [dialogStage,title,open]=notedDialogs[offset];
+      if(dialogStage==='筹备'&&page!=='项目详情')go('项目详情');
+      if(dialogStage!=='筹备'&&(page!=='执行详情'||projectWrapUp!==(dialogStage==='收尾')))switchProjectWrapUp(dialogStage==='收尾');
+      open();
+      if(!modal.open)detail(title,'<p>当前项目状态下，此弹层暂不可操作。</p>');
+      drawDialogNotes(offset);
+      modal.querySelector('[data-annotation="'+index+'"]')?.parentElement.scrollIntoView({block:'nearest'});
+      return;
+    }
+    const preparation = index < 25 || (index >= 40 && index < 45) || [53,54,59,60].includes(index);
+    const wrapUp = (index >= 37 && index < 40) || [52,62].includes(index);
+    const stage = event.data.directoryStage;
+    if (stage === '创建' || (!stage && index >= 63)) {
+      if (!['新建项目','完善新项目'].includes(page)) {currentCreatedProject=null;go('新建项目')}
+    }
+    else if ((stage === '筹备' || (!stage && preparation)) && page !== '项目详情') go('项目详情');
+    if (stage === '执行' && (projectWrapUp || page !== '执行详情')) switchProjectWrapUp(false);
+    else if (!stage && index < 63 && !preparation && !wrapUp && page !== '执行详情') go('执行详情');
+    if ((stage === '收尾' || (!stage && wrapUp)) && (page !== '执行详情' || !projectWrapUp)) switchProjectWrapUp(true);
+    addPrepAnnotations();
+    const alternatives = Array.isArray(event.data.alternatives) ? event.data.alternatives.filter(Number.isInteger) : [];
+    const marker = [index,...alternatives].map(id=>app.querySelector('.prep-annotation:not([hidden])[data-annotation="'+id+'"]')).find(Boolean);
+    if (!marker) return;
+    app.querySelector('.prep-annotation-target')?.classList.remove('prep-annotation-target');
+    const anchor = floatingNoteAnchors.get(marker) || (marker.getClientRects().length ? marker : marker.parentElement);
+    scrollTo({top:scrollY+anchor.getBoundingClientRect().top-innerHeight/2,behavior:'smooth'});
+  });
+}
 render();
 </script></html>
