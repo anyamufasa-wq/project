@@ -1413,10 +1413,7 @@ function request(){const actions=[
 '<label>客户报价 <input type="number" value="300000"></label><label>预计成本 <input type="number" value="252000"></label><label>达人返点 <input type="number" value="0"></label>'+btn('完成立项',"advance(7);go('项目详情')",'primary'),
 pill('需求已结束'),btn('进入项目',"go('项目详情')",'primary')];
 return '<div class="title"><div><p class="muted">需求列表 / REQ-202611-018</p><h1>星河品牌年末内容推广</h1></div></div><div class="steps">'+steps.map((x,i)=>'<span class="'+(i===stage?'active':i<stage&&stage!==6?'green':'')+'">'+(i<stage&&stage!==6?'✓ ':'')+x+'</span>').join('')+'</div>'+card(steps[stage]||'处理结果',actions[stage])}
-const projectListUrl=location.protocol!=='file:'&&!location.pathname.startsWith('/prototype-workbench/')
- ?new URL('./prototype-preview/index.html',location.href)
- :new URL('/prototype-list-view',location.pathname.startsWith('/prototype-workbench/')?location.origin:'http://127.0.0.1:4179');
-const projectListOrigin=projectListUrl.origin;
+const projectListOrigin=location.pathname.startsWith('/prototype-workbench/')?location.origin:'http://127.0.0.1:4179';
 let projectListPanel;
 let projectListFrameReady=false;
 let pendingCreationNote;
@@ -1430,7 +1427,7 @@ function syncCreationNoteMarkers(){
 function showProjectList(){
  if(!projectListPanel){
   projectListPanel=document.createElement('main');
-  projectListPanel.innerHTML='<div class="project-list-tab"><span>项目</span></div><p role="status">正在加载项目列表…</p><iframe class="project-list-frame" title="项目列表" src="'+projectListUrl.href+'"></iframe>';
+  projectListPanel.innerHTML='<div class="project-list-tab"><span>项目</span></div><p role="status">正在加载项目列表…</p><iframe class="project-list-frame" title="项目列表" src="'+projectListOrigin+'/prototype-list-view"></iframe>';
   app.after(projectListPanel);
  }
  projectListPanel.hidden=false;
