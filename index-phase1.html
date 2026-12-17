@@ -2588,19 +2588,15 @@ function showProjectList(){
   projectListPanel=document.createElement('main');
   app.after(projectListPanel);
   if(location.protocol!=='file:'){
-   projectListPanel.innerHTML='<div class="project-list-tab"><span>项目</span></div><p role="status">正在加载项目列表…</p><iframe class="project-list-frame" title="项目列表" src="'+projectListUrl.href+'" hidden></iframe>';
+   projectListPanel.innerHTML='<div class="project-list-tab"><span>项目</span></div><div data-project-list-loading class="row"><span role="status">正在加载项目列表…</span></div><iframe class="project-list-frame" title="项目列表" src="'+projectListUrl.href+'" hidden></iframe>';
    projectListFrame=projectListPanel.querySelector('iframe');
-   setTimeout(()=>{
-    if(projectListMounted)return;
-    projectListFrame=null;
-    renderProjectList();
-    if(page==='项目列表'&&pendingCreationMessage){
-     const message=pendingCreationMessage;
-     pendingCreationMessage=null;
-     if(message.type==='prototype-review-create')showCreationNote(message.index);
-     else window.dispatchEvent(new MessageEvent('message',{data:message}));
-    }
-   },5000);
+   const loading=projectListPanel.querySelector('[data-project-list-loading]');
+   const fallback=document.createElement('button');
+   fallback.type='button';
+   fallback.textContent='使用备用列表';
+   fallback.addEventListener('click',useFallbackProjectList);
+   loading.append(fallback);
+   setTimeout(useFallbackProjectList,25000);
   }
  }
  projectListPanel.hidden=false;
@@ -2609,6 +2605,16 @@ function showProjectList(){
   syncProjectList();
   sendProjectListMessage({type:'prototype-show-project-list'});
  }
+}
+function useFallbackProjectList(){
+ if(projectListMounted||!projectListFrame)return;
+ projectListFrame=null;
+ renderProjectList();
+ const message=pendingCreationMessage;
+ pendingCreationMessage=null;
+ if(page!=='项目列表'||!message)return;
+ if(message.type==='prototype-review-create')showCreationNote(message.index);
+ else window.dispatchEvent(new MessageEvent('message',{data:message}));
 }
 function renderProjectList(){
  const rows=visibleProjects.map((project,index)=>[
@@ -2644,7 +2650,7 @@ window.addEventListener('message',event=>{
  if(data?.type==='prototype-project-mounted'){
   projectListMounted=true;
   projectListFrame.hidden=false;
-  projectListPanel.querySelector('[role="status"]')?.remove();
+  projectListPanel.querySelector('[data-project-list-loading]')?.remove();
   syncCreationNoteMarkers();
   sendProjectListMessage({type:'fanxing-supplements',items:readProjectListSupplements()});
   if(page==='项目列表'&&pendingCreationMessage)sendProjectListMessage(pendingCreationMessage);
