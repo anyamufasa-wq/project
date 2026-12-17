@@ -20,25 +20,14 @@ body{background:#f5f7fa;color:#1d2129;font-size:14px}header{position:sticky;top:
   margin-bottom: 16px;
   gap: 12px 16px;
 }
-.purchase-toolbar > .row {
-  gap: 10px;
-}
 .purchase-scroll>table th:last-child,.purchase-scroll>table td:last-child{position:sticky;right:0;box-shadow:-4px 0 6px #1d212912}.purchase-scroll>table th:last-child{z-index:2}.purchase-scroll>table td:last-child{background:#fff;z-index:1}.purchase-scroll{max-width:100%;overflow-x:auto;isolation:isolate}.purchase-scroll>table{border-collapse:separate;border-spacing:0}.purchase-scroll>table th:last-child,.purchase-scroll>table td:last-child{min-width:110px}
-#modal:has(.policy-choice-form){width:min(640px,100vw);padding:24px}
-#modal:has(.policy-choice-form)>p:last-child{display:none}
-.policy-choice-form{min-height:calc(100dvh - 105px);display:flex;flex-direction:column}
-.policy-choice-toolbar,.policy-choice-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.policy-choice-toolbar{margin:8px 0 16px}
-.policy-choice-toolbar h3{margin:0 0 4px;font-size:16px}
-.policy-choice-list{display:grid;gap:10px}
+.inline-project-action{margin-block:12px}
+.inline-project-action>h3{margin:0 0 12px}
 .policy-choice-card{display:flex;align-items:flex-start;gap:12px;margin:0;padding:14px;border:1px solid #dbe4f0;border-radius:9px;background:#fff;cursor:pointer}
 .policy-choice-card:hover,.policy-choice-card:has(input:checked){border-color:#76a9ff;background:#f2f7ff}
 .policy-choice-card input{margin:4px 0;accent-color:#006cff}
 .policy-choice-card small{display:block;margin-top:7px}
 .policy-media{display:inline-block;margin-left:8px;padding:2px 7px;border-radius:4px;background:#e8f3ff;color:#005bcc}
-#policy-choice-error{color:#b42318;margin-top:8px}
-.policy-choice-footer{position:sticky;bottom:0;margin-top:auto;padding:14px 0 0;border-top:1px solid #e5e6eb;background:#fff}
-.policy-choice-footer>div{display:flex;gap:8px}
 .prep-page .prep-data>.prep-policy-wide{grid-column:1/-1;min-width:0}.prep-policy-wide .prep-policies{margin:0;padding:0;border:0}.prep-page .prep-policy-wide :is(td,th){white-space:nowrap}.prep-brief .brief-file{position:static;max-width:100%}.prep-brief .brief-file button{text-align:left}.prep-page .prep-brief .fields>div{display:grid;grid-template-columns:82px minmax(0,1fr);align-items:baseline}.prep-brief dt{margin:0;padding:0}.prep-page .prep-data .prep-brief,.prep-page .prep-data .prep-note-section{border-top:0;margin-top:10px;padding-top:0}
 .prep-page .prep-data > .prep-policy-wide {padding:16px 20px}
 .prep-page .prep-policy-wide .prep-bar {margin-bottom:12px;align-items:center}
@@ -77,11 +66,6 @@ body{background:#f5f7fa;color:#1d2129;font-size:14px}header{position:sticky;top:
 .edit-drawer-footer{position:sticky;bottom:0;margin-top:auto;padding:14px 0 8px;display:flex;justify-content:flex-end;gap:8px;border-top:1px solid #e5e6eb;background:#fff}
 .policy-editor-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:14px;border:1px solid #e5eaf2;border-radius:8px;background:#f7f9fc;margin:0}
 .policy-month-field{grid-column:1/-1}.policy-months{display:flex;align-items:center;gap:8px}
-.inline-policy-card{border:1px solid #e0e8f2;border-radius:9px;padding:8px}
-.inline-policy-card .policy-choice-card{border:0}
-.inline-policy-editor{padding:4px 8px 8px}.inline-policy-editor summary{color:#006cff}
-.inline-policy-footer{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:8px}
-.inline-policy-footer span{margin-right:auto}
 @media(max-width:460px){.policy-editor-grid{grid-template-columns:1fr}}
 .header-actions,.batch-toolbar{gap:8px}.header-actions{display:flex}.edit-drawer-fields>.policy-choice-card{display:flex;padding:12px;margin-bottom:8px}.card h2:has(:is(.forecast-edit,.project-materials-edit)){display:flex;align-items:center;justify-content:space-between;gap:12px}.forecast-edit,.project-materials-edit{font-size:14px;font-weight:400}button.edit-text-action{background:transparent;color:#006cff;border:0;box-shadow:none;padding:4px 6px}.edit-text-action:hover{text-decoration:underline}.creator-report-scroll { overflow-x: auto; }
 .creator-report-scroll th { white-space: nowrap; }
@@ -94,11 +78,6 @@ body{background:#f5f7fa;color:#1d2129;font-size:14px}header{position:sticky;top:
 button.project-member-edit.edit-text-action,button.creator-report-edit.edit-text-action{background:#e8f3ff;padding:8px 14px}
 .project-edit-customer{display:flex;align-items:baseline;gap:12px;margin:0 0 4px;font-size:14px}
 .prep-page .prep-data .prep-brief dt{font-weight:400}
-.history-policy-select>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid #c8d3e5;border-radius:6px;cursor:pointer}
-.history-policy-select>summary::-webkit-details-marker{display:none}
-.history-policy-select>summary::after{content:'▾';flex:none}
-.history-policy-select[open]>summary::after{transform:rotate(180deg)}
-.history-policy-select>.policy-choice-list{margin-top:8px}
 .creator-field-error{display:block;margin-top:4px;color:#b42318;font-size:12px}
 #launch-toast{position:fixed;top:76px;left:50%;transform:translateX(-50%);z-index:9999;padding:10px 16px;border:1px solid #edc5c0;border-radius:8px;background:#fff4f2;color:#9b241a;box-shadow:0 4px 16px #17294020}
 .card h2:has(.report-batch-actions){display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -288,6 +267,27 @@ if(id==='CG202612071604'&&index===2){batch();return}
 if(id.startsWith('AR-')){detail('客户回款',finFor('回款'));return}
 if(index===2){activeDocs[0]=1;go('执行详情',7);return}if(id.startsWith('CT-')){activeDocs[1]=docGroups[1].findIndex(([,key])=>key===11);index=7;}if(index===3)executionTalentTab=0;if(modal.open)modal.close();if(index===4)finance=id.startsWith('CT')?'合同':'回款';go('执行详情',index);const row=document.getElementById(id);if(row){row.scrollIntoView({block:'center'});row.style.background='#eaf0ff'}}
 function detail(title,body){if(modal.open)modal.close();modal.innerHTML='<h2>'+title+'</h2><div>'+body+'</div><p style="margin-top:16px">'+btn('关闭','modal.close()')+'</p>';modal.showModal()}
+function showInlineProjectAction(selector,title,body){
+ app.querySelector('[data-inline-project-action]')?.remove();
+ const anchor=app.querySelector(selector);
+ if(!anchor)return;
+ const section=document.createElement('section');
+ section.className='card inline-project-action';
+ section.dataset.inlineProjectAction='';
+ section.innerHTML='<h3 tabindex="-1">'+esc(title)+'</h3>'+body;
+ const close=document.createElement('button');
+ close.type='button';
+ close.textContent='关闭';
+ close.addEventListener('click',()=>section.remove());
+ section.append(close);
+ anchor.before(section);
+ section.querySelector('h3').focus({preventScroll:true});
+ section.scrollIntoView({block:'center'});
+}
+function inlineProjectForm(selector,title,body,action,label='保存'){
+ showInlineProjectAction(selector,title,'<form onsubmit="event.preventDefault();'+action+'">'+body+
+  '<p><button type="submit" class="primary">'+label+'</button></p></form>');
+}
 function setWarningAttention(index,ignored){
  warnings[index].state=ignored?'已忽略':'待处理';
  render();
@@ -415,7 +415,7 @@ creators.forEach(t=>t[11]='PB-001');
 creators[0][13]={'执行方式':'线上执行','报价类型':'视频笔记','下单金额':31000,'对客返现':500,'其他费用金额':800};
 const demoLibraryOrderAmounts=new Map([[creatorQuoteKey(creators[0]),Number(creators[0][6])]]);
 reportHistory.push({id:'PB-001',name:'首轮达人提报.csv',owner:'许晨',approver:'媒介组长',rows:creators.map(t=>t.slice(0,11))});
-function prepPolicyStep(){editCompletePolicy(0,false,true)}
+function prepPolicyStep(){editCompletePolicy(0,true)}
 function locateCustomerPolicy(){document.querySelector('.prep-policy-wide')?.scrollIntoView({block:'start',behavior:'smooth'})}
 function advancePrepMaterials(){prepChange(prep<2&&policyConfirmed&&prepBrief?(pendingReview.length?3:2):prep)}
 function briefEditor(project){
@@ -735,96 +735,22 @@ const historicalPolicies=[
  {id:'HIST-001',row:['小红书 · 蒲公英','60','返现','3','后付消耗',['小红书 · 蒲公英','星河品牌 · 年度框架政策','客运','后付','消耗结算','按月','60','返现','3','0','0','2026-12-31']]},
  {id:'HIST-002',row:['抖音 · 星图','30','返货','2','预付充值',['抖音 · 星图','星河品牌 · 星图预付政策','客运','预付','充值结算','按月','30','返货','2','0','0','2026-12-31']]}
 ];
-let launchPolicySelection=[],launchHistorySelection=[0,1],launchPolicyPlan=null,approvedPolicyRecords=[];
-function historyPolicyLabel(selection){
- return selection.map(i=>policyValues(historicalPolicies[i].row)[1]).join('、')||'请选择已有媒体政策';
-}
-function policyChoice(){
- const cardFor=(row,i,history)=>{
-   const [media,name,operation,payment,settlement,,days,kind,rate]=policyValues(row);
-   const checked=(history?launchHistorySelection:launchPolicySelection).includes(i);
-   const terms=[operation,payment+' · '+settlement,days+' 天账期',kind+(kind!=='按报价'&&rate?' '+rate+'%':'')];
-   const summary='<div class="policy-choice-item"><label class="policy-choice-card"><input type="checkbox" name="'+(history?'history-choice':'policy-choice')+'" value="'+i+'" '+(checked?'checked':'')+'><span><strong>'+esc(name)+'</strong><span class="policy-media">'+esc(media)+'</span><small>'+terms.map(esc).join('　/　')+'</small></span></label>'+'</div>';
-   return history?summary:'<div class="inline-policy-card">'+summary+inlinePolicyEditor(row,i)+'</div>'
- };
- detail('确认立项','<form class="policy-choice-form" onsubmit="event.preventDefault();finishPolicyChoice(this)" onchange="updatePolicyCount(this)">'+
- '<div class="policy-choice-toolbar"><div><h3>选择已有媒体政策</h3><p class="muted">可多选从其他渠道建立的历史客户政策。</p></div></div><details class="history-policy-select"><summary><span id="history-policy-label">'+esc(historyPolicyLabel(launchHistorySelection))+'</span></summary><div class="policy-choice-list">'+historicalPolicies.map(({row},i)=>cardFor(row,i,true)).join('')+'</div></details>'+
- '<p id="policy-choice-error" role="status"></p><div class="policy-choice-footer"><span class="muted" id="policy-choice-count" aria-live="polite">已选 '+(launchPolicySelection.length+launchHistorySelection.length)+' 条政策</span><div>'+btn('取消','modal.close()')+'<button type="submit" class="primary">提交立项审批</button></div></div></form>')
- updatePolicyCount(modal.querySelector('.policy-choice-form'));
-}
-function toggleDraftPolicies(control){
- control.form.querySelectorAll('input[name="policy-choice"]').forEach(input=>{input.checked=control.checked});
-}
-function selectedPolicies(form,key='policy-choice'){return new FormData(form).getAll(key).map(Number)}
-function updatePolicyCount(form){
- const history=selectedPolicies(form,'history-choice');
- const selected=selectedPolicies(form).length;
- const total=form.querySelectorAll('input[name="policy-choice"]').length;
- const selectAll=form.querySelector('#draft-policy-select-all');
- selectAll.disabled=total===0;
- selectAll.checked=total>0&&selected===total;
- selectAll.indeterminate=selected>0&&selected<total;
- form.querySelector('#history-policy-label').textContent=historyPolicyLabel(history);
- form.querySelector('#policy-choice-count').textContent='已选 '+(selected+history.length)+' 条政策';
- form.querySelector('#policy-choice-error').textContent='';
-}
-function inlinePolicyEditor(row,index){
- const inputs=completePolicyInputs(row).replaceAll(' required',' data-policy-required').replaceAll('name="policy-','data-field="policy-');
- return '<details class="inline-policy-editor" '+(index<0?'open':'')+'><summary>'+(index<0?'新增筹备政策':'编辑／补充')+'</summary><fieldset class="policy-editor-grid">'+inputs+'</fieldset><div class="inline-policy-footer"><span role="status"></span>'+btn('保存政策','saveInlinePolicy(this,'+index+')','primary')+'</div></details>';
-}
-function saveInlinePolicy(button,index){
- const editor=button.closest('details'),form=button.form;
- const controls=[...editor.querySelectorAll('[data-field]')];
- const values=Object.fromEntries(controls.map(input=>[input.dataset.field,input.value]));
- const status=editor.querySelector('[role=status]');
- if(controls.some(input=>!input.value.trim()||!input.checkValidity())||values['policy-start']>values['policy-end']){
-   status.textContent='请补齐字段，并检查比例与起止月份。';return;
- }
- launchPolicySelection=selectedPolicies(form);launchHistorySelection=selectedPolicies(form,'history-choice');
- const fields=completePolicyFields.map((_,i)=>i===11?values['policy-start']+' 至 '+values['policy-end']:values['policy-'+i].trim());
- const [media,,,payment,settlement,,days,kind,rate]=fields;
- const row=[media,days,kind,rate,payment+settlement.replace('结算',''),fields];
- if(index<0){index=prepPolicies.length;prepPolicies.push(row)}else prepPolicies[index]=row;
- if(!launchPolicySelection.includes(index))launchPolicySelection.push(index);
- // Update only this row so other expanded editors keep their unsaved input.
- const wrapper=editor.closest('.inline-policy-card');
- if(!wrapper){policyChoice();return}
- const label=wrapper.querySelector('.policy-choice-card');
- label.querySelector('strong').textContent=fields[1];
- label.querySelector('.policy-media').textContent=media;
- label.querySelector('small').textContent=[fields[2],payment+' · '+settlement,days+' 天账期',kind+(kind!=='按报价'?' '+rate+'%':'')].join('　/　');
- label.querySelector('input').checked=true;
- status.textContent='已保存';
- updatePolicyCount(form);
-}
-function editCompletePolicy(i,launch=false,confirm=false){prepForm(i<0?'生成媒体政策':'编辑媒体政策','<div class="policy-editor-grid">'+completePolicyInputs(prepPolicies[i])+'</div>','saveCompletePolicy(this,'+i+','+launch+','+confirm+')','保存政策')}
+let launchHistorySelection=[0,1],launchPolicyPlan=null,approvedPolicyRecords=[];
+function selectedPolicies(form,key){return new FormData(form).getAll(key).map(Number)}
+function editCompletePolicy(i,confirm=false){prepForm(i<0?'生成媒体政策':'编辑媒体政策','<div class="policy-editor-grid">'+completePolicyInputs(prepPolicies[i])+'</div>','saveCompletePolicy(this,'+i+','+confirm+')','保存政策')}
 function policyMonths(form){
  const start=form.elements['policy-start'].value,end=form.elements['policy-end'].value;
  if(start&&end&&start>end){const input=form.elements['policy-end'];input.setCustomValidity('结束月份须晚于或等于开始月份');input.reportValidity();input.setCustomValidity('');return ''}
  return start&&end?start+' 至 '+end:'';
 }
-function saveCompletePolicy(form,i,launch,confirm){
+function saveCompletePolicy(form,i,confirm){
  const data=new FormData(form),values=completePolicyFields.map((_,j)=>j===11?policyMonths(form):String(data.get('policy-'+j)??'').trim());
  if(values.some(v=>!v))return;
  const [media,, ,payment,settlement,,days,kind,rate]=values;
  const row=[media,days,kind,rate,payment+settlement.replace('结算',''),values];
  if(i<0){i=prepPolicies.length;prepPolicies.push(row)}else prepPolicies[i]=row;
- if(launch){if(!launchPolicySelection.includes(i))launchPolicySelection.push(i);policyChoice();return}
  if(confirm){policyConfirmed=true;advancePrepMaterials();return}
  prepChange(prep)
-}
-function finishPolicyChoice(form){
- const history=selectedPolicies(form,'history-choice');
- if(!history.length){
-  form.querySelector('#policy-choice-error').textContent='请选择要关联的已有客户政策。';
-  return;
- }
- if(!checkLaunchCreators()||!checkLaunchContract())return;
- launchHistorySelection=history;
- launchPolicyPlan={history:history.map(i=>historicalPolicies[i]),drafts:[]};
- approvalIndex=0;
- approval='待审批';
- prepChange(9);
 }
 function chooseHistoricalPolicy(){
  const selected=page==='新项目详情'?new Set(currentCreatedProject.policies.map(policy=>policy.id)):new Set(launchHistorySelection.map(i=>historicalPolicies[i].id));
@@ -1003,7 +929,7 @@ function creatorMissing(row){
   ['入库 ID',row[10]==='已入库'||filled(values['入库 ID'])]
  ].filter(([,valid])=>!valid).map(([label])=>label);
 }
-function purchasePayment(i){const row=executionDocs[1][i];prepForm('发起采购付款','<p>'+esc(row[0])+' · '+esc(row[1])+'</p><label>付款金额（元） <input required type="number" name="amount" min="0.01" step="0.01"></label>','savePurchasePayment(this,'+i+')','提交付款申请')}
+function purchasePayment(i){const row=executionDocs[1][i];inlineProjectForm('#section-7 .card:first-child .policy-account-table','发起采购付款','<p>'+esc(row[0])+' · '+esc(row[1])+'</p><label>付款金额（元） <input required type="number" name="amount" min="0.01" step="0.01"></label>','savePurchasePayment(this,'+i+')','提交付款申请')}
 function savePurchasePayment(form,i){
  submitPurchasePayments([[executionDocs[1][i],new FormData(form).get('amount')]]);
 }
@@ -1020,7 +946,7 @@ function saveBatchPurchasePayment(form){
 }
 function submitPurchasePayments(payments){
  for(const [row,amount] of payments)executionDocs[4].push(['PAY-NEW-'+String(executionEntrySequence++).padStart(3,'0'),'采购付款 · '+row[0],yuan(amount),'待审批',{purchaseId:row[0],owner:projectMembers.AE,created:documentDate()}]);
- activeDocs[1]=docGroups[1].findIndex(([,key])=>key===4);modal.close();go('执行详情',7)
+ if(modal.open)modal.close();render();
 }
 let showLaunchCreatorErrors=false;
 let launchToastTimer;
@@ -1037,7 +963,16 @@ function launchToast(message){
 function formalizePrep(){
  if(prepCancelled)return;
  if(editingCreatorReport){launchToast('请先保存达人清单。');return}
- if(checkLaunchCreators()&&checkLaunchContract())policyChoice();
+ if(!checkLaunchCreators()||!checkLaunchContract())return;
+ if(!launchHistorySelection.length){
+  launchToast('请先在客户政策中关联已有媒体政策。');
+  locateCustomerPolicy();
+  return;
+ }
+ launchPolicyPlan={history:launchHistorySelection.map(index=>historicalPolicies[index]),drafts:[]};
+ approvalIndex=0;
+ approval='待审批';
+ prepChange(9);
 }
 function checkLaunchCreators(){
  const confirmed=creators.filter(row=>row[3]==='已确认');
@@ -1290,7 +1225,7 @@ function contractModule(preparation=false,inline=false){
  const content=toolbar+(rows.length||!contractProof?table(['合同编号','合同类别','合同分类','合同名称','合同状态','是否开票','操作'],rows.map(r=>['<span id="'+r.id+'">'+r.id+'</span>',esc(r.type),esc(r.classification||'—'),esc(r.title),pill(r.status,r.status==='已签署'?'green':''),r.invoiced==null?'—':r.invoiced?'是':'否','<div class="batch-actions">'+btn('查看',"showContract('"+r.id+"')")+btn('解绑',"unlinkProjectContract('"+r.id+"')")+(!preparation&&r.status==='待法务审核'?btn('编辑',"editContract('"+r.id+"')"):'')+'</div>'])):thumbnail);
  return inline?content:card('项目合同',content);
 }
-function editContract(id=''){const r=projectContracts.find(x=>x.id===id)||{};prepForm(id?'编辑合同':'新增合同','<label>合同名称 <input required name="title" value="'+esc(r.title||'')+'"></label><label>合同类别 <select name="type">'+['销售合同','采购合同'].map(x=>'<option '+(x===r.type?'selected':'')+'>'+x+'</option>').join('')+'</select></label><label>合同分类 <select name="classification">'+['框架合同','单笔合同'].map(value=>'<option'+(value===(r.classification||'单笔合同')?' selected':'')+'>'+value+'</option>').join('')+'</select></label><label>签约对方 <input required name="party" value="'+esc(r.party||'')+'"></label><label>含税金额（元） <input required name="amount" type="number" min="0" step="0.01" value="'+esc(r.amount??'')+'"></label><label>结算或付款条款 <textarea required name="term">'+esc(r.term||'')+'</textarea></label><label>合同附件 <input type="file" name="attachment"></label>',"saveContract(this,'"+id+"')",'保存合同')}
+function editContract(id=''){const r=projectContracts.find(x=>x.id===id)||{};const form=id&&page==='执行详情'?inlineProjectForm.bind(null,'#section-7 .card:nth-child(2) > .batch-toolbar'):prepForm;form(id?'编辑合同':'新增合同','<label>合同名称 <input required name="title" value="'+esc(r.title||'')+'"></label><label>合同类别 <select name="type">'+['销售合同','采购合同'].map(x=>'<option '+(x===r.type?'selected':'')+'>'+x+'</option>').join('')+'</select></label><label>合同分类 <select name="classification">'+['框架合同','单笔合同'].map(value=>'<option'+(value===(r.classification||'单笔合同')?' selected':'')+'>'+value+'</option>').join('')+'</select></label><label>签约对方 <input required name="party" value="'+esc(r.party||'')+'"></label><label>含税金额（元） <input required name="amount" type="number" min="0" step="0.01" value="'+esc(r.amount??'')+'"></label><label>结算或付款条款 <textarea required name="term">'+esc(r.term||'')+'</textarea></label><label>合同附件 <input type="file" name="attachment"></label>',"saveContract(this,'"+id+"')",'保存合同')}
 function nextProjectContractId(){
  const ids=new Set([...projectContracts,...contractLibrary].map(contract=>contract.id));
  let sequence=projectContracts.length;
@@ -1298,7 +1233,7 @@ function nextProjectContractId(){
  return 'CT-NEW-'+String(sequence).padStart(3,'0');
 }
 function saveContract(form,id){const data=new FormData(form);const old=projectContracts.find(r=>r.id===id);const row={id:id||nextProjectContractId(),status:'待法务审核',title:data.get('title'),type:data.get('type'),classification:data.get('classification'),ourParty:old?.ourParty||prepData['我司主体']||'繁星传媒',invoiced:old?.invoiced??false,party:data.get('party'),amount:data.get('amount'),term:data.get('term'),file:form.elements.attachment.files[0]||old?.file};if(old)Object.assign(old,row);else projectContracts.push(row);modal.close();render()}
-function showContract(id){const r=projectContracts.find(x=>x.id===id);const next={'待法务审核':['法务通过','待财务审核'],'待财务审核':['财务通过','待签署'],'待签署':['确认已签署','已签署']}[r.status];detail('合同详情',fields([['合同编号',r.id],['合同名称',esc(r.title)],['合同类型',esc(r.type)],['签约对方',esc(r.party)],['含税金额','¥'+Number(r.amount).toLocaleString('zh-CN')],['结算或付款条款',esc(r.term)],['状态',r.status]])+(r.file?'<p>'+btn(esc(r.file.name),"downloadContract('"+id+"')")+'</p>':'')+(page==='执行详情'&&next?btn(next[0],"advanceContract('"+id+"','"+next[1]+"')",'primary'):''))}
+function showContract(id){const r=projectContracts.find(x=>x.id===id);const next={'待法务审核':['法务通过','待财务审核'],'待财务审核':['财务通过','待签署'],'待签署':['确认已签署','已签署']}[r.status];const show=page==='执行详情'?showInlineProjectAction.bind(null,'#section-7 .card:nth-child(2) > .batch-toolbar'):detail;show('合同详情',fields([['合同编号',r.id],['合同名称',esc(r.title)],['合同类型',esc(r.type)],['签约对方',esc(r.party)],['含税金额','¥'+Number(r.amount).toLocaleString('zh-CN')],['结算或付款条款',esc(r.term)],['状态',r.status]])+(r.file?'<p>'+btn(esc(r.file.name),"downloadContract('"+id+"')")+'</p>':'')+(page==='执行详情'&&next?btn(next[0],"advanceContract('"+id+"','"+next[1]+"')",'primary'):''))}
 function advanceContract(id,status){projectContracts.find(r=>r.id===id).status=status;modal.close();render();showContract(id)}
 function downloadContract(id){downloadDocumentFile(projectContracts.find(r=>r.id===id)?.file)}
 function downloadDocumentFile(file){if(!file)return;const url=URL.createObjectURL(file),link=document.createElement('a');link.href=url;link.download=file.name;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
@@ -1368,7 +1303,8 @@ function documentTable(group){
 function editRecoveredInvoice(index=-1){
  const row=executionDocs[10][index],data=row?.[4]||{};
  const amount=String(row?.[2]??'').replace(/[¥,]/g,'');
- prepForm(row?'编辑发票':'上传发票',
+ const form=row?inlineProjectForm.bind(null,'#section-7 .card:nth-child(2) .policy-account-table'):prepForm;
+ form(row?'编辑发票':'上传发票',
   '<label>发票名称 <input required name="title" value="'+esc(data.title??row?.[1]??'')+'"></label>'
   +'<label>开票金额（元） <input required type="number" min="0" step="0.01" name="amount" value="'+esc(amount)+'"></label>'
   +'<label>发票附件 <input type="file" name="attachment" '+(row?'':'required')+'>'+(data.file?'<small>已上传 '+esc(data.file.name)+'</small>':'')+'</label>',
@@ -1386,7 +1322,7 @@ function saveRecoveredInvoice(form,index){
 function downloadRecoveredInvoice(index){downloadDocumentFile(executionDocs[10][index]?.[4]?.file)}
 function deleteRecoveredInvoice(index){
  const row=executionDocs[10][index];if(!row)return;
- detail('删除发票','<p>确认删除「'+row[1]+'」？</p><div class="row">'+btn('取消','modal.close()')+btn('确认删除','removeRecoveredInvoice('+index+')','cancel-danger')+'</div>');
+ showInlineProjectAction('#section-7 .card:nth-child(2) .policy-account-table','删除发票','<p>确认删除「'+row[1]+'」？</p><div class="row">'+btn('确认删除','removeRecoveredInvoice('+index+')','cancel-danger')+'</div>');
 }
 function removeRecoveredInvoice(index){executionDocs[10].splice(index,1);modal.close();render()}
 const reimbursementLibrary=[
@@ -1528,7 +1464,9 @@ function showLinkedDoc(group,index){
  if(columns){
   const row=documentRow(group,index);
   const quotes=group===0||group===1?linkedCreatorQuotes(group,executionDocs[group][index][0]):'';
-  detail(documentTabs[group],fields(columns.flatMap((label,i)=>label==='操作'?[]:[[label,row[i]]]))+quotes);
+  const content=fields(columns.flatMap((label,i)=>label==='操作'?[]:[[label,row[i]]]))+quotes;
+  if(group===0||group===1)showInlineProjectAction('#section-7 .card:first-child .policy-account-table',documentTabs[group],content);
+  else detail(documentTabs[group],content);
   return;
  }
  const [id,title,amount,status]=executionDocs[group][index];
@@ -1538,7 +1476,7 @@ function documentDate(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/S
 function editSalesDocument(index){
  const [id,,amount,,data={}]=executionDocs[0][index];
  const amountField=(label,name,value)=>'<label>'+label+' <input required type="number" min="0" step="0.01" name="'+name+'" value="'+esc(String(value??'').replace(/[¥,]/g,''))+'"></label>';
- prepForm('变更销售单/充值单','<p>'+esc(id)+'</p>'+amountField('销售单含税金额','amount',amount)+amountField('充值人民币','cash',data.cash)+amountField('充值媒体币','coins',data.coins),'saveSalesDocument(this,'+index+')');
+ inlineProjectForm('#section-7 .card:first-child .policy-account-table','变更销售单/充值单','<p>'+esc(id)+'</p>'+amountField('销售单含税金额','amount',amount)+amountField('充值人民币','cash',data.cash)+amountField('充值媒体币','coins',data.coins),'saveSalesDocument(this,'+index+')');
 }
 function saveSalesDocument(form,index){
  const row=executionDocs[0][index],data=new FormData(form);
@@ -1566,7 +1504,7 @@ function projectPolicyAccounts(){
     name:policy[5]?.[1]||(i===0?(launchAccount||'星河品牌 · 蒲公英'):i===1?'星河品牌 · 星图':policy[0]),
     policy, operation:policyValues(policy)[2], service:policyValues(policy)[10]+'%', marketing:policyValues(policy)[9]+'%',
     available:i===0?80000:i===1?40000:0, balance:i===0?35000:i===1?20000:0
-  })).filter((_,i)=>prep!==8||!launchPolicySelection.length||launchPolicySelection.includes(i)).concat(addedPolicyAccounts)
+  })).concat(addedPolicyAccounts)
 }
 const addedDeliveryAccounts=[];
 function deliveryAccounts(){
@@ -1620,7 +1558,7 @@ function runAccountAction(type,id,action){
   const account=(type==='policy'?projectPolicyAccounts():deliveryAccounts()).find(row=>row.id===id);
   if(!account)return;
   if(type==='policy'&&action==='绑定投放户'){
-    prepForm('绑定投放户','<p>'+esc(account.name)+'</p><label>投放户 ID <input required name="deliveryId"></label><label>投放户名称 <input required name="deliveryName"></label>',"saveDeliveryBinding(this,'"+id+"')",'确认绑定');return;
+    inlineProjectForm('.policy-tab-bar + .policy-account-table','绑定投放户','<p>'+esc(account.name)+'</p><label>投放户 ID <input required name="deliveryId"></label><label>投放户名称 <input required name="deliveryName"></label>',"saveDeliveryBinding(this,'"+id+"')",'确认绑定');return;
   }
   if(action==='充值'||action==='下单'){openRecharge(account.parent?.name||account.name);return}
   const policy=account.parent||account;
@@ -1731,7 +1669,7 @@ function linkedCreatorQuotes(group,id){
  return '<h3>达人报价</h3><div class="policy-account-table">'+table(['达人账号','采购单',...editableCreatorQuotes.map(([label])=>label)],rows.map(row=>
   [row[1],row[15]['采购单'],...editableCreatorQuotes.map(([,key])=>purchaseQuoteValue(row,key)||'—')].map(esc)))+'</div>';
 }
-function purchaseTalent(){const rows=[...purchaseRows,...purchaseExtra];return card('线上达人','<div id="CG202612071603" class="purchase-toolbar prep-bar"><label>商单状态 <select onchange="purchaseStatus=this.value;render()">'+['全部','待支付订单','已支付','已取消','待匹配'].map(status=>'<option '+(status===purchaseStatus?'selected':'')+'>'+status+'</option>').join('')+'</select></label><div class="row">'+btn('批量搭建商单','buildPurchase()','primary')+'</div></div>'+'<div class="purchase-scroll" tabindex="0" aria-label="达人信息表格，可横向滚动">'+table(['选择',...purchaseTableHeaders()],rows.map((r,i)=>({r,i})).filter(({r})=>purchaseStatus==='全部'||r[5]===purchaseStatus||(purchaseStatus==='待支付订单'&&r[5]==='待支付')).map(({r,i})=>['<input type="checkbox" aria-label="选择达人" '+(purchaseSelected.has(i)?'checked':'')+' onchange="togglePurchase('+i+',this.checked)">',...r.slice(0,15).flatMap((v,j)=>[...(purchaseAdditionalColumns[j]||[]).map(field=>esc(r[15]?.[field]??'—')),j===1?purchaseProfile(v):j===5?pill(v==='待支付'?'待支付订单':esc(v)):esc(v)]),...(purchaseAdditionalColumns[15]||[]).map(field=>esc(r[15]?.[field]??'—')),'<div class="batch-actions">'+btn(['待支付','待支付订单'].includes(r[5])?'确认支付':r[5]==='已支付'?'查看商单':'关联商单','purchaseAction('+i+')')+(r[5]==='待匹配'||r[5]==='已取消'?btn('重新搭建','rebuildPurchase('+i+')'):'')+(page==='执行详情'&&!projectWrapUp?btn('编辑','openCreatorQuoteEditor('+i+')','creator-quote-edit'):'')+'</div>'])) +'</div>')}
+function purchaseTalent(){const rows=[...purchaseRows,...purchaseExtra];return card('线上达人','<div id="CG202612071603" class="purchase-toolbar prep-bar"><label>商单状态 <select onchange="purchaseStatus=this.value;render()">'+['全部','待支付订单','已支付','已取消','待匹配'].map(status=>'<option '+(status===purchaseStatus?'selected':'')+'>'+status+'</option>').join('')+'</select></label></div>'+'<div class="purchase-scroll" tabindex="0" aria-label="达人信息表格，可横向滚动">'+table(['选择',...purchaseTableHeaders()],rows.map((r,i)=>({r,i})).filter(({r})=>purchaseStatus==='全部'||r[5]===purchaseStatus||(purchaseStatus==='待支付订单'&&r[5]==='待支付')).map(({r,i})=>['<input type="checkbox" aria-label="选择达人" '+(purchaseSelected.has(i)?'checked':'')+' onchange="togglePurchase('+i+',this.checked)">',...r.slice(0,15).flatMap((v,j)=>[...(purchaseAdditionalColumns[j]||[]).map(field=>esc(r[15]?.[field]??'—')),j===1?purchaseProfile(v):j===5?pill(v==='待支付'?'待支付订单':esc(v)):esc(v)]),...(purchaseAdditionalColumns[15]||[]).map(field=>esc(r[15]?.[field]??'—')),'<div class="batch-actions">'+btn(['待支付','待支付订单'].includes(r[5])?'确认支付':r[5]==='已支付'?'查看商单':'关联商单','purchaseAction('+i+')')+(r[5]==='待匹配'||r[5]==='已取消'?btn('重新搭建','rebuildPurchase('+i+')'):'')+(page==='执行详情'&&!projectWrapUp?btn('编辑','openCreatorQuoteEditor('+i+')','creator-quote-edit'):'')+'</div>'])) +'</div>')}
 function purchaseProfile(name){const creator=creators.find(t=>t[1]===name);const [id,mcn,avatar]=purchaseProfiles[name]||[creator?.[0]||'—','—'];return '<div class="purchase-profile">'+(avatar?'<img src="'+avatar+'" alt="">':'')+'<div><b>'+esc(name)+'</b><small class="purchase-meta">ID：'+esc(id)+'</small><small class="purchase-meta">MCN：'+esc(mcn)+'</small></div></div>'}
 const purchaseMedia={'小红书':'小红书-蒲公英','抖音':'抖音-星图'};
 function nextPurchaseNumber(){
@@ -1800,8 +1738,7 @@ function savePurchaseTalent(form){
 }
 function rebuildPurchase(i){const r=[...purchaseRows,...purchaseExtra][i];r[4]='OD-20261204-'+String(i+1).padStart(3,'0');r[5]='待支付';r[14]='已搭建';render()}
 function togglePurchase(i,checked){if(checked)purchaseSelected.add(i);else purchaseSelected.delete(i)}
-function buildPurchase(){if(!purchaseSelected.size){detail('批量搭建商单','请先选择达人。');return}const rows=[...purchaseRows,...purchaseExtra];for(const i of purchaseSelected){const r=rows[i];if(r&&r[4]==='—'){r[4]='OD-20261203-0'+(i+1);r[5]='待支付';r[14]='已搭建'}}purchaseSelected.clear();render()}
-function purchaseAction(i){const r=[...purchaseRows,...purchaseExtra][i];if(r[5]==='已支付'){detail('商单详情',fields([['商单号',esc(r[4])],['商单状态','已支付']]));return}if(['待支付','待支付订单'].includes(r[5])){detail('确认支付',fields([['商单号',esc(r[4])],['合计金额',esc(r[11])]])+btn('记录已支付','payPurchase('+i+')','primary'));return}prepForm('关联商单','<label>商单号 <input required name="order"></label>','bindPurchase(this,'+i+')')}
+function purchaseAction(i){const r=[...purchaseRows,...purchaseExtra][i];if(r[5]==='已支付'){showInlineProjectAction('#section-3 .purchase-scroll','商单详情',fields([['商单号',esc(r[4])],['商单状态','已支付']]));return}if(['待支付','待支付订单'].includes(r[5])){showInlineProjectAction('#section-3 .purchase-scroll','确认支付',fields([['商单号',esc(r[4])],['合计金额',esc(r[11])]])+btn('记录已支付','payPurchase('+i+')','primary'));return}inlineProjectForm('#section-3 .purchase-scroll','关联商单','<label>商单号 <input required name="order"></label>','bindPurchase(this,'+i+')')}
 function payPurchase(i){[...purchaseRows,...purchaseExtra][i][5]='已支付';modal.close();render()}
 function bindPurchase(form,i){const r=[...purchaseRows,...purchaseExtra][i];r[4]=form.elements.order.value;r[5]='待支付';r[14]='已搭建';modal.close();render()}
 function launchGaps(){return [
@@ -2266,7 +2203,7 @@ function finFor(kind){const before=finance,filter=overdueOnly;finance=kind;overd
 
 function projectFlow(){
 const stages=[
-['正式立项','已完成',"detail('项目基本信息',business())"],
+['正式立项','已完成',"openExecutionTaskTarget('项目详情')"],
 ['采购与执行',projectWrapUp?'已完成':'进行中',"document.getElementById('section-3')?.scrollIntoView()"],
 ['结算与回款','进行中',"jump(4,'AR-20261125-001')"],
 ['项目结束',projectEndStatus==='已结束'?'已完成':projectEndStatus==='待审批'?'进行中':'待完成',"showProjectEndApproval()"]
@@ -2347,9 +2284,6 @@ const executionTaskSample={
  creatorRebateReceived:2400,
  creatorInvoiced:0,
 };
-function previewExecutionInvoice(kind){
- detail('新增发票',fields([['开票类型',esc(kind)]]));
-}
 function executionTasks(){
  const delivery=deliveryAccounts();
  const projectPurchases=executionDocs[1].filter(row=>row[4]?.type==='项目采购');
@@ -2370,12 +2304,12 @@ function executionTasks(){
   purchaseRows.some(row=>row[5]==='待匹配')&&['绑定达人商单','AE','openExecutionTaskTarget(3,0)','关联商单'],
   executionTaskSample.publicPayee&&!projectContracts.some(contract=>contract.type==='返点合同')&&['关联或创建达人返点合同','媒介','openWrapUpDocuments(11)','添加合同'],
   offlineTalentOrders.some(order=>order.paymentStatus!=='已付款')&&['验收达人交付并付款','媒介','openExecutionTaskTarget(3,2)','付款'],
-  (seasonEnded||warnings.some(w=>w.id==='REBATE-DEMO'))&&['达人返点回款','媒介',"detail('到款管理',finFor('回款'))",'认款'],
+  (seasonEnded||warnings.some(w=>w.id==='REBATE-DEMO'))&&['达人返点回款','媒介',"showInlineProjectAction('.execution-materials','到款管理',finFor('回款'))",'认款'],
   (seasonEnded||outstandingCustomer&&warnings.some(w=>w.id==='AR-20261125-001'))&&['客户回款','AE／销售'],
   executionDocs[2].some(row=>row[3]==='草稿'&&(seasonEnded||row[4]?.cycleReached))&&['核对并确认结算单','AE','openWrapUpDocuments(2)','结算'],
   projectPurchases.some(row=>amount(row[4]?.recoveredInvoiceAmount)<amount(row[2]))&&['发票回收','采购单发起人','openWrapUpDocuments(10)','添加发票'],
-  seasonEnded&&customerInvoiceDue&&['对客开票','AE',"previewExecutionInvoice('结算单开票')",'开票'],
-  seasonEnded&&executionTaskSample.creatorInvoiced<executionTaskSample.creatorRebateReceived&&['达人开票','媒介',"previewExecutionInvoice('采购单开票')",'开票']
+  seasonEnded&&customerInvoiceDue&&['对客开票','AE'],
+  seasonEnded&&executionTaskSample.creatorInvoiced<executionTaskSample.creatorRebateReceived&&['达人开票','媒介']
  ].filter(Boolean);
  return '<div class="current-tasks"><b>当前待办</b><div class="current-task-list">'+(current.map(([name,role,action,label])=>'<div class="current-task"><div class="task-copy"><span class="task-role">'+esc(role)+'</span><span>'+esc(name)+'</span></div><div class="task-action">'+(action?btn(label,action,'primary'):'')+'</div></div>').join('')||'<span class="muted">暂无待办</span>')+'</div></div>';
 }
@@ -2419,7 +2353,7 @@ function submitProjectEnd(form){
  projectEndReason=reason;projectEndStatus='待审批';modal.close();render();
 }
 function showProjectEndApproval(){
- detail('项目结束',fields([['状态',projectEndStatus||'待完成'],['结束原因',esc(projectEndReason||'—')]])+
+ showInlineProjectAction('.prep-footer','项目结束',fields([['状态',projectEndStatus||'待完成'],['结束原因',esc(projectEndReason||'—')]])+
   (projectEndStatus==='待审批'?btn('审批通过','approveProjectEnd()','primary'):''));
 }
 function approveProjectEnd(){
@@ -2465,7 +2399,7 @@ function offlineTalentPanel(){
  const rows=offlineTalentOrders.map((order,index)=>[
   '抖音-星图','<strong>'+esc(order.name)+'</strong><br><small class="muted">ID: '+esc(order.id)+'<br>MCN: '+esc(order.mcn)+'</small>',
   esc(order.payee),'比例值：'+order.discount+'%',money(order.quote),money(order.amount),
-  order.accepted?btn('查看验收链接','showOfflineAcceptance('+index+')','data-text-action'):'—','—',
+  '—','—',
   '0.00','0.00','0.00','—',order.due,'李依',order.paymentId||'—',
   order.paymentStatus?pill(order.paymentStatus,order.paymentStatus==='已付款'?'green':''):'—',
   esc(order.purchaseId||'—'),
@@ -2475,13 +2409,9 @@ function offlineTalentPanel(){
  return card('线下达人',metrics+'<div class="policy-account-table" style="margin-top:16px"><div style="min-width:1580px">'+
   table(['媒体','达人账号','收付款主体','折扣政策','客户报价','合作金额','验收链接','其他平台验收链接','返点金额','已认返点','待认返点','账期','预计还款日期','负责媒介','付款申请单编号','付款申请单状态','采购单','操作'],rows)+'</div></div>');
 }
-function showOfflineAcceptance(index){
- const order=offlineTalentOrders[index];
- detail('验收链接',fields([['达人账号',esc(order.name)],['验收状态',order.accepted?'已验收':'待验收'],['验收链接','示例验收记录']]));
-}
 function reviewOfflineTalent(index){
  const order=offlineTalentOrders[index];
- detail(order.accepted?'再次验收':'验收','<p>'+esc(order.name)+' · '+yuan(order.amount)+'</p>'+btn('确认验收','completeOfflineAcceptance('+index+')','primary'));
+ showInlineProjectAction('#section-3 .policy-account-table',order.accepted?'再次验收':'验收','<p>'+esc(order.name)+' · '+yuan(order.amount)+'</p>'+btn('确认验收','completeOfflineAcceptance('+index+')','primary'));
 }
 function completeOfflineAcceptance(index){
  offlineTalentOrders[index].accepted=true;
@@ -2490,7 +2420,7 @@ function completeOfflineAcceptance(index){
 function requestOfflinePayment(index){
  const order=offlineTalentOrders[index];
  if(!order.accepted||order.paymentId)return;
- detail('付款申请',fields([['收付款主体',esc(order.payee)],['付款金额',yuan(order.amount)]])+btn('提交付款申请','submitOfflinePayment('+index+')','primary'));
+ showInlineProjectAction('#section-3 .policy-account-table','付款申请',fields([['收付款主体',esc(order.payee)],['付款金额',yuan(order.amount)]])+btn('提交付款申请','submitOfflinePayment('+index+')','primary'));
 }
 function submitOfflinePayment(index){
  const order=offlineTalentOrders[index];
